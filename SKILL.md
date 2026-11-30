@@ -1,11 +1,11 @@
 ---
-name: kailu-brand-preview
+name: jee-brand
 description: 为新品构思传播主题，制作主视觉和可独立使用的第二件品牌物料；适用于海报、货架签、电商商品图和小型身份延展。
 metadata:
   version: "0.1.0-preview"
 ---
 
-# 开炉 Brand · 公开预览
+# Jee Brand · Jee吉吉 · 公开预览
 
 为同一件产品做一组看得出关联、放在各自场景又各有用处的设计。
 

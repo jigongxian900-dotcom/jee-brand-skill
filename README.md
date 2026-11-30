@@ -1,38 +1,76 @@
-# 开炉品牌 · Kailu Brand
+# Jee Brand · Jee吉吉
 
-**从一个视觉创意，做到同一品牌在不同场景里都认得出来。**
+**从一个认得出来的主视觉，做到能一起上架的品牌物料。**
 
-面向 Codex 的品牌设计 Skill。先做一张有辨识度的主视觉，再让同一个视觉母题长到包装、货架和电商图里。下面是三组原创练习，不是客户项目。
+![Jee Brand｜折麦视觉与包装](media/jee-portfolio/brand-selected-cover.jpg)
 
-[看 22 秒作品短片](media/kailu-brand-launch.mp4) · [跑一次折麦案例](#快速上手) · [逐案拆解](CASEBOOK.md) · [查看 Skill](SKILL.md)
+[看作品集](#精选作品) · [播放完整 30 秒短片](media/jee-portfolio/jee-brand-showreel.mp4) · [安装](#安装) · [跑第一单](#第一次使用)
 
-<p align="center"><img src="media/launch-preview.gif" width="320" alt="开炉品牌作品动图：折麦、雨后场、嵌光"></p>
+[![30 秒短片的片段预览](media/jee-portfolio/jee-brand-github-hero.gif)](media/jee-portfolio/jee-brand-showreel.mp4)
 
-首页动图为加速预览；[播放带原声的 22 秒完整短片](media/kailu-brand-launch.mp4)。
+## 精选作品
 
-## 旗舰案例：折麦 ZHEMAI
+### 01 折麦 ZHEMAI · 食品品牌与零售
 
-**把一口薄脆，变成整套品牌的视觉语言。** 双层麦片的斜向断口不只是照片细节，也是包装和货架陈列里反复出现的形状。放大看要像真产品，退两步看还要认得出是同一家。
+双层断口做成主视觉，从海报延伸到货架和电商，不让消费者猜它是什么。
 
-![折麦：产品断面、包装与货架应用](media/zhemai.png)
+![折麦 ZHEMAI完整主视觉](media/jee-portfolio/fold-poster.jpg)
 
-[查看原始命题与检查点](examples/oat-crisp.md)
+| 货架应用 | 电商细节 |
+| --- | --- |
+| [![货架应用](media/jee-portfolio/fold-retail.jpg)](media/jee-portfolio/fold-retail.jpg) | [![电商细节](media/jee-portfolio/fold-detail.jpg)](media/jee-portfolio/fold-detail.jpg) |
 
-## 同一套方法，三种不一样的画面
+### 02 雨后场 AFTER RAIN · 香氛识别
 
-| 雨后场 AFTER RAIN | 嵌光 INLAY |
-| :-- | :-- |
-| ![雨后场：香氛瓶、纸盒和试香纸](media/after-rain.png) | ![嵌光：卸妆膏产品图、质地与使用场景](media/inlay.png) |
-| 把扩散的雨纹变成瓶身、纸盒和试香纸都能沿用的平面图形。 | 首图让人认出产品，近景把质地说清，使用图回答怎么用。 |
+同一圈雨纹，从瓶身的浅线延伸到哑纸、试香纸和发布视觉。
 
-## 快速上手
+![雨后场 AFTER RAIN完整主视觉](media/jee-portfolio/rain-launch.jpg)
 
-让 Codex 先读 [SKILL.md](SKILL.md) 和 [折麦简报](examples/oat-crisp.md)，然后在能生图的环境里试这句话：
+| 包装与试香纸 | 香氛产品照片 |
+| --- | --- |
+| [![包装与试香纸](media/jee-portfolio/rain-pack.jpg)](media/jee-portfolio/rain-pack.jpg) | [![香氛产品照片](media/jee-portfolio/rain-product-photo.jpg)](media/jee-portfolio/rain-product-photo.jpg) |
 
-> 用 `$kailu-brand-preview` 做折麦案例。先用断面找到视觉母题，再设计主视觉、包装正面和货架应用。最后并排给我看，告诉我三张图靠什么让人认出是同一个品牌。
+### 03 嵌光 INLAY · 美妆电商
 
-从自己的项目开始也可以：给出产品、受众、投放场景和现有素材。已有品牌先看官方资产；新品牌从品类识别入手。要继续编辑时，按交付要求重建文字、标志、形状和图片层。
+首图先认出卸妆膏，第二张交代取膏，第三张看质地如何铺开。
 
-## 这是预览版
+![嵌光 INLAY完整主视觉](media/jee-portfolio/inlay-launch.jpg)
 
-作品是方法展示，不是稳定性跑分。公开预览包含工作流、同题简报与三组案例；完整本地工作库不在此仓库。案例是 AI 辅助的原创概念；商用与再分发授权不在这次预览范围内。版本说明见 [RELEASE.md](RELEASE.md)。
+| 取膏动作 | 膏体质地 |
+| --- | --- |
+| [![取膏动作](media/jee-portfolio/inlay-usage.jpg)](media/jee-portfolio/inlay-usage.jpg) | [![膏体质地](media/jee-portfolio/inlay-swatch.jpg)](media/jee-portfolio/inlay-swatch.jpg) |
+
+
+## 它能帮你做到哪一步
+
+| 你手上有什么 | Jee Brand 怎么做 | 你会拿到什么 |
+| --- | --- | --- |
+| 新品、brief 或一张产品图 | 从品类识别和产品特征里找能画出来的主张 | 主视觉、拍摄方向，以及 1–2 个重点应用 |
+| 已有名字、Logo 或包装 | 先对上品牌资产，再把现有识别扩到指定场景 | 海报、电商图、包装正面或货架物料，视当前任务选取 |
+| 一张好看的主视觉 | 保留造型、字体、色板和空间关系，按触点重做构图 | 有同一品牌识别、但各自服务不同用途的组图 |
+
+上述作品为自发设计练习，不是客户委托。公开预览可用来走一遍小型品牌传播任务；具体可编辑层与交付文件以各案例为准。
+
+## 安装
+
+环境：支持 SKILL.md 的 Agent；完成影像类成品需要它能使用图像工具。Codex 用户在自己的项目目录执行：
+
+```sh
+git clone https://github.com/jigongxian900-dotcom/kailu-brand.git .agents/skills/jee-brand
+```
+
+Claude Code 将目录改为 `.claude/skills/jee-brand`。保持整个文件夹，开启新会话调用 `$jee-brand` 或 `/jee-brand`。旧名 kailu-brand-preview 是旧预览；GitHub 地址保持不变。
+
+## 第一次使用
+
+1. 把 [折麦练习简报](examples/oat-crisp.md) 交给 Agent。
+2. 直接复制下面这句话。
+3. 并排看主视觉和货架签：第一眼都能认出燕麦脆片，才往下扩包装和组图。
+
+> 用 $jee-brand 做折麦。先找一个与产品有关、能拍出来的动作。做一张主视觉和一张货架签；两张各自可独立使用，并给我可替换素材清单。
+
+现有品牌任务，把 Logo、产品图、品牌规范和投放尺寸一并给 Agent；有约束就说明哪些必须沿用。
+
+## 当前开放范围
+
+这里开放预览 Skill、样例简报与作品查看。没有在本仓库发布完整客户项目或商用授权。[预览范围](RELEASE.md) · [Skill 内容](SKILL.md) · [案例说明](CASEBOOK.md)
