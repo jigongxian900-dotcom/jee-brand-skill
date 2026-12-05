@@ -1,4 +1,4 @@
-# Jee Brand 公开预览
+# jee-brand 公开预览
 
 - 公开 Skill 名：jee-brand。旧预览名 kailu-brand-preview；仓库原 URL 保留。
 - 可试跑主视觉与一件应用；提供虚构独立案例与短片。

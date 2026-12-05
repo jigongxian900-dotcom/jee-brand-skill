@@ -1,8 +1,8 @@
-# Jee Brand · Jee吉吉
+# jee-brand · Jee吉吉
 
 **从一个认得出来的主视觉，做到能一起上架的品牌物料。**
 
-![Jee Brand｜折麦视觉与包装](media/jee-portfolio/brand-selected-cover.jpg)
+![jee-brand｜折麦视觉与包装](media/jee-portfolio/brand-selected-cover.jpg)
 
 [看作品集](#精选作品) · [播放完整 30 秒短片](media/jee-portfolio/jee-brand-showreel.mp4) · [安装](#安装) · [跑第一单](#第一次使用)
 
@@ -43,7 +43,7 @@
 
 ## 它能帮你做到哪一步
 
-| 你手上有什么 | Jee Brand 怎么做 | 你会拿到什么 |
+| 你手上有什么 | jee-brand 怎么做 | 你会拿到什么 |
 | --- | --- | --- |
 | 新品、brief 或一张产品图 | 从品类识别和产品特征里找能画出来的主张 | 主视觉、拍摄方向，以及 1–2 个重点应用 |
 | 已有名字、Logo 或包装 | 先对上品牌资产，再把现有识别扩到指定场景 | 海报、电商图、包装正面或货架物料，视当前任务选取 |
@@ -56,7 +56,7 @@
 环境：支持 SKILL.md 的 Agent；完成影像类成品需要它能使用图像工具。Codex 用户在自己的项目目录执行：
 
 ```sh
-git clone https://github.com/jigongxian900-dotcom/kailu-brand.git .agents/skills/jee-brand
+git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
 ```
 
 Claude Code 将目录改为 `.claude/skills/jee-brand`。保持整个文件夹，开启新会话调用 `$jee-brand` 或 `/jee-brand`。旧名 kailu-brand-preview 是旧预览；GitHub 地址保持不变。
