@@ -1,10 +1,12 @@
-# jee-brand · Jee吉吉
+# Jee Brand · 吉吉
 
-**从一个认得出来的主视觉，做到能一起上架的品牌物料。**
+[**Jee 作品选集 ↗**](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand)　品牌视觉 · 演示文稿 · 交互图表
 
-![jee-brand｜折麦视觉与包装](media/jee-portfolio/brand-selected-cover.jpg)
+**从产品里挑一个值得记住的细节，让人从海报走到货架，还能一眼认出它。**
 
-[看作品集](#精选作品) · [播放完整 30 秒短片](media/jee-portfolio/jee-brand-showreel.mp4) · [安装](#安装) · [跑第一单](#第一次使用)
+[![折麦：从燕麦脆片的双层断口到货架陈列](media/jee-portfolio/brand-selected-cover.jpg)](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand/zhemai)
+
+[折麦](#01-折麦-zhemai--食品品牌与零售) · [雨后场](#02-雨后场-after-rain--香氛识别) · [嵌光](#03-嵌光-inlay--美妆电商) · [查看完整 30 秒短片](media/jee-portfolio/jee-brand-showreel.mp4) · [安装](#安装) · [跑第一单](#第一次使用)
 
 [![30 秒短片的片段预览](media/jee-portfolio/jee-brand-github-hero.gif)](media/jee-portfolio/jee-brand-showreel.mp4)
 
@@ -12,7 +14,7 @@
 
 ### 01 折麦 ZHEMAI · 食品品牌与零售
 
-双层断口做成主视觉，从海报延伸到货架和电商，不让消费者猜它是什么。
+掰开脆片，双层断口占了海报的一半。到了货架上，两条亮色斜线把这处断口标出来。[对照海报与货架 ↗](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand/zhemai)
 
 ![折麦 ZHEMAI完整主视觉](media/jee-portfolio/fold-poster.jpg)
 
@@ -22,7 +24,7 @@
 
 ### 02 雨后场 AFTER RAIN · 香氛识别
 
-同一圈雨纹，从瓶身的浅线延伸到哑纸、试香纸和发布视觉。
+同一圈雨纹，留在瓶身、哑光纸盒和试香纸上。[对照主视觉与包装 ↗](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand/after-rain)
 
 ![雨后场 AFTER RAIN完整主视觉](media/jee-portfolio/rain-launch.jpg)
 
@@ -32,7 +34,7 @@
 
 ### 03 嵌光 INLAY · 美妆电商
 
-首图先认出卸妆膏，第二张交代取膏，第三张看质地如何铺开。
+先看清罐身，再看取膏的动作。最后把膏体推开，让读者看清质地。[对照产品与近景 ↗](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand/inlay)
 
 ![嵌光 INLAY完整主视觉](media/jee-portfolio/inlay-launch.jpg)
 
@@ -49,7 +51,7 @@
 | 已有名字、Logo 或包装 | 先对上品牌资产，再把现有识别扩到指定场景 | 海报、电商图、包装正面或货架物料，视当前任务选取 |
 | 一张好看的主视觉 | 保留造型、字体、色板和空间关系，按触点重做构图 | 有同一品牌识别、但各自服务不同用途的组图 |
 
-上述作品为自发设计练习，不是客户委托。公开预览可用来走一遍小型品牌传播任务；具体可编辑层与交付文件以各案例为准。
+这是 [Jee Brand 公开预览版](RELEASE.md)，可试做一张主视觉和一件应用物料。三组作品均为虚构项目，产品影像是概念设计，未经印刷或量产验证。
 
 ## 安装
 
