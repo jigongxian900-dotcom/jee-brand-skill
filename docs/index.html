@@ -5,22 +5,39 @@
 <title>Jee Brand · 品牌作品集</title>
 <meta name="description" content="纸灯、汽水与潮滩艺术节，三组品牌概念设计。">
 <link rel="stylesheet" href="studio.css"><link rel="alternate" hreflang="en" href="en.html">
-<script defer src="viewer.js"></script>
+<link rel="stylesheet" href="studies.css"><script defer src="viewer.js"></script><script defer src="studies.js"></script>
 </head>
 <body id="top">
 <header>
 <a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 40 38"><path d="M1 13 12 2h9L10 13v23H1zm13 0L25 2h9L23 13v23h-9zm13 0L38 2v34H27z"/></svg>Jee Brand</a>
-<nav aria-label="导航"><a id="language" lang="en" href="en.html">EN</a><a href="https://github.com/jigongxian900-dotcom/jee-brand-skill">GitHub ↗</a></nav>
+<nav aria-label="导航"><a href="#abilities" class="quick">按任务</a><a id="language" lang="en" href="en.html">EN</a><a href="https://github.com/jigongxian900-dotcom/jee-brand-skill">GitHub ↗</a></nav>
 </header>
 <main>
 <div class="lead"><h1>Selected <i>identities</i></h1><div class="eyebrow"><div class="small">VOL. 01 &nbsp; / &nbsp; 01–03</div><span>品牌作品集</span></div></div>
 <div class="mosaic"><a href="#pliio" aria-label="PLIIO · 照明设计"><img src="media/pliio.jpg" alt="酒红绒面上，纸灯向右摊成一弯新月，盒上黑线呈扇形。" width="1100" height="619"></a><a href="#zuzu" aria-label="ZUZU · 饮品包装"><img src="media/zuzu.jpg" alt="泳池边一立一卧的两罐汽水，乳白字标和橙、红柚剖面。" width="1100" height="619"></a><a href="#ebb" aria-label="EBB · 公共导视"><img src="media/ebb.jpg" alt="海滩上的蓝色 EBB 路牌，黄色箭头向右，波浪底边倒映在水上。" width="1100" height="619"></a></div>
 <nav class="rail" aria-label="作品目录"><a href="#pliio"><sup class="small">01</sup><b>PLIIO</b><span class="type">照明设计</span><i>↘</i></a><a href="#zuzu"><sup class="small">02</sup><b>ZUZU</b><span class="type">饮品包装</span><i>↘</i></a><a href="#ebb"><sup class="small">03</sup><b>EBB</b><span class="type">公共导视</span><i>↘</i></a></nav>
+<nav id="abilities" aria-label="按品牌任务查看">
+<a href="#pliio">定位与主视觉 ↓</a>
+<a href="#identity">识别与系列 ↓</a>
+<a href="#lab">导视与票券 ↓</a>
+<a href="#motion">动态标志 ↓</a>
+<a href="#handoff">可编辑交接 ↓</a>
+</nav>
 <article id="pliio">
 <div class="crumb"><div class="small">01 / 03</div><span>照明设计</span></div>
 <div class="line"><h2>PLIIO</h2><p>把一天的光，折进一张纸。</p></div>
 <div class="pair"><figure><a href="media/pliio.png" data-label="PLIIO · 折纸灯和赭色外盒" aria-label="放大：折纸灯和赭色外盒"><img src="media/pliio.jpg" alt="酒红绒面上，纸灯向右摊成一弯新月，盒上黑线呈扇形。" width="1100" height="619"></a><figcaption><span class="small">01.A</span> &nbsp; 折纸灯和赭色外盒</figcaption></figure><figure><a href="media/pliio.svg" data-label="PLIIO · 三折光影卡" aria-label="放大：三折光影卡"><img src="media/pliio.svg" alt="三折页上，放射线从早到晚逐渐展开。" width="1400" height="788"></a><figcaption><span class="small">01.B</span> &nbsp; 三折光影卡</figcaption></figure></div>
-<div class="copy"><h3>纸灯还没拆封，怎样让人看见它亮起来的样子？</h3><div><p>灯罩从底座的一点向外张开。纸盒只印那簇扇形细线，拿掉灯光和质感，仍能看见展开的方向。</p><p>随盒折页把同一束线分成晨、午、暮三段。把纸张摊平，线束从窄到宽，手里的动作和灯罩的形态对应。</p></div></div>
+<div class="copy"><h3>纸灯还没拆封，怎样让人看见它亮起来的样子？</h3><div><p>灯罩从底座的一点向外张开。纸盒用扇形细线复述这道弧度，拿掉灯光和质感，仍能看见展开的方向。</p><p>随盒折页把同一束线分成晨、午、暮三段。把纸张摊平，线束从窄到宽，手里的动作和灯罩的形态对应。</p></div></div>
+<section class="proof" id="motion">
+<div class="proof-title"><h3>把折痕变成一个动作。</h3>
+<p>保留纸灯底部的支点，让光沿折痕向上展开。拖动进度条可以停在任一时刻，保存一张可改路径的矢量定格。</p></div>
+<div class="canvas" id="motion-art"></div>
+<div class="actions"><button id="motion-toggle" type="button">播放一次</button>
+<input id="motion-seek" type="range" min="0" max="1000" step="1" value="1000" aria-label="纸灯展开进度">
+<span class="small" id="motion-clock">4.2 / 4.2 s</span>
+<button id="motion-save" type="button">保存此帧 · SVG ↓</button></div>
+<span class="sub">4.2 秒网页动标。开启系统「减少动态效果」后，按钮改为逐段查看。</span>
+</section>
 <div class="tools"><a href="media/pliio.png" download>主视觉原图 · PNG ↓</a><a href="media/pliio.svg" download>延展源稿 · SVG ↓</a><a href="#zuzu">下一组 · ZUZU ↓</a></div>
 </article>
 <article id="zuzu">
@@ -28,6 +45,14 @@
 <div class="line"><h2>ZUZU</h2><p>罐底的半个果子，落在桌上刚好一整颗。</p></div>
 <div class="pair"><figure><a href="media/zuzu.png" data-label="ZUZU · 血橙与红柚罐装汽水" aria-label="放大：血橙与红柚罐装汽水"><img src="media/zuzu.jpg" alt="泳池边一立一卧的两罐汽水，乳白字标和橙、红柚剖面。" width="1100" height="619"></a><figcaption><span class="small">02.A</span> &nbsp; 血橙与红柚罐装汽水</figcaption></figure><figure><a href="media/zuzu.svg" data-label="ZUZU · 双口味杯垫" aria-label="放大：双口味杯垫"><img src="media/zuzu.svg" alt="血橙杯垫八瓣，红柚杯垫十二瓣。" width="1400" height="788"></a><figcaption><span class="small">02.B</span> &nbsp; 双口味杯垫</figcaption></figure></div>
 <div class="copy"><h3>两种相近的红，隔着冰柜能分清吗？</h3><div><p>血橙和红柚共用两行奶油色字标。半枚果切压在罐底，一款橙红、一款玫红。拉环里，还能再看到一个 U。</p><p>杯垫把半枚果切补成一圈。血橙八瓣，红柚十二瓣，再加一行口味名，颜色相近也有其他线索可找。</p></div></div>
+<section id="identity" class="proof">
+<div class="proof-title"><h3>给两种红，加一颗青柠。</h3>
+<p>保留双行字标、圆心和果皮宽度。青柠十瓣，放在八瓣的血橙与十二瓣的红柚之间。切到单色，看看还能靠什么分辨。</p></div>
+<div class="canvas" id="fruit-art"></div>
+<div class="actions"><label><input id="mono" type="checkbox">单色对照</label>
+<button id="fruit-save" type="button">下载三款杯垫 · SVG ↓</button></div>
+<span class="sub">杯垫系列设计，口味名为可编辑文字。新增青柠用于测试系列延展。</span>
+</section>
 <div class="tools"><a href="media/zuzu.png" download>主视觉原图 · PNG ↓</a><a href="media/zuzu.svg" download>延展源稿 · SVG ↓</a><a href="#ebb">下一组 · EBB ↓</a></div>
 </article>
 <article id="ebb">
@@ -35,9 +60,28 @@
 <div class="line"><h2>EBB</h2><p>一条退潮线，从海滩到口袋。</p></div>
 <div class="pair"><figure><a href="media/ebb.png" data-label="EBB · 潮滩艺术节路牌" aria-label="放大：潮滩艺术节路牌"><img src="media/ebb.jpg" alt="海滩上的蓝色 EBB 路牌，黄色箭头向右，波浪底边倒映在水上。" width="1100" height="619"></a><figcaption><span class="small">03.A</span> &nbsp; 潮滩艺术节路牌</figcaption></figure><figure><a href="media/ebb.svg" data-label="EBB · 东码头入场券" aria-label="放大：东码头入场券"><img src="media/ebb.svg" alt="主票与副券各有右向箭头、东码头字样与 0248 票号。" width="1400" height="788"></a><figcaption><span class="small">03.B</span> &nbsp; 东码头入场券</figcaption></figure></div>
 <div class="copy"><h3>入场券被撕开以后，留下的那一半还能指路吗？</h3><div><p>退潮时，钴蓝路牌下沿的起伏和水里倒影接在一起。四条细线贴着浪边走，黄箭头留在上方，不和波纹混在一起。</p><p>门票和副券各印一枚箭头、同一票号和目的地 EAST PIER。沿虚线撕开，只拿副券仍然能找到东码头。</p></div></div>
+<section class="proof" id="lab">
+<div class="proof-title"><h3>换一条路线，再撕开看。</h3>
+<p>把东码头换成西防波堤，检查路牌、门票和副券。箭头要转向，长地名不能截断，字标和票号不能镜像。</p></div>
+<div class="switches" role="radiogroup" aria-label="路线">
+<label><input name="route" type="radio" value="0" checked><span>东码头</span></label>
+<label><input name="route" type="radio" value="1"><span>西码头</span></label>
+<label><input name="route" type="radio" value="2"><span>西防波堤</span></label>
+<output id="route-caption" aria-live="polite"></output></div>
+<div class="station">
+<div id="placed" class="canvas"></div>
+<div class="station-parts"><div id="pass-art" class="canvas"></div>
+<div class="kept"><div id="stub-art" class="canvas"></div><div><h4>撕下以后</h4><p>只看手里这一截，地名、方向和票号都在。</p></div></div></div></div>
+<div class="actions"><button id="sign-save" type="button">路牌平面 ↓</button>
+<button id="pass-save" type="button">整票 ↓</button><button id="stub-save" type="button">副券 ↓</button><button id="logo-save" type="button">字标轮廓 ↓</button></div>
+<div id="handoff"><h3>交给下一位设计师</h3>
+<p>四个下载项均为 SVG。路牌、整票和副券按当前路线导出，地名是活字；字标和箭头由路径构成。潮滩场景仅演示摆放关系，不随平面稿导出。改字后请重新打开文件，确认地名末字、箭头和撕线之间有空隙。</p>
+</div>
+</section>
 <div class="tools"><a href="media/ebb.png" download>主视觉原图 · PNG ↓</a><a href="media/ebb.svg" download>延展源稿 · SVG ↓</a><a href="#top">回目录 ↑</a></div>
 </article>
 </main>
+<nav class="family" aria-label="Jee 系列"><div><h3>Jee Brand</h3><a aria-label="Jee Brand 作品集" href="https://jigongxian900-dotcom.github.io/jee-brand-skill/index.html">作品集 ↗</a><a aria-label="Jee Brand GitHub" href="https://github.com/jigongxian900-dotcom/jee-brand-skill">GitHub ↗</a></div><div><h3>Jee Charts</h3><a aria-label="Jee Charts 作品集" href="https://jigongxian900-dotcom.github.io/jee-charts-skill/portfolio/">作品集 ↗</a><a aria-label="Jee Charts GitHub" href="https://github.com/jigongxian900-dotcom/jee-charts-skill">GitHub ↗</a></div><div><h3>Jee PPT</h3><a aria-label="Jee PPT 作品集" href="https://jigongxian900-dotcom.github.io/jee-ppt-skill/">作品集 ↗</a><a aria-label="Jee PPT GitHub" href="https://github.com/jigongxian900-dotcom/jee-ppt-skill">GitHub ↗</a></div></nav>
 <footer><p>三个品牌均为虚构练习。主视觉使用 AI 生成，延展材料为原创矢量概念稿，可查看路径和文字。尚未打样，不代表实际商品、活动或客户委托。</p><a href="https://github.com/jigongxian900-dotcom/jee-brand-skill/blob/main/PUBLIC-RELEASE.md">安装 Jee Brand ↗</a></footer>
 <dialog aria-label="查看大图">
 <div class="info"><span id="caption"></span><button id="close" aria-label="关闭" autofocus>×</button></div>

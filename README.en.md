@@ -1,51 +1,140 @@
 # Jee Brand
 
-**[Visit the gallery ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)**　 [Install](#install)　 [Design exercises](CASEBOOK.md)　 [中文](README.md)
+Start with one telling product detail. Turn it into a key visual, an identity and a set of pieces that hold together in use.
 
-[![PLIIO lamp and insert, ZUZU cans and coasters, EBB sign and ticket](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
+**[Explore the gallery ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)** · [Try a route change](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Download the skill](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) · [Install and verify](#install-and-verify) · [中文](README.md)
 
-Put the lamp back in the box, lift the can off the table, tear a ticket in half. **What still tells you which brand it is?**
+[![A pleated lamp, two citrus cans and a festival sign with their companion artwork](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
 
-Jee Brand is an agent skill for developing visual identities. Start with a brief, packaging or approved brand assets. Work through a creative direction, a key visual and applications that someone else can keep editing.
+[01 · PLIIO · Motion](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion)　　 [02 · ZUZU · A product family](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity)　　 [03 · EBB · Sign and stub](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab)
 
-## Three studies
+Three fictional identities, three different tests. Each AI-generated concept visual is paired with original SVG artwork. Play the motion study, switch the ink or choose another destination, then download what you see.
 
-### 01　PLIIO　Paper lighting
+## Start with a design task
 
-[![A pleated shade next to an ochre carton](docs/media/pliio.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#pliio)
+| Your brief | See it in use | What to hand over |
+| --- | --- | --- |
+| Find a direction for a new product | [The folds on the PLIIO carton](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#pliio) | A brief, intended context and selected visual study. The example illustrates a direction, not market research |
+| Give a static identity a motion rule | [Unfold the lamp](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion) | [Web motion source](docs/studies.js) and the selected pose as SVG, not a complete commercial |
+| Add a flavour to a range | [Original pair](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#zuzu) → [three in a single ink](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity) | Three editable coasters, outlined lettering and live flavour names |
+| Coordinate signs and event tickets | [EBB in context](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ebb) → [change the route](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) | Separate SVGs for the sign face, ticket, stub and wordmark |
+| Hand work to another designer | [Recheck a stub](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#handoff) · [Physical case](assets/handoff/zhechao/README.md) · [Digital case](assets/handoff/huiqian/README.md) | Current assets, fixed details, editable fields and checks to repeat |
 
-The shade opens from a point on the base. An insert breaks that gesture into three moments: dawn, noon and dusk. Unfold the paper to see the whole day.
+Two other workflows in the skill cover [commerce imagery](references/commerce-gallery.md) and [checking existing brand assets](references/brand-fidelity.md). Those are guides, not claims about the three projects below.
 
-[View the pair ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#pliio) · [Original PNG](docs/media/pliio.png) · [Fold study SVG](docs/media/pliio.svg)
+## 01　PLIIO · An unopened box
 
-### 02　ZUZU　Citrus soda
+[![A luminous paper lamp next to a carton bearing the same fan of lines](docs/media/pliio.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#pliio)
 
-[![Two chilled cans by a swimming pool](docs/media/zuzu.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#zuzu)
+A shopper cannot switch on a boxed lamp. Fine lines on the carton hint at the shade. The insert splits that gesture into dawn, noon and dusk. On screen, the pleats open from the same hinge.
 
-The half fruit at the bottom of each can becomes a full circle on the coaster. Eight segments for blood orange, twelve for pink grapefruit, plus a written flavour name.
+[![One frame of the PLIIO motion study](docs/media/motion-still.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion)
 
-[View the pair ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#zuzu) · [Original PNG](docs/media/zuzu.png) · [Coasters SVG](docs/media/zuzu.svg)
+[Play the 4.2 s study ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion) · [Original PNG](docs/media/pliio.png) · [Fold study SVG](docs/media/pliio.svg)
 
-### 03　EBB　Low Tide Arts Festival
+**Try this prompt** with the fold study attached:
 
-[![A cobalt sign reflected on the foreshore](docs/media/ebb.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ebb)
+```text
+Use $jee-brand to add a Night panel to the attached PLIIO insert.
+Keep all three original panels and the wordmark. Let the fan close again.
+Deliver the full SVG and a preview of Night alone. Do not shrink the other
+panels to fit. Check the space between each fold and the lettering.
+```
 
-A cut edge follows the ripples of the tide. The arrow sits above them. The ticket repeats both details, keeping the destination, number and direction on the stub after admission.
+## 02　ZUZU · Can you tell the flavours apart in one ink?
 
-[View the pair ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ebb) · [Original PNG](docs/media/ebb.png) · [Ticket SVG](docs/media/ebb.svg)
+[![Two chilled cans and a U-shaped opening in the pull tab](docs/media/zuzu.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#zuzu)
 
-## Install
+The half citrus at the bottom of each can becomes a whole fruit on the coaster. Lime goes between blood orange and grapefruit. Keep the stacked letters and centre, change the number of segments. In one ink, eight, ten and twelve segments still accompany the flavour names.
 
-Run this from your project root in a host that supports project-level Agent Skills:
+[![Blood orange, lime and grapefruit with eight, ten and twelve segments](docs/media/identity-range.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity)
+
+[Switch inks and download ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity) · [Original PNG](docs/media/zuzu.png) · [Two-coaster SVG](docs/media/zuzu.svg)
+
+```text
+Use $jee-brand to add lime to the two attached ZUZU coasters.
+Draw ten segments, keep the stacked mark, centre and rind width.
+Return full-colour and one-ink SVGs with live flavour text.
+Show the three designs at small size. Which detail is hardest to read?
+```
+
+## 03　EBB · A ticket that still works after admission
+
+[![A cobalt wayfinding sign reflected on a tidal flat](docs/media/ebb.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ebb)
+
+**Change EAST PIER to WEST BREAKWATER.** The arrow turns left, the long name wraps on the stub and the number stays 0248. The image below shows a placement study and ticket artwork, not a fabricated installation.
+
+[![WEST BREAKWATER applied to a sign, a complete ticket and a detached stub](docs/media/route-compare.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab)
+
+[Switch routes and save four SVGs ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Original PNG](docs/media/ebb.png) · [East Pier ticket SVG](docs/media/ebb.svg)
+
+```text
+Use $jee-brand to change the attached EBB ticket to WEST BREAKWATER.
+Point both arrows left, keep 0248, all four contours and the wordmark.
+Do not mirror the whole ticket. Export the ticket and stub separately.
+Reopen them and check the last letter, arrow and perforation for clearance.
+```
+
+## How to review a handoff
+
+1. **Start with a decision.** Who uses the piece, where and for what action? For an existing identity, supply approved originals and mark the fixed elements. [Project brief](assets/project-form.md)
+2. **Judge the hardest application first.** Try the smallest stub, longest flavour name or narrowest panel before committing to a poster. [Direction selection](references/design-direction.md)
+3. **Change real content.** Distinguish imagery, outlined artwork and live fields. Reopen the file with a second version filled in. [Variable copy](references/variable-copy.md)
+4. **Separate the preview, editable artwork and production files.** Without dimensions and supplier confirmation, a study remains a concept. [Delivery guide](references/delivery-quality.md)
+
+| Inspect | Check in the file |
+| --- | --- |
+| Wordmark | Reverse only the arrow. EBB should not flip. The paths have editable nodes, not a typeable alphabet |
+| Live type | Change the destination or flavour. Recheck text width on the receiving device if system fonts differ |
+| Clearance | Use the longest valid name. Check the last letter against the arrow and perforation, then proof at final size |
+| Placement | Compare the flat sign with the placement study. Verify direction and cut edge, then confirm actual height, distance and mounting on site |
+| Delivery | Identify the version, locked details and editable fields. Have a second person change a copy and reopen the result |
+
+## Install and verify
+
+For the skill alone, download [4.39.0+public.1](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) (9,297,734 bytes) and [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt). Extract `jee-brand/` into a skills folder recognised by your host, such as `.agents/skills/` under the project root, then reload. Back up an existing installation first.
+
+```sh
+# macOS / Linux, from the folder containing both files
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+```powershell
+# Windows PowerShell. Compare the output with the value below.
+(Get-FileHash '.\jee-brand-4.39.0+public.1.zip' -Algorithm SHA256).Hash
+```
+
+```text
+4a269b8420d71b9b54cdf5d2bdf577f058ae6ce1eedbaebc8b4a80774ba7bfe8
+```
+
+The 87-file runtime archive excludes the gallery. To keep the latest public studies and the skill together, clone the full repository instead:
 
 ```sh
 git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
 ```
 
-Reload the skill, then try this:
+Open `docs/en.html` locally to view the work. If you installed only the release archive, try making a replacement card from the [included handoff assets](assets/handoff/zhechao/README.md).
 
-> Use $jee-brand to open docs/media/ebb.svg from the skill folder. Change EAST PIER to WEST PIER and point both arrows left. Keep the ticket number and the four tide lines. Save a new SVG and show the detached stub by itself. Can you read both the name and the direction?
+## Repository guide
 
-[Skill entry](SKILL.md) · [Installation and scope](PUBLIC-RELEASE.md) · [Release notes](RELEASE.md)
+| Path | Contents |
+| --- | --- |
+| [SKILL.md](SKILL.md) · [Public release guide](PUBLIC-RELEASE.md) | Skill entry, host requirements, installation and optional checks |
+| [assets](assets/) | Brief form, local workbench and two handoff exercises. Open downloaded HTML in a browser |
+| [references](references/brand-knowledge.md) · [evals](evals/README.md) | Scope, design methods and evaluation |
+| [scripts](scripts/) | Asset, change and print-area checks. They do not grade taste |
+| [docs](docs/) · [CASEBOOK.md](CASEBOOK.md) | Standalone gallery, interactive study source and exercises |
+| [Release](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.39.0%2Bpublic.1) | Fixed version and checksums. Earlier previews are historical |
 
-Image generation and file export depend on your host. These are fictional studies with AI-generated concept visuals and original SVG artwork, not client work or production proofs. The public edition is `4.39.0+public.1`. Publication does not itself grant commercial or redistribution rights. See [third-party notices and scope](PUBLIC-RELEASE.md).
+## Scope and rights
+
+This public edition is based on the general 4.39.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification. Public access does not grant blanket open-source, commercial or redistribution rights. The [upstream licence](references/artisan-source/LICENSE.txt) applies only to the material it covers. See the [release scope](PUBLIC-RELEASE.md).
+
+## More from Jee
+
+**Jee Brand** · [Brand gallery](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html) · [Exercises](CASEBOOK.md)
+
+**Jee Charts** · [Chart gallery](https://jigongxian900-dotcom.github.io/jee-charts-skill/portfolio/) · [GitHub](https://github.com/jigongxian900-dotcom/jee-charts-skill)
+
+**Jee PPT** · [Presentation gallery](https://jigongxian900-dotcom.github.io/jee-ppt-skill/) · [GitHub](https://github.com/jigongxian900-dotcom/jee-ppt-skill)

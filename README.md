@@ -1,51 +1,137 @@
 # Jee Brand
 
-**[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [安装](#安装)　 [三道设计练习](CASEBOOK.md)　 [English](README.en.md)
+从一件产品的独特细节出发，设计主视觉、品牌识别和换了场景仍然好用的物料。
 
-[![Jee Brand 作品集：PLIIO 折纸灯与折页，ZUZU 汽水与杯垫，EBB 路牌与门票](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
+**[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)　 [下载技能](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)　 [安装与核验](#安装与核验)　 [English](README.en.md)
 
-把纸灯收进盒子，把汽水留在餐桌，把门票撕去一半。**换了场景，什么还能让人认出这个品牌？**
+[![一盏折纸灯、两罐汽水、一块潮滩路牌，以及相应的三份平面延展](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
 
-Jee Brand 是一套品牌设计 Skill。给它新品简报、旧包装或经过授权的品牌原件，它可以和你一起定方向、做主视觉、设计配套物料，再把下一位设计师需要改的地方留下来。
+[01　PLIIO · 纸灯动标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)　　 [02　ZUZU · 三款杯垫](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)　　 [03　EBB · 路牌与票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)
 
-## 三组新作
+三个虚构品牌，三个不同的难题。画面使用 AI 生成的概念影像，延展稿是独立绘制的 SVG。点击上面的作品名，可以播放、换款、改方向，再把屏幕上选中的版本带走。
 
-### 01　PLIIO　纸灯与折页
+## 选一件要做的事
 
-[![纸灯亮起，盒上的一束线对应灯罩的折痕](docs/media/pliio.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio)
+| 你的任务 | 先看什么 | 可以交接什么 |
+| --- | --- | --- |
+| 新品还没有视觉方向 | [PLIIO 把灯罩的折痕移到外盒](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio) | 目标人群、使用场景、主张与视觉草样。案例展示选定方向，不冒充市场调查 |
+| 把静态标识做成动态识别 | [拉动折纸灯的进度条](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion) | [网页动效源码](docs/studies.js)、所选帧的 SVG；不是整支广告片 |
+| 给已有产品加第三种口味 | [ZUZU 原来两款](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu) → [三款单色对照](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity) | 三款可编辑杯垫、保留的字标轮廓、口味名活字 |
+| 同一活动要有路牌和门票 | [EBB 现场构思](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb) → [换到西防波堤](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) | 路牌平面、整票、副券、字标，分别导出 SVG |
+| 别人接手要能改文件 | [复查票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#handoff) · [折潮实物样包](assets/handoff/zhechao/README.md) · [回签数字样包](assets/handoff/huiqian/README.md) | 现行资产、改动范围、使用说明与复验方法 |
 
-灯罩从底座的一点向外展开。随盒卡把这个动作分成晨、午、暮三幅，沿折痕摊开才能看全。
+还有两条常见路线：[商品主图与详情页如何安排信息](references/commerce-gallery.md)、[已有品牌怎样核对原件](references/brand-fidelity.md)。它们是制作方法，不列为上面三个案例已经验证的成果。
 
-[对照灯与折页 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio)　 [主视觉原图](docs/media/pliio.png)　 [折页源稿 SVG](docs/media/pliio.svg)
+## 01　PLIIO｜还没拆盒，先看见灯的形状
 
-### 02　ZUZU　柑橘汽水
+[![酒红色绒面上的折纸灯和纸盒](docs/media/pliio.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio)
 
-[![血橙与红柚两款汽水，罐底各有半枚果切](docs/media/zuzu.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu)
+送礼的人看不到开灯效果。盒上留下一束从同一点散开的线，随盒折页再把它分成晨、午、暮。网页里这束线绕着同一个底座展开。**物料变了，支点没变。**
 
-半枚果切从罐底落到杯垫上，变成完整的一圈。血橙八瓣，红柚十二瓣。两款颜色相近，仍有瓣数和口味名可辨。
+[![可暂停、拖动、导出静帧的折纸灯动标](docs/media/motion-still.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)
 
-[对照罐身与杯垫 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu)　 [主视觉原图](docs/media/zuzu.png)　 [杯垫源稿 SVG](docs/media/zuzu.svg)
+[播放 4.2 秒动标 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion) · [看主视觉原图](docs/media/pliio.png) · [下载三折页 SVG](docs/media/pliio.svg)
 
-### 03　EBB　潮滩艺术节
+**复制给支持 Agent Skills 的助手**，附上链接中的折页文件：
 
-[![钴蓝路牌与湿沙中起伏的倒影](docs/media/ebb.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb)
+```text
+用 $jee-brand 为 PLIIO 折页加一页 Night。保留原来的三折和字标，
+第四折让线束重新合起来。请交摊开的完整 SVG 和只看末折的预览。
+不要把旧画面压窄；检查每一条折线与字的间距。
+```
 
-路牌下缘剪出潮线，箭头单独留在上方。门票沿虚线撕开，副券上仍有同一个目的地、票号和方向。
+## 02　ZUZU｜只用一种油墨，三种口味还有区别吗？
 
-[对照路牌与门票 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb)　 [主视觉原图](docs/media/ebb.png)　 [门票源稿 SVG](docs/media/ebb.svg)
+[![泳池边的血橙、红柚汽水和藏在拉环里的 U](docs/media/zuzu.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu)
 
-## 安装
+罐底的半个果子在杯垫上补成一圈。新口味青柠放在血橙和红柚之间，保留双行字标和圆心，改变果瓣数。切换到单色，八瓣、十瓣、十二瓣与口味名还在。
 
-在支持项目级 Agent Skills 的宿主中，从项目根目录执行：
+[![三种口味杯垫，保留相同字标，果瓣数不同](docs/media/identity-range.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)
+
+[切换单色并下载 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity) · [看主视觉原图](docs/media/zuzu.png) · [原始双款杯垫 SVG](docs/media/zuzu.svg)
+
+```text
+用 $jee-brand 从我附上的两款 ZUZU 杯垫延展青柠味，画成十瓣。
+保持双行字标、圆心和果皮宽度。交三款并列的彩色和单色 SVG，
+保留口味名为活字，另给缩小预览，找出最难读的一处。
+```
+
+## 03　EBB｜撕过的门票，依然能指路
+
+[![潮滩上钴蓝路牌的波浪下缘与倒影](docs/media/ebb.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb)
+
+**把 EAST PIER 换成 WEST BREAKWATER。** 箭头从右转左，副券的地名换成两行，票号仍是 0248。只拿手中这一截，也能读到目的地。下面是互动页的摆放示意和票样，不是施工照片。
+
+[![西防波堤的路牌、带虚线的整票与独立副券](docs/media/route-compare.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)
+
+[试三条路线，分别下载四个文件 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) · [看主视觉原图](docs/media/ebb.png) · [原始东码头门票 SVG](docs/media/ebb.svg)
+
+```text
+用 $jee-brand 把所附 EBB 门票改成 WEST BREAKWATER，箭头向左。
+保留票号 0248、四条潮线和字标。主票、副券分别检查，不能整张镜像。
+交整票和独立副券 SVG，再打开导出稿检查地名末字、箭头、撕线间距。
+```
+
+## 从简报到交件
+
+1. **先说清选择。** 谁用、在哪里用、希望他完成什么动作？给已有品牌做延展时，附可使用的标志、包装或近期原作，说明不可改的部分。[项目单](assets/project-form.md)
+2. **用最难的物料选方向。** 海报好看还不够。把设计放到最小的副券、最长的口味名或最窄的盒面，观察哪条线索仍然成立。[选样方法](references/design-direction.md)
+3. **做一件能改的样品。** 分清角色：影像负责光线和材质，路径负责标志和轮廓，活字负责会变化的字段。换一个真实内容再复开。[可变文案](references/variable-copy.md)
+4. **交件前做下列检查。** 网页示意、可编辑文件和生产文件分开列，缺少尺寸或供应商确认就先交概念稿。[交付标准](references/delivery-quality.md)
+
+| 审核点 | 打开文件怎么查 |
+| --- | --- |
+| 字标 | 只反转箭头，EBB 字标仍正向。轮廓可改节点，不是可输入任意字母的字体 |
+| 活字 | 选中地名或口味名改字，换设备检查系统字体替换后的字宽 |
+| 净空 | 用最长地名复查字尾、箭头和撕线。屏上看得开，仍需按目标尺寸打样 |
+| 摆放 | 把导视平面和潮滩示意并排，核对方向与底边；实际高度、距离、固定方式待现场复核 |
+| 交付 | 按用途列文件名、版本、固定项和可改项；接手者另存修改，重新打开后再验 |
+
+## 安装与核验
+
+**只安装技能：** 下载 [4.39.0+public.1 公开发行包](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)（9,297,734 字节）及 [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt)。将解压得到的 `jee-brand/` 放入宿主识别的技能目录，例如项目的 `.agents/skills/`，重新加载。已有同名安装请先备份。
+
+```sh
+# macOS / Linux，与 SHA256SUMS.txt 放在同一目录
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+```powershell
+# Windows PowerShell，输出与下方摘要逐位对照
+(Get-FileHash '.\jee-brand-4.39.0+public.1.zip' -Algorithm SHA256).Hash
+```
+
+```text
+4a269b8420d71b9b54cdf5d2bdf577f058ae6ce1eedbaebc8b4a80774ba7bfe8
+```
+
+**同时保留作品集和样例：** 发行 ZIP 是 87 个文件的运行包，不含网页。若要离线看展或改示例，可改用下列方式取得完整公开仓库：
 
 ```sh
 git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
 ```
 
-重新加载技能后，拿一张副券试试：
+浏览器打开 `docs/index.html` 即可。首次试运行也可让助手拿 [折潮原件](assets/handoff/zhechao/README.md) 做一张更换卡，无需下载作品集。
 
-> 用 $jee-brand 打开技能目录中的 docs/media/ebb.svg，把东码头改为向左走的西码头。主票和副券都要改，保留票号和四条潮线。交一份新的 SVG，再单独展示撕开后的副券，检查方向和地名能不能一起看清。
+## 文件在哪里
 
-[更多练习](CASEBOOK.md) · [项目单](assets/brief-workbench.html) · [使用说明与手动安装](PUBLIC-RELEASE.md) · [技能入口](SKILL.md) · [版本记录](RELEASE.md)
+| 入口 | 用途 |
+| --- | --- |
+| [SKILL.md](SKILL.md) · [公开说明](PUBLIC-RELEASE.md) | 技能入口、运行环境、安装和可选检查 |
+| [assets](assets/) | 项目单、本地工作台及两套交接练习。HTML 下载后在浏览器打开 |
+| [references](references/brand-knowledge.md) · [evals](evals/README.md) | 工作范围、设计依据、选样和评测 |
+| [scripts](scripts/) | 品牌包、改动和印面检查。程序不对审美下结论 |
+| [docs](docs/) · [CASEBOOK.md](CASEBOOK.md) | 独立作品站、生成互动稿的源码与练习 |
+| [发布记录](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.39.0%2Bpublic.1) | 固定版本和校验文件。旧预览只作历史记录 |
 
-项目单下载后在本地浏览器打开。图像生成与导出能力取决于宿主。三组作品均为虚构练习，主视觉使用 AI 生成，SVG 为独立绘制的可编辑概念稿，未经打样。公开版 `4.39.0+public.1` 的使用范围及第三方材料许可见[公开发行说明](PUBLIC-RELEASE.md)。
+## 使用边界
+
+此公开版基于 4.39.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。公开展示和试用不自动授予商用、再发行或整库开源许可。[上游许可](references/artisan-source/LICENSE.txt)仅适用于相应材料，详见[发行范围](PUBLIC-RELEASE.md)。
+
+## Jee 系列
+
+**Jee Brand**　[看品牌作品](https://jigongxian900-dotcom.github.io/jee-brand-skill/) · [设计练习](CASEBOOK.md)
+
+**Jee Charts**　[看图表作品](https://jigongxian900-dotcom.github.io/jee-charts-skill/portfolio/) · [GitHub](https://github.com/jigongxian900-dotcom/jee-charts-skill)
+
+**Jee PPT**　[看演示作品](https://jigongxian900-dotcom.github.io/jee-ppt-skill/) · [GitHub](https://github.com/jigongxian900-dotcom/jee-ppt-skill)
