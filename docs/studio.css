@@ -76,3 +76,5 @@ figcaption{font-size:13px;padding:8px 0 15px}.pair a::after{bottom:-39px}.copy{m
 footer{display:block;margin-top:64px}.info{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}img{transition:none}.mosaic a:hover img,.pair figure a:hover img{transform:none}}
+
+footer p a{white-space:normal;display:inline;font-size:inherit;text-decoration:underline;text-underline-offset:.15em}

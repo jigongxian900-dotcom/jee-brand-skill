@@ -1,5 +1,7 @@
 # Jee Brand · 公开发行说明
 
+当前 main 包含[自有 Skill 的非商业许可](LICENSE)和[商用授权说明](COMMERCIAL.md)。旧标签和发行 ZIP 仍沿用其原说明。
+
 **4.39.0+public.1** 是基于 4.39.0 的通用发行版。适合做新品牌、更新旧识别、制作包装与传播物料，或把现有资产交给下一位设计师。无需专用品牌素材库；要复刻现有商品、角色或字标，请使用已获准的原件。
 
 ## 安装
@@ -10,7 +12,7 @@
 git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
 ```
 
-也可从 GitHub 下载 ZIP，解压后将包含 `SKILL.md` 的目录命名为 `jee-brand`，放入宿主识别的技能目录，再重新加载技能。已有同名安装时先备份；不要把两个版本的文件混用。手动精简安装须一并保留 `SKILL.md`、`PUBLIC-RELEASE.md`、`RELEASE.md`、`agents/`、`assets/`、`evals/`、`references/` 和 `scripts/`。作品集网页和旧预览不参与运行。
+也可从 GitHub 下载 ZIP，解压后将包含 `SKILL.md` 的目录命名为 `jee-brand`，放入宿主识别的技能目录，再重新加载技能。已有同名安装时先备份；不要把两个版本的文件混用。手动精简安装当前版须一并保留 `LICENSE`、`COMMERCIAL.md`、`SKILL.md`、`PUBLIC-RELEASE.md`、`RELEASE.md`、`agents/`、`assets/`、`evals/`、`references/` 和 `scripts/`。作品集网页和旧预览不参与运行。
 
 ## 试一件真能交接的东西
 
@@ -40,4 +42,4 @@ python scripts/search_styles.py 编辑 --limit 3
 - 保留通用制作流程、风格与案例研究、选型、项目单、交接检查和评测。品牌核对改用[通用原件检查](references/brand-fidelity.md)。不含特定机构的内部规范、客户项目原件、第三方模板图或私有历史。
 - 折潮、回签、间刻为虚构练习。样包中原图用于演示，不证明真实商品、客户关系、市场成效或生产条件。引用的品牌、商标及外链作品属于相应权利人。
 - 随包的 [Claude Artisan 风格索引](references/artisan-source/catalog.json) 来自[固定版本的原始目录](https://github.com/ara-mkr/claude-artisan/blob/ae6d3add319e7be885f8b02fc0feec8085b0bfc1/design-language/scripts/style_catalog.json)，保留[原许可与版权声明](references/artisan-source/LICENSE.txt)。该许可仅适用于对应上游材料。
-- 本仓库公开展示，提供安装和试用。公开可见不等于整库采用第三方开源许可，也不代表获得商用或再发行授权。
+- 当前版自有 Skill 部分按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。商用超出许可范围的，须先取得[单独书面授权](COMMERCIAL.md)。作品、样包和第三方素材维持原有权利状态。

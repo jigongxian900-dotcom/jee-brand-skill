@@ -2,7 +2,9 @@
 
 Start with one telling product detail. Turn it into a key visual, an identity and a set of pieces that hold together in use.
 
-**[Explore the gallery ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)** · [Try a route change](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Download the skill](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) · [Install and verify](#install-and-verify) · [中文](README.md)
+**[Explore the gallery ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)** · [Try a route change](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Download current source](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip) · [Install and verify](#install-and-verify) · [中文](README.md)
+
+Project-owned Skill: [PolyForm Noncommercial 1.0.0](LICENSE) · [Commercial licensing and scope](COMMERCIAL.md#english) · Artwork and third-party materials are separate.
 
 [![Five identity studies for a lamp, a drink, a tidal festival, a fragrance and a repair workshop](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
 
@@ -127,7 +129,20 @@ The demo runs locally. It does not look up jobs or send notifications. [View bot
 
 ## Install and verify
 
-For the skill alone, download [4.39.0+public.1](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) (9,297,734 bytes) and [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt). Extract `jee-brand/` into a skills folder recognised by your host, such as `.agents/skills/` under the project root, then reload. Back up an existing installation first.
+**Current version:** [Download the main source archive](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip). Rename the folder containing `SKILL.md` to `jee-brand`, place it under `.agents/skills/` and reload. Or clone it with Git. Back up any prior installation first and keep [LICENSE](LICENSE), [COMMERCIAL.md](COMMERCIAL.md#english) and upstream notices.
+
+```sh
+git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
+```
+
+Open `docs/en.html` locally to view the work. Try making a replacement card from the [included handoff assets](assets/handoff/zhechao/README.md).
+
+<details>
+<summary>Previous ZIP and checksum · 4.39.0+public.1</summary>
+
+The checksum below is only for the original 87-file runtime archive, not the changing main branch. That archive predates this grant, excludes the gallery and retains its original terms.
+
+**Historical archive:** To reproduce the earlier release, download [4.39.0+public.1](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) (9,297,734 bytes) and [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt). Extract `jee-brand/` into a skills folder recognised by your host, such as `.agents/skills/` under the project root, then reload. Back up an existing installation first.
 
 ```sh
 # macOS / Linux, from the folder containing both files
@@ -143,13 +158,7 @@ shasum -a 256 -c SHA256SUMS.txt
 4a269b8420d71b9b54cdf5d2bdf577f058ae6ce1eedbaebc8b4a80774ba7bfe8
 ```
 
-The 87-file runtime archive excludes the gallery. To keep the latest public studies and the skill together, clone the full repository instead:
-
-```sh
-git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
-```
-
-Open `docs/en.html` locally to view the work. If you installed only the release archive, try making a replacement card from the [included handoff assets](assets/handoff/zhechao/README.md).
+</details>
 
 ## Repository guide
 
@@ -164,7 +173,9 @@ Open `docs/en.html` locally to view the work. If you installed only the release 
 
 ## Scope and rights
 
-This public edition is based on the general 4.39.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification. Public access does not grant blanket open-source, commercial or redistribution rights. The [upstream licence](references/artisan-source/LICENSE.txt) applies only to the material it covers. See the [release scope](PUBLIC-RELEASE.md).
+This public edition is based on the general 4.39.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification.
+
+The project-owned Skill is offered under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use outside its grant requires [separate written permission](COMMERCIAL.md#english). Work, media, sample assets and third-party content are not relicensed. The Claude Artisan index keeps its [upstream MIT licence](references/artisan-source/LICENSE.txt). Earlier copies retain their terms. See the [release scope](PUBLIC-RELEASE.md).
 
 ## More from Jee
 

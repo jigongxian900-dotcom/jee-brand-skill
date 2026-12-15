@@ -1,4 +1,8 @@
-# Jee Brand · 4.39.0+public.1
+# Jee Brand · 发行记录
+
+当前 main 新增 [PolyForm Noncommercial License 1.0.0](LICENSE) 与[商用授权说明](COMMERCIAL.md)，仅适用于列明的自有 Skill 部分。以下历史标签和 ZIP 未改写。
+
+## 4.39.0+public.1
 
 公开版以 4.39.0 的通用品牌设计流程为基础。入口为 [SKILL.md](SKILL.md)，安装名 `jee-brand`。这次从制作单件概念稿扩展到完整方向选择、设计、跨触点延展和源件复查。
 

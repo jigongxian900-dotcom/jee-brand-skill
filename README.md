@@ -2,7 +2,9 @@
 
 从一件产品的独特细节出发，设计主视觉、品牌识别和换了场景仍然好用的物料。
 
-**[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)　 [下载技能](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)　 [安装与核验](#安装与核验)　 [English](README.en.md)
+**[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)　 [下载当前版](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip)　 [安装与核验](#安装与核验)　 [English](README.en.md)
+
+自有 Skill：[PolyForm Noncommercial 1.0.0](LICENSE) · [商用授权与适用范围](COMMERCIAL.md) · 作品及第三方材料另计。
 
 [![灯具、饮品、潮滩艺术节、香氛与衣物修补五组品牌概念](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
 
@@ -124,7 +126,20 @@
 
 ## 安装与核验
 
-**只安装技能：** 下载 [4.39.0+public.1 公开发行包](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)（9,297,734 字节）及 [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt)。将解压得到的 `jee-brand/` 放入宿主识别的技能目录，例如项目的 `.agents/skills/`，重新加载。已有同名安装请先备份。
+**当前版**：下载 [main 源码包](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip)，解压后将含 `SKILL.md` 的目录改名为 `jee-brand`，放到项目的 `.agents/skills/` 下并重新加载。也可以用 Git 克隆。请先备份同名目录，并保留 [LICENSE](LICENSE)、[COMMERCIAL.md](COMMERCIAL.md) 与上游声明。
+
+```sh
+git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
+```
+
+浏览器打开 `docs/index.html` 即可。首次试运行也可让助手拿 [折潮原件](assets/handoff/zhechao/README.md) 做一张更换卡。
+
+<details>
+<summary>旧版 ZIP 与校验值 · 4.39.0+public.1</summary>
+
+以下校验值只对应旧版 87 文件运行包，不适用于会更新的 main。旧包不含作品站及此次新增的许可文件，沿用原发行说明。
+
+**历史归档：** 如需复现旧版，下载 [4.39.0+public.1 公开发行包](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)（9,297,734 字节）及 [SHA256SUMS.txt](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/SHA256SUMS.txt)。将解压得到的 `jee-brand/` 放入宿主识别的技能目录，例如项目的 `.agents/skills/`，重新加载。已有同名安装请先备份。
 
 ```sh
 # macOS / Linux，与 SHA256SUMS.txt 放在同一目录
@@ -140,13 +155,7 @@ shasum -a 256 -c SHA256SUMS.txt
 4a269b8420d71b9b54cdf5d2bdf577f058ae6ce1eedbaebc8b4a80774ba7bfe8
 ```
 
-**同时保留作品集和样例：** 发行 ZIP 是 87 个文件的运行包，不含网页。若要离线看展或改示例，可改用下列方式取得完整公开仓库：
-
-```sh
-git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/skills/jee-brand
-```
-
-浏览器打开 `docs/index.html` 即可。首次试运行也可让助手拿 [折潮原件](assets/handoff/zhechao/README.md) 做一张更换卡，无需下载作品集。
+</details>
 
 ## 文件在哪里
 
@@ -161,7 +170,9 @@ git clone https://github.com/jigongxian900-dotcom/jee-brand-skill.git .agents/sk
 
 ## 使用边界
 
-此公开版基于 4.39.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。公开展示和试用不自动授予商用、再发行或整库开源许可。[上游许可](references/artisan-source/LICENSE.txt)仅适用于相应材料，详见[发行范围](PUBLIC-RELEASE.md)。
+此公开版基于 4.39.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。
+
+自有 Skill 部分按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。许可范围外的商业使用，请先取得[单独书面授权](COMMERCIAL.md)。作品、媒体、样包及第三方内容不随之改授，Claude Artisan 索引仍遵循[上游 MIT](references/artisan-source/LICENSE.txt)。旧版本沿用原条款。[发行范围](PUBLIC-RELEASE.md)
 
 ## Jee 系列
 

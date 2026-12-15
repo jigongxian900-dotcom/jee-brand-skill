@@ -12,3 +12,5 @@ assets/*.html text eol=lf
 assets/*.md text eol=lf
 references/*.json text eol=lf
 references/*.md text eol=lf
+LICENSE -text
+COMMERCIAL.md text eol=lf
