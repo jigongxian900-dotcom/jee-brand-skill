@@ -6,13 +6,19 @@
 
 自有 Skill：[PolyForm Noncommercial 1.0.0](LICENSE) · [商用授权与适用范围](COMMERCIAL.md) · 作品及第三方材料另计。
 
-[![灯具、饮品、潮滩艺术节、香氛与衣物修补五组品牌概念](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
+[![RIVT 织唛与两道修补线，点击看概念短片](docs/media/rivt-film.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)
+
+**[观看 15 秒概念短片 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)** · [看 5 秒节选](docs/media/rivt-film-preview.gif) · [亲手改工单](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
+
+RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页。开场是概念影像，工单画面用互动案例实际导出的 SVG。
+
+## 五组原创品牌概念
 
 [01　PLIIO · 纸灯动标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)　　 [02　ZUZU · 三款杯垫](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)　　 [03　EBB · 路牌与票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)
 
 [04　OVRA · 试香纸套](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent)　　 [05　RIVT · 工坊挂签与取件页](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
 
-五个虚构品牌，五个不同的设计难题。主视觉是 AI 生成的概念影像，应用稿是独立绘制的矢量图。点进作品，试着换一款香、改一个工单号，再把选中的版本存成 SVG。
+五个虚构品牌，五个不同的设计难题。[查看五案总览图](docs/media/series-two.jpg)。主视觉是 AI 生成的概念影像，应用稿是独立绘制的矢量图。点进作品，试着换一款香、改一个工单号，再把选中的版本存成 SVG。
 
 ## 选一件要做的事
 

@@ -1,0 +1,16 @@
+/* Presentation of the existing RIVT fictional concept film. No autoplay. */
+.film-main{max-width:1200px;margin:0 auto}
+.film-main .crumb{margin:42px 0 12px;text-transform:uppercase;letter-spacing:.10em;font-family:"Courier New",monospace;font-size:13px}
+.film-main h1{font-family:Arial,sans-serif;font-size:clamp(35px,6.7vw,96px);font-weight:750;line-height:1;letter-spacing:-.055em}
+.film-main .intro{font-size:clamp(16px,2vw,23px);line-height:1.45;color:var(--soft);max-width:52ch;margin:12px 0 26px}
+.film-frame{width:100%;margin:0}
+.film-frame video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#122537}
+.film-frame figcaption{display:flex;justify-content:space-between;align-items:center;gap:6px 20px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:10px 0;font-size:14px;color:var(--soft)}
+.film-frame a{font-weight:700}
+.film-context{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:30px 0 44px}
+.film-context h2{font-size:28px;line-height:1.1;margin:12px 0}
+.film-context p{font-size:16px;line-height:1.55;color:var(--soft)}
+.film-context div+div{border-left:1px solid var(--rule);padding-left:24px}
+.film-main footer{display:block;margin-top:22px}
+.film-main footer p{max-width:78ch}
+@media(max-width:700px){.film-main .crumb{margin-top:22px}.film-main h1{letter-spacing:-.035em}.film-context{grid-template-columns:1fr;gap:18px;margin:20px 0}.film-context div+div{border-left:0;border-top:1px solid var(--rule);padding:14px 0 0}.film-context h2{font-size:23px}.film-frame figcaption{display:block}.film-frame figcaption a{display:flex;align-items:center}}

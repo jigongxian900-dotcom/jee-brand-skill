@@ -6,13 +6,19 @@ Start with one telling product detail. Turn it into a key visual, an identity an
 
 Project-owned Skill: [PolyForm Noncommercial 1.0.0](LICENSE) · [Commercial licensing and scope](COMMERCIAL.md#english) · Artwork and third-party materials are separate.
 
-[![Five identity studies for a lamp, a drink, a tidal festival, a fragrance and a repair workshop](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
+[![RIVT woven mark and two stitches, watch the concept film](docs/media/rivt-film.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/film-en.html)
+
+**[Play the 15-second concept film ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/film-en.html)** · [Watch a five-second preview](docs/media/rivt-film-preview.gif) · [Edit the sample job](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#repair)
+
+RIVT follows two bar tacks from denim to a woven mark, a repair record and a pickup view. The opening is a concept image; the job artwork comes from the live SVG exports.
+
+## Five original identity studies
 
 [01 · PLIIO · Motion](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion)　　 [02 · ZUZU · A product family](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity)　　 [03 · EBB · Sign and stub](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab)
 
 [04 · OVRA · Discovery sleeves](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#scent)　　 [05 · RIVT · Repair and pickup](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#repair)
 
-Five fictional identities, each with a different design problem. Original vector applications sit alongside AI-generated concept imagery. Pick a fragrance or change a repair number, then download the artwork for your selection.
+Five fictional identities, each with a different design problem. [View all five covers together](docs/media/series-two.jpg). Original vector applications sit alongside AI-generated concept imagery. Pick a fragrance or change a repair number, then download the artwork for your selection.
 
 ## Start with a design task
 
