@@ -1,12 +1,37 @@
-# jee-brand 作品集 · Jee吉吉
+# Jee Brand　看完作品，改一件试试
 
-[在 Jee 作品选集里逐张查看 ↗](https://jigongxian900-dotcom.github.io/jee-charts-skill/studio/#brand)
+[回作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)　 [安装](README.md#安装)　 [English](README.en.md)
 
-三组原创虚构项目。产品照片为摄影风格视觉，不代表量产商品。独立海报和物料由既有原创影像素材重新构图，可分别查看。
+三道题都从延展稿开始。使用安装目录里的原件，另存改稿，不要覆盖源文件。主视觉是 PNG；延展稿是含有路径和文字的 SVG。字标由路径构成，图中文字使用系统字体，换机器后请复查字宽。
 
-- [折麦](README.md#01-折麦-zhemai--食品品牌与零售)：燕麦脆片、双层断面、货架识别和电商次图。
-- [雨后场](README.md#02-雨后场-after-rain--香氛识别)：产品主视觉、包装和试香纸，以雨纹统一。
-- [嵌光](README.md#03-嵌光-inlay--美妆电商)：产品、取膏与膏体近景。
-- [30 秒短片](media/jee-portfolio/jee-brand-showreel.mp4)：从脆片断面、雨纹到膏体扫光，独立横版，带独立配乐。[关键帧](media/jee-portfolio/jee-brand-reel-keyframes.jpg)。
+## 01　PLIIO：再加一个时刻
 
-想试跑，先打开[折麦练习简报](examples/oat-crisp.md)。不需要这三套原稿，也能用自己的产品跑主视觉和一件应用。
+[![PLIIO 晨、午、暮三折页](docs/media/pliio.svg)](docs/media/pliio.svg)
+
+[主视觉](docs/media/pliio.png) · [折页原件](docs/media/pliio.svg)
+
+> 用 $jee-brand 为 PLIIO 增加 Night 一折。前面三折保持不动，最后一折让线束重新合拢。用一张摊开的完整稿和一张独立的末折说明你的设计。
+
+**看哪里：** 第四折要有完整边距，不能把三折整体压窄腾位置。单看末折，也要能看出它和灯罩从同一个点展开。
+
+## 02　ZUZU：第三种口味
+
+[![ZUZU 双口味杯垫](docs/media/zuzu.svg)](docs/media/zuzu.svg)
+
+[主视觉](docs/media/zuzu.png) · [杯垫原件](docs/media/zuzu.svg)
+
+> 用 $jee-brand 为 ZUZU 增加青柠味杯垫。沿用双行字标，另画一套不同瓣数的果切。把三款排在一起，再给我一张单色对照图。
+
+**看哪里：** 血橙八瓣、红柚十二瓣，新口味不能和它们相同。关掉颜色后，口味名是否仍清楚？字标与圆心是否一致？
+
+## 03　EBB：方向变了
+
+[![EBB 东码头门票和副券](docs/media/ebb.svg)](docs/media/ebb.svg)
+
+[主视觉](docs/media/ebb.png) · [门票原件](docs/media/ebb.svg)
+
+> 用 $jee-brand 把东码头改为西码头，方向由右改左。保留票号 0248 和四条潮线。把主票、副券分别展示，检查各自能否单独指路。
+
+**看哪里：** 两个箭头都向左、两处地名都为 WEST PIER，字标和票号不能因整体镜像而反过来。虚线不能切到读者需要的信息。
+
+上述样例为虚构概念。设计文件不含生产刀模、出血与设备参数。需要实物时，另向供应商确认规格。
