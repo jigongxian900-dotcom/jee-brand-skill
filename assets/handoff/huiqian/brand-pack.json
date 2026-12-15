@@ -1,0 +1,52 @@
+{
+  "brand": "回签",
+  "version": "1.0",
+  "scope": "仓储软件演示",
+  "notes": {
+    "receiving": "收货动作",
+    "damage": "待核动作",
+    "reject-crop": "退回裁切"
+  },
+  "assets": [
+    {
+      "file": "site.html",
+      "role": "site",
+      "status": "reference",
+      "purpose": "完整网站原作 / 源件",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "ddea5e1a7db1f53092472caef6757b48f0e58ce6d1b681330e3e83ea0adf7b94"
+    },
+    {
+      "file": "receiving.png",
+      "role": "receiving",
+      "status": "selected",
+      "purpose": "生成场景图：交接",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "e87e9b20cd7ca52324dd3f1f3336ef0df147cdc346d27a16ca59c120b00d9a17"
+    },
+    {
+      "file": "damage.png",
+      "role": "damage",
+      "status": "selected",
+      "purpose": "生成场景图：贴待核标签",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "db20a737dd8fde9c5364076e3153f65df07ce3cbac4b9ea654978a34ca766e37"
+    },
+    {
+      "file": "reject-crop.svg",
+      "role": "reject-crop",
+      "status": "rejected",
+      "purpose": "基于收货原图的宽幅裁切反例",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "513685b6064d306e16ee48601586b8c5ec1d9a35035ded4d89df17be965b7a91"
+    }
+  ],
+  "currentRoles": [
+    "receiving",
+    "damage"
+  ]
+}

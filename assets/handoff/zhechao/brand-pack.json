@@ -1,0 +1,86 @@
+{
+  "brand": "折潮",
+  "version": "1.0.1",
+  "scope": "虚构骑行包 VI",
+  "notes": {
+    "label": "32 × 14 mm 宽高是画板几何",
+    "join": "安装点与外片是同一机械关系"
+  },
+  "assets": [
+    {
+      "file": "vi.html",
+      "role": "vi",
+      "status": "reference",
+      "purpose": "完整 VI 原作 / 源件",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "41a97eb11da4a21463e8c08a24de622239d2a8935ae8c318e04fcee0d8b11680"
+    },
+    {
+      "file": "bike.png",
+      "role": "product-photo",
+      "status": "selected",
+      "purpose": "生成产品情境图",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "204d4624621be6772bdd96d359e5d8aa79ae50d33091acc22e5abefdcce2cc9e"
+    },
+    {
+      "file": "mark.svg",
+      "role": "mark",
+      "status": "selected",
+      "purpose": "原创图形主标",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "b6f5e19ccc27b4f46b74e86d874a9488b43d2e114c8550f90cbc36dd419bce00"
+    },
+    {
+      "file": "mark-mono.svg",
+      "role": "mark-mono",
+      "status": "selected",
+      "purpose": "原创单色图形标",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "ad950236c918f71eaaff21d00fcb1208d4f3675d230a42812727677f27135829"
+    },
+    {
+      "file": "woven-label-art.svg",
+      "role": "label-art",
+      "status": "selected",
+      "purpose": "32 × 14 mm 织唛画稿",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "adc633a0049ec4fef6ceac8bd1f2f9062a7ef5a9cfe48884dd7cc4e9d9d6731b",
+      "widthMm": 32,
+      "heightMm": 14
+    },
+    {
+      "file": "woven-label-guides.svg",
+      "role": "label-guides",
+      "status": "reference",
+      "purpose": "参考层",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "bd74344e8b8eaddd8ca31e6d7f2efac4a6863dd287b8d62135393dac6dfeaae4",
+      "widthMm": 32,
+      "heightMm": 14
+    },
+    {
+      "file": "woven-label-study.svg",
+      "role": "label-flat",
+      "status": "superseded",
+      "purpose": "合层示意；不作为画稿源件",
+      "origin": "本项目原创或生成",
+      "use": "本地设计示范",
+      "sha256": "2b699dbdfc10b810e16019fbe26203a8f0bfbe912c167a1568997173e340ce86",
+      "widthMm": 32,
+      "heightMm": 14
+    }
+  ],
+  "currentRoles": [
+    "product-photo",
+    "mark",
+    "mark-mono",
+    "label-art"
+  ]
+}

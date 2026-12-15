@@ -1,0 +1,4 @@
+interface:
+  display_name: "jee-brand"
+  short_description: "自主确定品牌视觉方向，制作、延展和审阅品牌作品"
+  default_prompt: "用 $jee-brand 帮我做这个品牌。按已知目标直接开工，参照专业原作，自主选定并交付最有辨识度的方案。保留我明确指定的确认点。"

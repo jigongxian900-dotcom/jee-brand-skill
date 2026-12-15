@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>品牌项目开工</title>
+<style>
+:root{--font-size-base:16px;--paper:#f4f1e9;--ink:#12172a;--blue:#263ec5;--line:#cbc6ba;--white:#fbf9f2;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;padding:clamp(16px,5vw,74px);background:var(--paper);color:var(--ink);font:16px/1.55 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}#brand-start-workbench{max-width:1060px;margin:auto;border-top:4px solid var(--blue);padding-top:18px}
+h2,h3,p{margin:0}h2{font-size:clamp(31px,5vw,49px);line-height:1.12;letter-spacing:-.045em}h3{font-size:19px}
+button,select,input,textarea{font:inherit}button,select,.form-check{cursor:pointer}textarea{resize:vertical}:focus-visible{outline:3px solid #af4a24;outline-offset:3px}
+.viz-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn{appearance:none;border:1px solid var(--line);color:var(--ink);padding:8px 12px;background:var(--white);font-weight:700}
+.btn[aria-pressed="true"],.btn-primary{background:var(--blue);color:#fff;border-color:var(--blue)}.btn-ghost{background:transparent}.btn:disabled{cursor:wait;opacity:.65}
+.card{background:var(--white);padding:21px;border-top:3px solid var(--blue)}.form-control,.form-select{min-width:0;width:100%;border:1px solid var(--line);padding:7px 9px;background:var(--white);color:var(--ink)}
+.form-check{display:inline-flex;align-items:center;gap:6px;padding:3px 6px 3px 0}.form-check-input{accent-color:var(--blue);width:15px;height:15px}
+.text-small{font-size:14px}.text-muted{color:#555766}.brand-submit{margin-top:8px}
+</style>
+</head>
+<body>
+<div id="brand-start-workbench">
+  <div class="brand-step">
+    <h2>品牌项目开工</h2>
+    <p class="text-small text-muted">选任务和先看的成果，右侧就是本轮项目单。</p>
+    <form id="brand-start-form">
+      <div class="viz-row" role="group" aria-label="本轮任务">
+        <button class="btn" aria-pressed="true" type="button" data-task="explore">先选方向</button>
+        <button class="btn" aria-pressed="false" type="button" data-task="make">按已有方向做</button>
+        <button class="btn" aria-pressed="false" type="button" data-task="review">审已有稿</button>
+      </div>
+      <div class="brand-columns">
+        <div class="brand-fields">
+          <label>品牌和产品
+            <input class="form-control" name="business" maxlength="100" placeholder="例：间刻咖啡，做咖啡豆" autocomplete="off">
+          </label>
+          <div class="brand-pair">
+            <label>给谁看
+              <input class="form-control" name="audience" maxlength="100" placeholder="例：附近上班族" autocomplete="off">
+            </label>
+            <label>首发场景
+              <select class="form-select" name="scene">
+                <option value="">待一起定</option><option>桌面提案</option><option>门店</option><option>电商</option><option>包装上架</option><option>社媒</option>
+              </select>
+            </label>
+          </div>
+          <fieldset>
+            <legend>这次先做什么</legend>
+            <div class="viz-row brand-deliverables">
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="ppt"><span class="form-check-label">提案 PPT</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="kv"><span class="form-check-label">主视觉</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="logo"><span class="form-check-label">Logo</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="vi"><span class="form-check-label">VI</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="pack"><span class="form-check-label">包装</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="store"><span class="form-check-label">门店</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="shop"><span class="form-check-label">电商页</span></label>
+              <label class="form-check"><input class="form-check-input" type="checkbox" name="scope" value="cover"><span class="form-check-label">社媒封面</span></label>
+            </div>
+          </fieldset>
+          <label>最想解决什么（选填）
+            <input class="form-control" name="goal" maxlength="150" placeholder="例：让顾客一眼认出两个口味的区别">
+          </label>
+          <label>已有素材或要求（选填）
+            <textarea class="form-control" name="detail" maxlength="400" rows="2" placeholder="例：Logo 已定，参考图在对话里。"></textarea>
+          </label>
+        </div>
+        <section class="card brand-receipt" aria-label="项目单预览">
+          <h3>本轮你会先看到</h3>
+          <p id="brand-start-next" aria-live="polite"></p>
+          <img id="brand-start-sample" hidden alt="">
+          <p id="brand-start-caption" class="text-small text-muted" hidden></p>
+          <ul id="brand-start-preview"></ul>
+        </section>
+      </div>
+      <div class="viz-row brand-submit">
+        <button class="btn btn-primary" type="submit" id="brand-start-send">确认项目单</button>
+        <button class="btn btn-ghost" type="button" id="brand-start-export">保存项目单</button>
+        <span id="brand-start-status" class="text-small" role="status" aria-live="polite"></span>
+      </div>
+      <label id="brand-start-fallback" hidden>复制这份项目单到对话
+        <textarea class="form-control" id="brand-start-copy" rows="4" readonly></textarea>
+      </label>
+    </form>
+  </div>
+</div>
+<style>
+  #brand-start-workbench .brand-step,#brand-start-form,#brand-start-workbench .brand-fields,#brand-start-workbench .brand-receipt{display:grid;gap:calc(var(--font-size-base, 16px)*.65)}
+  #brand-start-workbench .brand-columns{display:grid;grid-template-columns:1.12fr .88fr;align-items:start;gap:var(--font-size-base,16px)}
+  #brand-start-workbench .brand-pair{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--font-size-base,16px)*.65)}
+  #brand-start-workbench label:not(.form-check){display:grid;gap:calc(var(--font-size-base,16px)*.25);min-width:0}
+  #brand-start-workbench fieldset{margin:0;padding:0;border:0;min-width:0}
+  #brand-start-workbench legend{margin-bottom:calc(var(--font-size-base,16px)*.35)}
+  #brand-start-workbench ul{margin:0;padding-inline-start:1.3em}
+  #brand-start-workbench li+li{margin-top:calc(var(--font-size-base,16px)*.25)}
+  #brand-start-workbench img{display:block;width:100%;height:auto}
+  #brand-start-workbench [hidden]{display:none!important}
+  @media(max-width:640px){#brand-start-workbench .brand-columns{grid-template-columns:1fr}}
+  @media(max-width:390px){#brand-start-workbench .brand-pair{grid-template-columns:1fr}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById("brand-start-workbench");
+  const form = root.querySelector("form");
+  const get = id => root.querySelector("#brand-start-" + id);
+  const controls = [...root.querySelectorAll("[data-task]")];
+  const projects = {
+    ppt: ["提案 PPT", "重点页、决策点与 PPTX 可编辑范围。"],
+    kv: ["主视觉", "一张主视觉和目标画幅的实图。"],
+    logo: ["Logo", "标志组合、单色小尺寸样与矢量交付。"],
+    vi: ["VI", "识别规则、应用正误例与资产清单。"],
+    pack: ["包装", "代表款正面平视稿和样机，标出待核工艺。"],
+    store: ["门店", "最重要的门头、菜单或导视样和目标读距。"],
+    shop: ["电商页", "首屏和关键商品状态，查信息和图片是否一致。"],
+    cover: ["社媒封面", "首发平台的封面代表样，随后核对平台规格。"]
+  };
+  const instructions = {
+    explore: ["先选方向", "主视觉＋最难应用。用相同的商品和文案看两条方向，等你选定后再扩。"],
+    make: ["按已有方向做", "本轮指定的应用和实际预览。先核对沿用资产与可改范围。"],
+    review: ["审已有稿", "具体问题的位置、改法与复验画面。以对话中给到的稿件为准。"]
+  };
+  const sampleKeys = {ppt:"kv", kv:"kv", shop:"shop"};
+  const samples = {
+    kv: ["handoff/huiqian/receiving.png", "回签 · 交接动作与箱体同框的场景原图"],
+    shop: ["handoff/zhechao/bike.png", "折潮 · 外片与快拆安装点的产品原图"]
+  };
+  let task = "explore";
+  let latestSample = "";
+  let pending = false;
+  const read = name => form.elements.namedItem(name).value.trim();
+  const scopes = () => [...form.querySelectorAll('[name="scope"]:checked')].map(input => input.value);
+  function render() {
+    controls.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.task === task)));
+    get("next").textContent = instructions[task][1];
+    const choices = scopes();
+    const preview = get("preview");
+    preview.replaceChildren();
+    for (const key of choices) {
+      const row = document.createElement("li");
+      row.textContent = projects[key].join(" · ");
+      preview.append(row);
+    }
+    if (!choices.length) {
+      const row = document.createElement("li");
+      row.textContent = "交付范围待一起定。";
+      preview.append(row);
+    }
+    const key = choices.includes(latestSample) ? sampleKeys[latestSample] :
+      choices.length ? choices.map(choice => sampleKeys[choice]).find(Boolean) : "kv";
+    const previewImg = get("sample");
+    const caption = get("caption");
+    const sample = key ? samples[key] : null;
+    const hasImage = sample && sample[0].startsWith("handoff/");
+    previewImg.hidden = caption.hidden = !hasImage;
+    if (hasImage) {
+      previewImg.src = sample[0];
+      previewImg.alt = sample[1];
+      caption.textContent = sample[1];
+    }
+  }
+  function asPacket() {
+    const labels = scopes().map(id => projects[id][0]);
+    const brief = {
+      business: read("business"),
+      audience: read("audience"),
+      goal: read("goal"),
+      evidence: "",
+      touch: [read("scene"),...labels].filter(Boolean).join("、"),
+      taste: "",
+      assets: read("detail"),
+      limits: task === "explore" ? "先看同题代表样，确认方向后再扩大" : "按本轮选定范围"
+    };
+    return {
+      schema: "commercial-brand-brief/1",
+      intake: {task, direction: task === "explore" ? "explore" : task === "make" ? "existing" : "review", scene:read("scene"), deliverables: labels},
+      brief,
+      selected: {styles:[],methods:[],motions:[],cases:[]}
+    };
+  }
+  function message(packet) {
+    return [
+      "用 $jee-brand 继续。以下是我确认的品牌项目单。",
+      "本轮任务：" + instructions[task][0],
+      ...(packet.brief.business ? ["品牌和产品：" + packet.brief.business] : []),
+      ...(packet.brief.audience ? ["给谁看：" + packet.brief.audience] : []),
+      "首发场景及范围：" + (packet.brief.touch || "待一起定"),
+      ...(packet.brief.goal ? ["想解决：" + packet.brief.goal] : []),
+      ...(packet.brief.assets ? ["补充：" + packet.brief.assets] : []),
+      "下一步：" + instructions[task][1],
+      "已提供的信息直接沿用。只有会改变方向或交付的缺项一次问清。等我确认样稿后再扩大范围。",
+      "项目单 JSON",
+      JSON.stringify(packet)
+    ].join("\n");
+  }
+  function changed() {
+    get("status").textContent = "";
+    get("fallback").hidden = true;
+    render();
+  }
+  controls.forEach(button => button.addEventListener("click", () => {
+    task = button.dataset.task;
+    changed();
+  }));
+  form.addEventListener("input", event => {
+    if (event.target.name === "scope" && event.target.checked && sampleKeys[event.target.value]) latestSample = event.target.value;
+    changed();
+  });
+  function valid(packet) {
+    if (task === "review" || packet.brief.business || packet.brief.goal || packet.brief.assets) return true;
+    get("status").textContent = "先填品牌和产品，或写一句现有任务。";
+    form.elements.namedItem("business").focus();
+    return false;
+  }
+  function download(packet) {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(packet,null,2)], {type:"application/json"}));
+    const link = document.createElement("a");
+    link.href=url;
+    link.download="品牌项目单.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+  }
+  get("export").hidden = typeof window.openai?.sendFollowUpMessage === "function";
+  get("export").addEventListener("click", () => {
+    const packet = asPacket();
+    if (valid(packet)) download(packet);
+  });
+  function showCopy(prompt) {
+    get("fallback").hidden = false;
+    get("copy").value = prompt;
+    get("copy").focus();
+    get("copy").select();
+    get("status").textContent = "请复制已选中的项目单到对话。";
+  }
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (pending) return;
+    const packet = asPacket();
+    if (!valid(packet)) return;
+    const prompt = message(packet);
+    const host = window.openai;
+    if (typeof host?.sendFollowUpMessage !== "function") {
+      showCopy(prompt);
+      return;
+    }
+    pending = true;
+    get("send").disabled = true;
+    get("status").textContent = "正在打开提交确认。";
+    try {
+      await host.sendFollowUpMessage({prompt,title:"把品牌项目单提交到当前对话"});
+      get("status").textContent = "请在对话里确认提交。";
+    } catch {
+      showCopy(prompt);
+    } finally {
+      pending = false;
+      get("send").disabled = false;
+    }
+  });
+  render();
+})();
+</script>
+
+</body>
+</html>

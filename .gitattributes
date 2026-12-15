@@ -1,0 +1,14 @@
+# Preserve byte-exact checksums and upstream licensing data on every platform.
+.gitattributes text eol=lf
+assets/handoff/** -text whitespace=cr-at-eol
+references/artisan-source/** -text
+SKILL.md text eol=lf
+PUBLIC-RELEASE.md text eol=lf
+RELEASE.md text eol=lf
+scripts/** text eol=lf
+agents/** text eol=lf
+evals/** text eol=lf
+assets/*.html text eol=lf
+assets/*.md text eol=lf
+references/*.json text eol=lf
+references/*.md text eol=lf

@@ -1,0 +1,854 @@
+{
+  "version": "1.0.0",
+  "groups": [
+    "设计史与图形运动",
+    "编辑与秩序",
+    "东亚语汇与地方文化",
+    "大众视觉与亚文化",
+    "常见商业视觉方向",
+    "数字与当代媒介",
+    "空间与材料"
+  ],
+  "styles": [
+    {
+      "id": "S1-01",
+      "group": "设计史与图形运动",
+      "name": "工艺美术运动",
+      "aliases": "Arts and Crafts",
+      "definition": "把材料、手工与连续纹样视为体系，常以植物纹样统合用品。",
+      "fit": "工艺食品、布艺、文创",
+      "risk": "只贴花纹会丢掉工艺依据。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-02",
+      "group": "设计史与图形运动",
+      "name": "新艺术",
+      "aliases": "Art Nouveau",
+      "definition": "用自然生长般的曲线连接字、图与边框。",
+      "fit": "香氛、饮品、文化海报",
+      "risk": "曲线密度高时要留出信息层。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-03",
+      "group": "设计史与图形运动",
+      "name": "装饰艺术",
+      "aliases": "Art Deco",
+      "definition": "用阶梯、放射与抽象几何组织装饰与秩序。",
+      "fit": "酒店、酒类、节庆",
+      "risk": "金黑只是一种配色，图形秩序才是识别依据。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-04",
+      "group": "设计史与图形运动",
+      "name": "包豪斯",
+      "aliases": "Bauhaus",
+      "definition": "以功能、基本形和材质实验组织设计。",
+      "fit": "教育、工具、文化活动",
+      "risk": "三原色圆三角容易变成套版。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-05",
+      "group": "设计史与图形运动",
+      "name": "风格派",
+      "aliases": "De Stijl",
+      "definition": "用垂直与水平关系分割空间，以少量主色控制张力。",
+      "fit": "展览、家具、几何包装",
+      "risk": "高信息量需要留出稳定网格。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-06",
+      "group": "设计史与图形运动",
+      "name": "构成主义",
+      "aliases": "Constructivism",
+      "definition": "用对角线、尺度跳变、拼贴调度视线和行动。",
+      "fit": "文化活动、运动推广",
+      "risk": "核对历史符号的语境。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-07",
+      "group": "设计史与图形运动",
+      "name": "国际主义排版",
+      "aliases": "Swiss Style／国际字体风格／瑞士风格／瑞士排版／瑞士主义",
+      "definition": "用网格、非对称排版、无衬线字和清楚的层级组织信息。",
+      "fit": "导视、品牌手册、公共服务",
+      "risk": "网格用得准也仍需品牌专属线索。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S1-08",
+      "group": "设计史与图形运动",
+      "name": "波普艺术",
+      "aliases": "Pop Art",
+      "definition": "放大、反复或挪用大众消费符号，产生即时冲击。",
+      "fit": "快消、联名、活动",
+      "risk": "二手符号须核用途和权利。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-09",
+      "group": "设计史与图形运动",
+      "name": "迷幻风格",
+      "aliases": "Psychedelic",
+      "definition": "波动线条、拉伸字形和光学色彩模拟感知变化。",
+      "fit": "音乐、节庆、青年文化",
+      "risk": "关键字需有独立的可读版本。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-10",
+      "group": "设计史与图形运动",
+      "name": "孟菲斯",
+      "aliases": "Memphis",
+      "definition": "让撞色、不规则形和纹样围绕清楚的构件关系碰撞。",
+      "fit": "活动、文具、潮流零售",
+      "risk": "随意撒装饰会压过主体。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-11",
+      "group": "设计史与图形运动",
+      "name": "解构排版",
+      "aliases": "Deconstruction／实验排版",
+      "definition": "利用断裂、错位与多层读序打破单一阅读路径。",
+      "fit": "音乐、展览、实验出版",
+      "risk": "公众导视和密集说明需另做。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S1-12",
+      "group": "设计史与图形运动",
+      "name": "欧普艺术",
+      "aliases": "Op Art",
+      "definition": "以间距、正负形与重复制造视觉振动。",
+      "fit": "展陈、演出、包装纹样",
+      "risk": "注意屏幕振动与印刷摩尔纹。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-01",
+      "group": "编辑与秩序",
+      "name": "编辑主义",
+      "aliases": "Editorial Design／杂志感",
+      "definition": "图文通过大小、疏密和跨页节奏形成读序。",
+      "fit": "提案、品牌手册、画册",
+      "risk": "连续同版会消耗张力。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S2-02",
+      "group": "编辑与秩序",
+      "name": "当代极简",
+      "aliases": "Contemporary Minimalism／极简主义",
+      "definition": "减少同时出现的元素，用比例、留白和一个主角讲清信息。",
+      "fit": "护理、家居、工具",
+      "risk": "拿掉 Logo 后最容易失去差异。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S2-03",
+      "group": "编辑与秩序",
+      "name": "现代经典",
+      "aliases": "Modern Classic",
+      "definition": "用克制的衬线或刻字结构，配清楚网格和留白。",
+      "fit": "珠宝、高端服务、酒店",
+      "risk": "授信与品质依据仍要可见。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-04",
+      "group": "编辑与秩序",
+      "name": "高反差时装编辑",
+      "aliases": "Fashion Editorial",
+      "definition": "用张力大的字形、裁切与造型组织画面。",
+      "fit": "时装、造型、香水",
+      "risk": "商品关键信息不能被裁掉。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-05",
+      "group": "编辑与秩序",
+      "name": "单色编辑",
+      "aliases": "Monochrome",
+      "definition": "以同一色相的明度、材质与尺度完成分层。",
+      "fit": "出版、餐饮、摄影项目",
+      "risk": "多规格要有文字或结构辅助区分。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-06",
+      "group": "编辑与秩序",
+      "name": "纯字体设计",
+      "aliases": "Typographic-led",
+      "definition": "让字的形、重、间距和断行成为主要画面。",
+      "fit": "字标、票券、主题海报",
+      "risk": "中文落地先确认字库和长文案。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-07",
+      "group": "编辑与秩序",
+      "name": "大字报式排印",
+      "aliases": "Oversized Type",
+      "definition": "把短词放大到成为画幅结构，用字内外空间排副信息。",
+      "fit": "开业、运动、主题活动",
+      "risk": "多条并列主题会互相抢位。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-08",
+      "group": "编辑与秩序",
+      "name": "公共标识现代主义",
+      "aliases": "Civic Modernism／公共导视",
+      "definition": "用清楚的字母数字、箭头和位置层级帮助定位。",
+      "fit": "场馆、校园、商业空间",
+      "risk": "按真实观看距离和路径核对。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-09",
+      "group": "编辑与秩序",
+      "name": "信息图形风格",
+      "aliases": "Information Graphics",
+      "definition": "让尺度、单位和关系驱动图形，配色承担编码。",
+      "fit": "科学、机构、产品教育",
+      "risk": "示意图与真实数据要有清楚标签。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-10",
+      "group": "编辑与秩序",
+      "name": "档案编辑",
+      "aliases": "Archive-led／档案感",
+      "definition": "用图注、索引、编号和出处组织真实素材。",
+      "fit": "老字号、文化遗产、展览",
+      "risk": "虚构年代和出处会削弱可信度。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-11",
+      "group": "编辑与秩序",
+      "name": "报刊复古",
+      "aliases": "Newspaper Editorial",
+      "definition": "以报头、窄列、分隔线和粗细字阶营造阅读入口。",
+      "fit": "咖啡、活动、出版",
+      "risk": "窄列要保证中文断行和字号。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S2-12",
+      "group": "编辑与秩序",
+      "name": "图鉴式编辑",
+      "aliases": "Field Guide／图鉴感",
+      "definition": "以编号、标本式构图、简注和统一比例组织对象。",
+      "fit": "户外、配方教育、博物馆",
+      "risk": "产品基础信息仍需清晰。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-01",
+      "group": "东亚语汇与地方文化",
+      "name": "当代水墨",
+      "aliases": "Contemporary Ink",
+      "definition": "借墨边、浓淡与空白建立前后空间。",
+      "fit": "茶、香、出版",
+      "risk": "墨迹若遮挡关键信息应减密。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-02",
+      "group": "东亚语汇与地方文化",
+      "name": "文人画式留白",
+      "aliases": "Literati Painting",
+      "definition": "用物件方位、观看距离、题识与大面积空白控制节奏。",
+      "fit": "文化、茶、展览",
+      "risk": "核对具体画作出处和图文关系。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-03",
+      "group": "东亚语汇与地方文化",
+      "name": "金石篆刻",
+      "aliases": "Seal Script／印章",
+      "definition": "用刀口、朱白关系和方寸结构塑造有重量的标记。",
+      "fit": "老字号、工艺、文创",
+      "risk": "常用正文另配清楚字形。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-04",
+      "group": "东亚语汇与地方文化",
+      "name": "汉字构形",
+      "aliases": "Chinese Lettering",
+      "definition": "从字根、笔形或负形提取可转成字体与图形的规则。",
+      "fit": "中文品牌字标、活动",
+      "risk": "避免因造形破坏辨识。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-05",
+      "group": "东亚语汇与地方文化",
+      "name": "当代国潮",
+      "aliases": "Guochao／新国潮／国潮",
+      "definition": "用可查证的本地材料或工艺重组现代商品叙事。",
+      "fit": "快消、服饰、零售",
+      "risk": "先指明借用的地域、器物或时代。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S3-06",
+      "group": "东亚语汇与地方文化",
+      "name": "民艺转译",
+      "aliases": "Folk Art Adaptation",
+      "definition": "把具体艺种的线条、工法或图案结构移到当代载体。",
+      "fit": "伴手礼、地方食品、展览",
+      "risk": "核对社群语境和授权，避免把各地民艺混用。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-07",
+      "group": "东亚语汇与地方文化",
+      "name": "东方现代主义",
+      "aliases": "East Asian Modernism",
+      "definition": "用现代网格容纳本地书写、空间或材料规则。",
+      "fit": "酒店、机构、文化出版",
+      "risk": "需点明具体文化来源。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-08",
+      "group": "东亚语汇与地方文化",
+      "name": "和风图案",
+      "aliases": "Wagara／日式传统纹样",
+      "definition": "从具体传统图案的重复单元与节奏建立应用。",
+      "fit": "文化联名、器物、包装",
+      "risk": "地域含义和实际材料相容性需核对。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-09",
+      "group": "东亚语汇与地方文化",
+      "name": "现代和风",
+      "aliases": "Contemporary Japanese-inspired／日系简约",
+      "definition": "用自然材料、节制图形和精密摆放营造安静秩序。",
+      "fit": "家居、食器、食品",
+      "risk": "风格标签无法替代原始参考。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-10",
+      "group": "东亚语汇与地方文化",
+      "name": "侘寂美学",
+      "aliases": "Wabi-sabi",
+      "definition": "用不齐、磨损、暗部与岁月痕迹表达物的时间感。",
+      "fit": "陶瓷、香氛、空间",
+      "risk": "素材老化效果需有物理逻辑。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-11",
+      "group": "东亚语汇与地方文化",
+      "name": "港式旧招牌",
+      "aliases": "Hong Kong Sign Vernacular",
+      "definition": "用竖向店招、手写字与街道层叠关系组织信息。",
+      "fit": "餐饮、地方活动",
+      "risk": "选定街区和年代再借实际关系。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S3-12",
+      "group": "东亚语汇与地方文化",
+      "name": "韩系生活方式",
+      "aliases": "Korean Lifestyle Editorial",
+      "definition": "以清浅色调、物件比例和清楚的留白突出日常质感。",
+      "fit": "护理、咖啡、生活方式",
+      "risk": "场景可亲切，识别仍需专属资产。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-01",
+      "group": "大众视觉与亚文化",
+      "name": "街头拼贴",
+      "aliases": "Street Collage",
+      "definition": "通过海报层叠、贴纸、缺口和手写保留街头节奏。",
+      "fit": "青年零售、音乐、文化活动",
+      "risk": "主信息需要单独的净区。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-02",
+      "group": "大众视觉与亚文化",
+      "name": "朋克 DIY",
+      "aliases": "Punk／DIY",
+      "definition": "用剪贴、复印、粗线手写建立反精修的张力。",
+      "fit": "独立音乐、滑板、出版",
+      "risk": "细小文字的粗糙需能控制。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-03",
+      "group": "大众视觉与亚文化",
+      "name": "潮牌章标",
+      "aliases": "Streetwear Badge",
+      "definition": "用可单独佩戴和复制的章标组织衣物、包装和活动。",
+      "fit": "服饰、社群、运动",
+      "risk": "小尺寸与刺绣要单独验。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-04",
+      "group": "大众视觉与亚文化",
+      "name": "涂鸦书写",
+      "aliases": "Graffiti Lettering",
+      "definition": "以具有方向感的手势和字形拉伸制造能量。",
+      "fit": "运动、街头品牌、活动",
+      "risk": "核对实际作者和文化来源。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-05",
+      "group": "大众视觉与亚文化",
+      "name": "美式运动学院",
+      "aliases": "Varsity／Collegiate",
+      "definition": "用拱形字、号码、织标和球队式层级建立团体归属。",
+      "fit": "运动、社团、服装",
+      "risk": "过度制服化会限制客群。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-06",
+      "group": "大众视觉与亚文化",
+      "name": "美式公路复古",
+      "aliases": "Roadside Americana",
+      "definition": "借路边招牌、箭头与明快大字组织招呼式传播。",
+      "fit": "快餐、旅店、车品",
+      "risk": "避免未经授权复用著名招牌。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-07",
+      "group": "大众视觉与亚文化",
+      "name": "漫画分镜",
+      "aliases": "Graphic Novel／Comic",
+      "definition": "用分格、拟声和尺度差呈现一连串动作。",
+      "fit": "教程、食品、潮流传播",
+      "risk": "文字要有可编辑的阅读层。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-08",
+      "group": "大众视觉与亚文化",
+      "name": "卡哇伊",
+      "aliases": "Kawaii",
+      "definition": "用缩小比例、柔软轮廓和亲切表情建立依恋。",
+      "fit": "儿童、宠物、礼品",
+      "risk": "避免压低成人场景的可信度。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-09",
+      "group": "大众视觉与亚文化",
+      "name": "吉祥物主导",
+      "aliases": "Mascot-led",
+      "definition": "用角色的表情、姿态、场景规则维持品牌语气。",
+      "fit": "餐饮、宠物、活动",
+      "risk": "至少测试三种姿态与单色使用。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S4-10",
+      "group": "大众视觉与亚文化",
+      "name": "复古橡皮管卡通",
+      "aliases": "Rubber Hose",
+      "definition": "用弹性四肢与夸张节奏表达动作和幽默。",
+      "fit": "饮品、休闲服饰、动画",
+      "risk": "原创人物，查原角色权利。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-11",
+      "group": "大众视觉与亚文化",
+      "name": "粗野主义平面",
+      "aliases": "Graphic Brutalism",
+      "definition": "把结构、文字、边界和原始质感公开展示。",
+      "fit": "独立出版、展览、青年品牌",
+      "risk": "粗糙与可读层级应各有职责。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S4-12",
+      "group": "大众视觉与亚文化",
+      "name": "新丑实验",
+      "aliases": "Anti-design／New Ugly",
+      "definition": "以有意变形、冲突字形和反精修语言制造立场。",
+      "fit": "独立文化、概念活动",
+      "risk": "至少保留一条可靠的阅读路径。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-01",
+      "group": "常见商业视觉方向",
+      "name": "温暖生活方式",
+      "aliases": "Warm Lifestyle／生活感",
+      "definition": "用亲近视距、自然光与真实使用动作表现日常价值。",
+      "fit": "家居、宠物、食品",
+      "risk": "熟悉场景需要品牌专属的物件关系。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S5-02",
+      "group": "常见商业视觉方向",
+      "name": "静奢",
+      "aliases": "Quiet Luxury／克制奢华／低调奢华",
+      "definition": "用材质细节、稳定尺度和克制字色表现制作水准。",
+      "fit": "高端家居、香氛、时装",
+      "risk": "价格感要靠细节支撑。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S5-03",
+      "group": "常见商业视觉方向",
+      "name": "工坊手作",
+      "aliases": "Artisanal／Craft-led",
+      "definition": "把制作过程、工具和物件留下的痕迹编入识别。",
+      "fit": "烘焙、器物、咖啡",
+      "risk": "别把软件做旧当作工艺证据。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S5-04",
+      "group": "常见商业视觉方向",
+      "name": "原料主导",
+      "aliases": "Ingredient-led",
+      "definition": "让真实原料的形态、拆切或颜色承担品类识别。",
+      "fit": "食品、饮料、个护",
+      "risk": "食材图要与产品事实吻合。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-05",
+      "group": "常见商业视觉方向",
+      "name": "环境质感",
+      "aliases": "Nature-led／自然系",
+      "definition": "以实际场所、材料和光线关系传达亲近自然。",
+      "fit": "户外、家居、文旅",
+      "risk": "自然意象不能支持未经验证的环保主张。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-06",
+      "group": "常见商业视觉方向",
+      "name": "感官静物",
+      "aliases": "Sensory Still Life",
+      "definition": "用细部比例、材质对比与控制过的光线传达触感。",
+      "fit": "香氛、饮品、护理",
+      "risk": "补一张说明使用价值的画面。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-07",
+      "group": "常见商业视觉方向",
+      "name": "科学临床",
+      "aliases": "Clinical／Lab-led",
+      "definition": "用有序标注、清楚排印和实验材料塑造精确感。",
+      "fit": "功能护肤、仪器、营养品",
+      "risk": "避免把审美权威伪装成有数据支持的功效。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-08",
+      "group": "常见商业视觉方向",
+      "name": "工业质感",
+      "aliases": "Industrial",
+      "definition": "让设备、接缝、耐用材料和明确方向成为视觉语言。",
+      "fit": "工具、制造、机构品牌",
+      "risk": "实际构造和物理比例需要可信。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S5-09",
+      "group": "常见商业视觉方向",
+      "name": "机能户外",
+      "aliases": "Utility Outdoor",
+      "definition": "用坐标、标尺和产品状态组织耐用性与操作信息。",
+      "fit": "户外装备、功能服装、工具",
+      "risk": "功能声明需要产品事实支持。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-10",
+      "group": "常见商业视觉方向",
+      "name": "当代超现实",
+      "aliases": "Commercial Surrealism",
+      "definition": "用尺度、漂浮或不寻常组合表现一个真实的品牌性质。",
+      "fit": "新品、活动、创意科技",
+      "risk": "想象情节要与功能说明分开。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-11",
+      "group": "常见商业视觉方向",
+      "name": "丰富主义",
+      "aliases": "Maximalism",
+      "definition": "用高密度图层、纹样和色彩围绕一个明确主角。",
+      "fit": "派对、饮料、文化活动",
+      "risk": "靠层级控制噪音，先验缩略图。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S5-12",
+      "group": "常见商业视觉方向",
+      "name": "雅致复古",
+      "aliases": "Heritage Editorial",
+      "definition": "以历史字体、印记与图像细节支持真实的品牌沿革。",
+      "fit": "老字号、酒店、酒类",
+      "risk": "新品牌对年代和工艺保持诚实。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-01",
+      "group": "数字与当代媒介",
+      "name": "复古未来",
+      "aliases": "Retrofuturism",
+      "definition": "从过去对未来的想象借几何结构和材料语言。",
+      "fit": "科技发布、文化、娱乐",
+      "risk": "先定年代来源，减少无关太空符号。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-02",
+      "group": "数字与当代媒介",
+      "name": "千禧复古",
+      "aliases": "Y2K",
+      "definition": "用金属反光、泡状字和早期消费电子造型回看世纪之交。",
+      "fit": "潮牌、音乐、消费电子",
+      "risk": "金属反光与短文案要分别可控。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-03",
+      "group": "数字与当代媒介",
+      "name": "蒸汽波",
+      "aliases": "Vaporwave",
+      "definition": "以低保真数字图像、网格与夕阳色表达怀旧和失真。",
+      "fit": "音乐、独立活动、娱乐",
+      "risk": "确认现成旧图的使用权。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-04",
+      "group": "数字与当代媒介",
+      "name": "赛博朋克",
+      "aliases": "Cyberpunk",
+      "definition": "用高反差城市夜景、局部发光和密集图层表现科技张力。",
+      "fit": "游戏、娱乐、夜间活动",
+      "risk": "夜景光源与信息可读性同步验收。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-05",
+      "group": "数字与当代媒介",
+      "name": "像素美学",
+      "aliases": "Pixel Art／8-bit",
+      "definition": "用有限像素单元和明确轮廓组织标记与图像。",
+      "fit": "游戏、青年品牌、互动",
+      "risk": "小尺寸缩放检查边缘。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-06",
+      "group": "数字与当代媒介",
+      "name": "早期网页美学",
+      "aliases": "Web 1.0／Net Art",
+      "definition": "以低分辨率素材、窗口结构和早期网页语汇营造时代感。",
+      "fit": "网络文化、展览、活动",
+      "risk": "线上可用性需独立验。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-07",
+      "group": "数字与当代媒介",
+      "name": "生成式图形",
+      "aliases": "Generative Identity",
+      "definition": "让同一套参数规则在不同内容和尺寸上生成变体。",
+      "fit": "艺术节、数据品牌、科技",
+      "risk": "确定不可变识别和合法参数范围。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S6-08",
+      "group": "数字与当代媒介",
+      "name": "玩具感科技",
+      "aliases": "Toy-like Tech／触感科技／玩具科技",
+      "definition": "用柔软角色、透明件与精密构件的材质反差表达友好与技术。",
+      "fit": "消费科技、创意工具、教育",
+      "risk": "辨识依赖亲切与秩序同时成立。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S6-09",
+      "group": "数字与当代媒介",
+      "name": "软体 3D",
+      "aliases": "Soft 3D／Clay-like",
+      "definition": "用圆润体积、接触阴影与柔软表面表现拟物形态。",
+      "fit": "亲子、工具入门、数字活动",
+      "risk": "同形软球越多越难拥有品牌。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-10",
+      "group": "数字与当代媒介",
+      "name": "光学透明",
+      "aliases": "Translucent／Glassmorphism",
+      "definition": "用真实或模拟透射、折射和层叠表达深度。",
+      "fit": "科技、香氛、屏幕",
+      "risk": "仅背景模糊是一种界面技法，正文对比需单验。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-11",
+      "group": "数字与当代媒介",
+      "name": "动态身份",
+      "aliases": "Motion Identity",
+      "definition": "把品牌识别落实为能重复执行的时间节奏和变形规律。",
+      "fit": "屏幕、活动、数字产品",
+      "risk": "补静态代表帧和减少动效方案。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S6-12",
+      "group": "数字与当代媒介",
+      "name": "数据科技",
+      "aliases": "Data-led Tech",
+      "definition": "用刻度、结构、点阵或坐标解释信息和系统逻辑。",
+      "fit": "工具、B2B、科学",
+      "risk": "装饰数据与实际指标分开。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-01",
+      "group": "空间与材料",
+      "name": "北欧现代",
+      "aliases": "Scandinavian Modern／北欧风",
+      "definition": "靠清楚的家具轮廓、木质与散射自然光营造易用的日常秩序。",
+      "fit": "家居、生活用品、家装",
+      "risk": "浅木白墙需要真实的产品或布局差异。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-02",
+      "group": "空间与材料",
+      "name": "现代中期",
+      "aliases": "Mid-century Modern／MCM",
+      "definition": "以轻薄结构、有机曲线和有反差的木色组织现代生活。",
+      "fit": "家具、酒吧、复古零售",
+      "risk": "用真实器物和年代依据支撑。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-03",
+      "group": "空间与材料",
+      "name": "法式复古",
+      "aliases": "French Vintage／法式小馆",
+      "definition": "从具体年代的店招、瓷砖、菜单或镜面取节奏。",
+      "fit": "餐饮、酒吧、香氛",
+      "risk": "先区分街边小馆、装饰艺术和宫廷风。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-04",
+      "group": "空间与材料",
+      "name": "宋式审美",
+      "aliases": "Song-inspired／宋式美学／宋风",
+      "definition": "从指定宋代书画、器物、案头关系取比例与材质。",
+      "fit": "茶器、文化展览、香事",
+      "risk": "标注具体原件和时代，现代转译如实注明。",
+      "status": "已配制作卡"
+    },
+    {
+      "id": "S7-05",
+      "group": "空间与材料",
+      "name": "现代乡村",
+      "aliases": "Modern Rustic／乡村质感",
+      "definition": "保留木、陶、石的触感，再以当代排版组织信息。",
+      "fit": "食品、民宿、乡村文旅",
+      "risk": "做旧与造景要符合真实使用情境。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-06",
+      "group": "空间与材料",
+      "name": "地中海语汇",
+      "aliases": "Mediterranean-inspired",
+      "definition": "通过矿物墙、陶釉或强日照建立地方材料关系。",
+      "fit": "文旅、餐饮、空间",
+      "risk": "来源需落到具体地区，避免混用地域印象。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-07",
+      "group": "空间与材料",
+      "name": "装饰古典",
+      "aliases": "Classical Decorative",
+      "definition": "用对称比例、线脚与边饰重建经典空间秩序。",
+      "fit": "酒店、花艺、礼品",
+      "risk": "密集说明需独立信息区。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-08",
+      "group": "空间与材料",
+      "name": "当代精品零售",
+      "aliases": "Contemporary Boutique",
+      "definition": "以清楚的陈列、方向和局部光线建立体验重点。",
+      "fit": "时装、个护、店内活动",
+      "risk": "现场预算和物件比例要能实现。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-09",
+      "group": "空间与材料",
+      "name": "软极简",
+      "aliases": "Soft Minimalism",
+      "definition": "用圆角、浅反差、软材质做低刺激的现代空间。",
+      "fit": "美护、家居、亲子",
+      "risk": "反差过低会损害标价和导视。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-10",
+      "group": "空间与材料",
+      "name": "裸材表达",
+      "aliases": "Raw Materials／材料本色",
+      "definition": "让表面纹理、接缝和边缘承担表现。",
+      "fit": "食品、建筑、工艺品",
+      "risk": "展示真实工艺与耐久条件。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-11",
+      "group": "空间与材料",
+      "name": "展览式叙事",
+      "aliases": "Exhibition-led",
+      "definition": "让入口、展品间隔和图文标签引导观看。",
+      "fit": "快闪、展会、品牌空间",
+      "risk": "需求包括动线、实际安装和观看距离。",
+      "status": "目录条目"
+    },
+    {
+      "id": "S7-12",
+      "group": "空间与材料",
+      "name": "地方市集",
+      "aliases": "Market Vernacular／市井风",
+      "definition": "从摊位、价牌、排列密度和真实招呼语提取系统。",
+      "fit": "餐饮、地方零售、活动",
+      "risk": "不要虚构店史、地域或手艺。",
+      "status": "目录条目"
+    }
+  ]
+}

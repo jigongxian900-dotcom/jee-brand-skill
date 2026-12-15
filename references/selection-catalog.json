@@ -1,0 +1,1126 @@
+{
+  "schema": "brand-selection-catalog/1",
+  "stages": [
+    {
+      "id": "strategy",
+      "name": "定位与表达",
+      "rule": "定一个要被记住的理由。",
+      "choices": "定位抓手"
+    },
+    {
+      "id": "identity",
+      "name": "视觉识别",
+      "rule": "把理由变成可复用的记忆点。",
+      "choices": "识别来源、风格、色彩、字体"
+    },
+    {
+      "id": "hero",
+      "name": "主视觉",
+      "rule": "用构图和图像讲清这一件事。",
+      "choices": "构图与影像"
+    },
+    {
+      "id": "application",
+      "name": "触点与动效",
+      "rule": "按实际观看距离、设备和使用任务适配。",
+      "choices": "适配结构、动效"
+    },
+    {
+      "id": "handoff",
+      "name": "交付与验收",
+      "rule": "按使用状态决定文件和验收。",
+      "choices": "交付路径"
+    }
+  ],
+  "fields": [
+    {
+      "id": "business",
+      "name": "品牌和商品",
+      "question": "叫什么？卖什么？已有品牌还是新建？",
+      "example": "例如 折潮，雨天通勤包。重做既有概念品牌。",
+      "missing": "需要确定品类和允许改动的范围。"
+    },
+    {
+      "id": "audience",
+      "name": "给谁看、在哪里看",
+      "question": "谁在什么情景第一次接触？",
+      "example": "例如 城市养猫家庭，手机搜索或补货时。",
+      "missing": "需要明确人群和实际场景。"
+    },
+    {
+      "id": "goal",
+      "name": "最重要的任务",
+      "question": "看完要认出什么、理解什么或做什么？",
+      "example": "例如 看懂品类、区分两种规格并选一袋。",
+      "missing": "需要确定首要任务。"
+    },
+    {
+      "id": "evidence",
+      "name": "内容和真实证据",
+      "question": "有哪些确定文案、参数、产品结构或动作？",
+      "example": "例如 固定文案、常备包 2.5 kg、补充包 5 kg、三孔铲的清理动作。",
+      "missing": "如涉及商品声称、价目或规格，先核对可用证据。"
+    },
+    {
+      "id": "touch",
+      "name": "交付件和最难触点",
+      "question": "先做几件？什么尺寸最容易翻车？",
+      "example": "例如 主视觉与手机商品页，320×568 两种选态。",
+      "missing": "需要明确交付范围和最难触点。"
+    },
+    {
+      "id": "taste",
+      "name": "期望风格和避开的做法",
+      "question": "想要什么感觉？有可拆解的参考吗？",
+      "example": "例如 真实日常、温暖但有秩序，避免卡通和通用奶油风。",
+      "missing": "记录已确认偏好和仍可探索的方向。"
+    },
+    {
+      "id": "assets",
+      "name": "资产和权利",
+      "question": "已有标志、字体、表面材质或授权照片能用哪些？",
+      "example": "例如 沿用确认的字标，可用原创合成场景。字体授权待核。",
+      "missing": "只把确认过的资产写入资产锁定项。"
+    },
+    {
+      "id": "limits",
+      "name": "限制和验收",
+      "question": "预算、工期、媒体、生产条件或明确的一票否决？",
+      "example": "例如 探索样稿阶段，先看一张主视觉和最难触点。遮标仍可认，窄屏产品不可裁。",
+      "missing": "区分概念、可编辑成品和实际生产。"
+    }
+  ],
+  "topics": [
+    {
+      "id": "clarity",
+      "name": "信息清楚",
+      "pattern": "信息|说明|菜单|价格|规格|密集|双语|80项|八十|报表|参数|导视|教程|标签|排版|识读|层级"
+    },
+    {
+      "id": "touch",
+      "name": "真实物感",
+      "pattern": "真实|材质|工艺|光影|手工|制作|陶|木|布|香氛|首饰|产品照片|器物|实拍|纤维"
+    },
+    {
+      "id": "daily",
+      "name": "日常场景",
+      "pattern": "日常|家庭|近人|社区|养猫|猫砂|宠物|早餐|咖啡|餐饮|生活|照顾|居民"
+    },
+    {
+      "id": "heritage",
+      "name": "地方与文化",
+      "pattern": "地域|地方|国潮|新中式|城市文化|传统|宋式|文化|民艺|历史|老字号|手艺|榫卯"
+    },
+    {
+      "id": "tech",
+      "name": "科技与精度",
+      "pattern": "科技|工业|设备|工具|精密|数据|机械|软件|数码|传感|检测|屏幕"
+    },
+    {
+      "id": "play",
+      "name": "亲和与趣味",
+      "pattern": "有趣|可爱|卡通|玩具|童趣|亲子|吉祥物|角色|活动|活泼|轻松"
+    },
+    {
+      "id": "premium",
+      "name": "克制与质感",
+      "pattern": "静奢|克制|精细|高级|收藏|沉静|雅致|精品|品质|留白"
+    },
+    {
+      "id": "system",
+      "name": "家族与变体",
+      "pattern": "品牌系统|品牌全案|跨触点|系列|规格|sku|货架|多款|多端|延展|vi|整案|模板|可复用"
+    },
+    {
+      "id": "action",
+      "name": "产品动作",
+      "pattern": "作用|操作|使用|试用|使用场景|铲砂|铲迹|收纳|展开|折叠|开合|工序|演示|步骤"
+    },
+    {
+      "id": "convert",
+      "name": "选购与转化",
+      "pattern": "选购|购买|下单|转化|首屏|规格选择|复购|补货|商品页|电商"
+    },
+    {
+      "id": "launch",
+      "name": "发布与记忆",
+      "pattern": "发布|上新|开业|广告|海报|主视觉|记忆|活动|传播|识别|形象"
+    },
+    {
+      "id": "motion",
+      "name": "明确需要动态",
+      "pattern": "动效|动态|动画|转场|开场|片头|视频|logo揭示"
+    },
+    {
+      "id": "space",
+      "name": "空间视距",
+      "pattern": "门头|门店|招牌|导视|装置|空间|展会|快闪|陈列"
+    },
+    {
+      "id": "print",
+      "name": "印刷与落地",
+      "pattern": "包装|印刷|印前|纸袋|面盒|样品|出血|刀模|施工|招牌"
+    },
+    {
+      "id": "mobile",
+      "name": "手机触点",
+      "pattern": "手机|移动|窄屏|320|390|微信|小红书|触屏|商品页"
+    },
+    {
+      "id": "budget",
+      "name": "简单制作",
+      "pattern": "低预算|没预算|预算少|只有旧图|工期短|时间紧|轻量|少拍摄|简单做|两天"
+    },
+    {
+      "id": "fixed",
+      "name": "保留既有资产",
+      "pattern": "沿用|保留|不换标|既有|已有标志|官方品牌|旧标志"
+    },
+    {
+      "id": "concept",
+      "name": "先看概念",
+      "pattern": "试样|样稿|示意|虚构|概念|先看|方向比较|探索"
+    }
+  ],
+  "methods": [
+    {
+      "id": "P01",
+      "stage": "strategy",
+      "slot": "定位抓手",
+      "name": "从真实使用动作出发",
+      "what": "用可观察的动作和结果说清为什么选。",
+      "when": "适合有结构变化、步骤或日常动作的产品。",
+      "check": "遮文字还能看出动机和结果。",
+      "tags": [
+        "action",
+        "daily",
+        "convert"
+      ],
+      "cases": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "P02",
+      "stage": "strategy",
+      "slot": "定位抓手",
+      "name": "从材料和工序出发",
+      "what": "让实际表面、原料或生产痕迹解释品质。",
+      "when": "适合工艺确有依据、可提供过程资料。",
+      "check": "防止把视觉做旧当作生产证据。",
+      "tags": [
+        "touch",
+        "premium",
+        "heritage"
+      ],
+      "cases": [
+        "A02",
+        "A05"
+      ]
+    },
+    {
+      "id": "P03",
+      "stage": "strategy",
+      "slot": "定位抓手",
+      "name": "从人与场景出发",
+      "what": "从具体购买或服务时刻提取一句话。",
+      "when": "适合街区餐饮、服务品牌或生活方式。",
+      "check": "用第二种真实情景检验文案识别。",
+      "tags": [
+        "daily",
+        "space",
+        "launch"
+      ],
+      "cases": [
+        "A04",
+        "A12"
+      ]
+    },
+    {
+      "id": "P04",
+      "stage": "strategy",
+      "slot": "定位抓手",
+      "name": "从一项功能出发",
+      "what": "用型号、条件和可验证优势组织内容。",
+      "when": "适合工业、工具和信息密集品牌。",
+      "check": "只使用证据支持的参数与购买理由。",
+      "tags": [
+        "tech",
+        "clarity",
+        "convert"
+      ],
+      "cases": [
+        "A08"
+      ]
+    },
+    {
+      "id": "I01",
+      "stage": "identity",
+      "slot": "识别来源",
+      "name": "产品结构生成图形",
+      "what": "选产品的边缘、开口或层级。定义保留和可变。",
+      "when": "材料、包装和产品动作能看见结构。",
+      "check": "遮标后两件触点仍可描述同一构形。",
+      "tags": [
+        "action",
+        "touch",
+        "system"
+      ],
+      "cases": [
+        "A02",
+        "A07",
+        "A10"
+      ]
+    },
+    {
+      "id": "I02",
+      "stage": "identity",
+      "slot": "识别来源",
+      "name": "词语与字形生成识别",
+      "what": "从名字的音形或实际用词出发定字标、字阶和辅助图。",
+      "when": "适合品牌名易讲清、物料需快速识读。",
+      "check": "测中文长短、小尺寸、反白。",
+      "tags": [
+        "clarity",
+        "launch",
+        "heritage"
+      ],
+      "cases": [
+        "A03",
+        "A06"
+      ]
+    },
+    {
+      "id": "I03",
+      "stage": "identity",
+      "slot": "识别来源",
+      "name": "角色与姿态",
+      "what": "定义稳定的轮廓、三个可变姿态与角色职责。",
+      "when": "适合能负担长期角色资产、需要亲和的业务。",
+      "check": "测试单色和非角色页的识别。",
+      "tags": [
+        "play",
+        "daily",
+        "launch"
+      ],
+      "cases": [
+        "A09",
+        "A12"
+      ]
+    },
+    {
+      "id": "I04",
+      "stage": "identity",
+      "slot": "识别来源",
+      "name": "延展已有识别",
+      "what": "核对正式标志、色彩、字体和不可改项；在剩余空间增设规则。",
+      "when": "用于已发布品牌、系列扩展或局部改稿。",
+      "check": "旧版资产与新版触点并排，固定项确实复用。",
+      "tags": [
+        "fixed",
+        "system",
+        "clarity"
+      ],
+      "cases": [
+        "A09",
+        "A11"
+      ]
+    },
+    {
+      "id": "I05",
+      "stage": "identity",
+      "slot": "色彩",
+      "name": "固定识别色＋规格色",
+      "what": "品牌识别色保持一个入口，各变体有文字与配色双线索。",
+      "when": "适合多个规格、渠道和长系列。",
+      "check": "黑白与目标缩略下仍能选对。",
+      "tags": [
+        "system",
+        "convert",
+        "print"
+      ],
+      "cases": [
+        "A03",
+        "A10"
+      ]
+    },
+    {
+      "id": "I06",
+      "stage": "identity",
+      "slot": "色彩",
+      "name": "材料色＋单一强调色",
+      "what": "让材料负责氛围，只让强调色负责行动或关键内容。",
+      "when": "产品样品或真实材质可获得，画面密度低到中。",
+      "check": "检查重点对比度及印刷打样。",
+      "tags": [
+        "touch",
+        "premium",
+        "budget"
+      ],
+      "cases": [
+        "A02",
+        "A05"
+      ]
+    },
+    {
+      "id": "I07",
+      "stage": "identity",
+      "slot": "字体",
+      "name": "中文层级与真实长文案",
+      "what": "先用真标题、正文、货币和数字定标题、品名及参数的关系。",
+      "when": "适合新品说明、多规格、菜单和中英双语。",
+      "check": "测最窄画幅、最长品名和具体字体权利。",
+      "tags": [
+        "clarity",
+        "mobile",
+        "print"
+      ],
+      "cases": [
+        "A03",
+        "A10"
+      ]
+    },
+    {
+      "id": "I08",
+      "stage": "identity",
+      "slot": "字体",
+      "name": "标题字形承担品牌性格",
+      "what": "选择可用字形后，令正文稳定并降低视觉负担。",
+      "when": "适合广告、品牌首发、活动及强识别需求。",
+      "check": "换标题后检查字形识别和文字层级。",
+      "tags": [
+        "launch",
+        "heritage",
+        "play"
+      ],
+      "cases": [
+        "A06",
+        "A03"
+      ]
+    },
+    {
+      "id": "K01",
+      "stage": "hero",
+      "slot": "构图与影像",
+      "name": "动作和结果同框",
+      "what": "以近机位拍接触点，保留动前、动后两种状态。",
+      "when": "产品形态和作用可见，照片用于解释。",
+      "check": "遮字看动作，核对真实物理关系和手部比例。",
+      "tags": [
+        "action",
+        "touch",
+        "daily"
+      ],
+      "cases": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "K02",
+      "stage": "hero",
+      "slot": "构图与影像",
+      "name": "单一物件加真实材质",
+      "what": "用一个主角、单侧光和接触阴影展示触感。",
+      "when": "适合包材、器物及产品细节。",
+      "check": "核对真实颜色、边缘和尺度，多图维持同物。",
+      "tags": [
+        "touch",
+        "premium",
+        "print"
+      ],
+      "cases": [
+        "A02",
+        "A05"
+      ]
+    },
+    {
+      "id": "K03",
+      "stage": "hero",
+      "slot": "构图与影像",
+      "name": "标题主导和证据净区",
+      "what": "大标题形成阅读入口，图片或图解按任务分层。",
+      "when": "适合技术、专业品牌、活动和需快速阅读的信息。",
+      "check": "实排长文案并按体验检查第一眼重点。",
+      "tags": [
+        "launch",
+        "clarity",
+        "tech"
+      ],
+      "cases": [
+        "A06",
+        "A08"
+      ]
+    },
+    {
+      "id": "K04",
+      "stage": "hero",
+      "slot": "构图与影像",
+      "name": "场景内的品牌道具",
+      "what": "用现场、光线和尺度标志解释服务与品牌。",
+      "when": "适合门店、生活方式、行业服务及线下使用。",
+      "check": "实际顾客的观察点要看得到品牌道具和行动。",
+      "tags": [
+        "daily",
+        "space",
+        "heritage"
+      ],
+      "cases": [
+        "A04",
+        "A09"
+      ]
+    },
+    {
+      "id": "T01",
+      "stage": "application",
+      "slot": "应用结构",
+      "name": "手机首屏先完成选择",
+      "what": "用完整商品图、规格和已选反馈构成可用首屏。",
+      "when": "商品页、报名页和窄页面。",
+      "check": "在 320/390 实际截图并切换全部状态。",
+      "tags": [
+        "mobile",
+        "convert",
+        "clarity"
+      ],
+      "cases": [
+        "A09",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "id": "T02",
+      "stage": "application",
+      "slot": "应用结构",
+      "name": "货架固定区与变体区",
+      "what": "将品牌和品类固定，让口味、规格或流程有第二识别区。",
+      "when": "包装线、多件陈列与电商缩略图。",
+      "check": "看两种款并排与最长品名。",
+      "tags": [
+        "print",
+        "system",
+        "convert"
+      ],
+      "cases": [
+        "A03",
+        "A02"
+      ]
+    },
+    {
+      "id": "T03",
+      "stage": "application",
+      "slot": "应用结构",
+      "name": "按视距和动线组织门店",
+      "what": "先找入口、点单和取餐路径，各承担一处信息。",
+      "when": "门店、快闪和导视。",
+      "check": "从街对面、点单前、取餐点分别看信息。",
+      "tags": [
+        "space",
+        "daily",
+        "clarity"
+      ],
+      "cases": [
+        "A04",
+        "A12"
+      ]
+    },
+    {
+      "id": "T04",
+      "stage": "application",
+      "slot": "应用结构",
+      "name": "编辑式系列模板",
+      "what": "为封面、说明、促销分别建固定识别和实际替换区。",
+      "when": "社媒、手册、PPT 与长短文本。",
+      "check": "独立换长文、换图、复开验证。",
+      "tags": [
+        "system",
+        "launch",
+        "clarity"
+      ],
+      "cases": [
+        "A06",
+        "A08"
+      ]
+    },
+    {
+      "id": "H01",
+      "stage": "handoff",
+      "slot": "交付路径",
+      "name": "可编辑样稿与评审稿",
+      "what": "交原生文字、独立图片、预览和未确认项。",
+      "when": "方向评审、未锁工艺、先给样板。",
+      "check": "打开真实工具改一处内容，检查再导出。",
+      "tags": [
+        "concept",
+        "budget",
+        "system"
+      ],
+      "cases": [
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "id": "H02",
+      "stage": "handoff",
+      "slot": "交付路径",
+      "name": "按媒介交可编辑应用",
+      "what": "按实际渠道列版数、尺寸、原件和规范。",
+      "when": "已确认方向，有多个使用人和触点。",
+      "check": "换品牌真实内容或状态，查模板能否重做。",
+      "tags": [
+        "system",
+        "mobile",
+        "clarity"
+      ],
+      "cases": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "H03",
+      "stage": "handoff",
+      "slot": "交付路径",
+      "name": "供应方预检与打样",
+      "what": "逐项核对尺寸、出血、设备、文件与责任人。",
+      "when": "有正式生产意图、可得供应方条件。",
+      "check": "以供应方回执或样件写生产状态。",
+      "tags": [
+        "print",
+        "space"
+      ],
+      "cases": [
+        "A05",
+        "A07"
+      ]
+    }
+  ],
+  "curatedStyles": [
+    {
+      "id": "S1-07",
+      "family": "秩序",
+      "guide": "横纵网格和三档字阶。图注明确，必要说明有稳定位置。",
+      "tags": [
+        "clarity",
+        "tech",
+        "system"
+      ],
+      "cases": [
+        "A08"
+      ]
+    },
+    {
+      "id": "S2-01",
+      "family": "叙事",
+      "guide": "主图、标题、图注错落。留白跟随内容而变化。",
+      "tags": [
+        "clarity",
+        "launch",
+        "system",
+        "action"
+      ],
+      "cases": [
+        "A06",
+        "A10"
+      ]
+    },
+    {
+      "id": "S2-02",
+      "family": "秩序",
+      "guide": "留一个焦点，产品比例与单色反差承担识别。",
+      "tags": [
+        "premium",
+        "tech",
+        "budget",
+        "clarity"
+      ],
+      "cases": [
+        "A02",
+        "A05"
+      ]
+    },
+    {
+      "id": "S3-05",
+      "family": "文化",
+      "guide": "从可查地点的招牌、器物或工艺取图形，保持实际字形可读。",
+      "tags": [
+        "heritage",
+        "space",
+        "launch"
+      ],
+      "cases": [
+        "A07",
+        "A04"
+      ]
+    },
+    {
+      "id": "S4-09",
+      "family": "角色",
+      "guide": "给角色轮廓明确姿态，表情或色彩可变。",
+      "tags": [
+        "play",
+        "daily",
+        "launch"
+      ],
+      "cases": [
+        "A09",
+        "A12"
+      ]
+    },
+    {
+      "id": "S5-01",
+      "family": "叙事",
+      "guide": "自然侧光、真实使用场景和材料，把焦点放在日常动作。",
+      "tags": [
+        "daily",
+        "touch",
+        "action",
+        "convert"
+      ],
+      "cases": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "S5-02",
+      "family": "质感",
+      "guide": "选少量高质量材料，用边缘光与有克制的字阶支持价值。",
+      "tags": [
+        "premium",
+        "touch"
+      ],
+      "cases": [
+        "A02",
+        "A05"
+      ]
+    },
+    {
+      "id": "S5-03",
+      "family": "质感",
+      "guide": "工具、肌理和制作痕迹能证明工艺，适合说明来历。",
+      "tags": [
+        "touch",
+        "heritage",
+        "action",
+        "daily"
+      ],
+      "cases": [
+        "A05",
+        "A04"
+      ]
+    },
+    {
+      "id": "S5-08",
+      "family": "精度",
+      "guide": "设备比例、真实型号和斜向构造线组织画面。",
+      "tags": [
+        "tech",
+        "action",
+        "clarity"
+      ],
+      "cases": [
+        "A08",
+        "A11"
+      ]
+    },
+    {
+      "id": "S6-07",
+      "family": "系统",
+      "guide": "从已知变量生成图形，限制范围并保留静态辨识。",
+      "tags": [
+        "system",
+        "tech",
+        "launch",
+        "motion"
+      ],
+      "cases": [
+        "A06"
+      ]
+    },
+    {
+      "id": "S6-08",
+      "family": "角色",
+      "guide": "软硬形体并置，用透明、厚度和可信阴影说明功能与趣味。",
+      "tags": [
+        "tech",
+        "play",
+        "launch",
+        "motion"
+      ],
+      "cases": [
+        "A08"
+      ]
+    },
+    {
+      "id": "S7-04",
+      "family": "文化",
+      "guide": "从有出处的器物或陈列关系取比例、节制和真实材质。",
+      "tags": [
+        "heritage",
+        "premium",
+        "touch"
+      ],
+      "cases": [
+        "A04",
+        "A07"
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "M01",
+      "name": "标志由形态构成",
+      "role": "识别",
+      "demo": "reveal",
+      "when": "品牌开场或活动片头，展示标志怎样从自己的图形规则出现。",
+      "what": "点击播放，形块从展开回到识别形。",
+      "check": "标志完整的最后一帧。普通正文不重复播放。",
+      "tags": [
+        "motion",
+        "launch",
+        "system"
+      ],
+      "cases": [
+        "A06"
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "字形随节拍展开",
+      "role": "传播",
+      "demo": "type",
+      "when": "主视觉、演出和品牌章节过场，强调短句层级。",
+      "what": "两行字按节拍出现，最后完整停留。",
+      "check": "固定同一标题顺序，长文案用静态版本。",
+      "tags": [
+        "motion",
+        "launch",
+        "clarity"
+      ],
+      "cases": [
+        "A06"
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "同一图形跨版变形",
+      "role": "系统",
+      "demo": "pattern",
+      "when": "需要展示多个内容或触点来自同一品牌。",
+      "what": "点一下，让几何单元更换尺度与位置。",
+      "check": "变化只发生在规定尺度，关键单元保持。",
+      "tags": [
+        "motion",
+        "system",
+        "tech"
+      ],
+      "cases": [
+        "A06"
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "产品前后态切换",
+      "role": "解释",
+      "demo": "compare",
+      "when": "产品展开、打开、放置或材料状态。",
+      "what": "拖动比较，查看操作前后。",
+      "check": "两态正文独立可读，照片按真实状态换。",
+      "tags": [
+        "motion",
+        "action",
+        "mobile"
+      ],
+      "cases": [
+        "A09",
+        "A11"
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "规格切换与确认",
+      "role": "交易",
+      "demo": "sku",
+      "when": "商品规格、颜色和已选选择。",
+      "what": "点规格，包装、文字和选中框同步。",
+      "check": "文字、焦点、状态先确认。关闭动画照样能选。",
+      "tags": [
+        "motion",
+        "convert",
+        "system",
+        "mobile"
+      ],
+      "cases": [
+        "A10",
+        "A09"
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "包装平面到立面",
+      "role": "解释",
+      "demo": "fold",
+      "when": "帮助理解包装面、材质和开合。",
+      "what": "播放折面，看到同一个平面如何形成结构。",
+      "check": "效果图保留尺寸，印前另验真实刀模与样件。",
+      "tags": [
+        "motion",
+        "print",
+        "action"
+      ],
+      "cases": [
+        "A07",
+        "A02"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "A01",
+      "name": "mud",
+      "level": "行业获奖",
+      "stages": [
+        "identity",
+        "hero"
+      ],
+      "what": "通过犬只真实的湿干行为定义识别，研究包装如何用材料讲品牌。",
+      "observe": "对照同一物体的状态变化与字标性格。",
+      "limit": "热敏材料需生产实证。",
+      "tags": [
+        "daily",
+        "action",
+        "touch"
+      ],
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/mud",
+      "preview": ""
+    },
+    {
+      "id": "A02",
+      "name": "Tameko",
+      "level": "行业获奖",
+      "stages": [
+        "identity",
+        "application"
+      ],
+      "what": "纺织物折垂关系进入字形、标签与包装。",
+      "observe": "比较大面积材料与小标签中重复的结构。",
+      "limit": "要有真实材质依据。",
+      "tags": [
+        "touch",
+        "system",
+        "premium",
+        "print"
+      ],
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/tameko",
+      "preview": ""
+    },
+    {
+      "id": "A03",
+      "name": "Matheson Food Company",
+      "level": "行业获奖",
+      "stages": [
+        "identity",
+        "application"
+      ],
+      "what": "固定的品牌区撑住多款口味，在货架上容易区分。",
+      "observe": "看三套产品的文字、固定位和口味差异。",
+      "limit": "配色与罐头语气留在原项目。",
+      "tags": [
+        "system",
+        "print",
+        "clarity",
+        "convert"
+      ],
+      "url": "https://www.wedge.work/projects/mathesonfoodcompany",
+      "preview": "matheson"
+    },
+    {
+      "id": "A04",
+      "name": "12 Matcha",
+      "level": "行业获奖",
+      "stages": [
+        "strategy",
+        "hero",
+        "application"
+      ],
+      "what": "颗粒图形、抹茶制备与店内体验同源。",
+      "observe": "追踪点阵怎样在包装、杯和空间里改变尺度。",
+      "limit": "设备、材料和空间以实际条件验证。",
+      "tags": [
+        "heritage",
+        "space",
+        "daily",
+        "touch"
+      ],
+      "url": "https://www.basedesign.com/projects/12-matcha",
+      "preview": "matcha"
+    },
+    {
+      "id": "A05",
+      "name": "Piquentum Brut Nature",
+      "level": "行业获奖",
+      "stages": [
+        "strategy",
+        "hero",
+        "handoff"
+      ],
+      "what": "生产过程形成酒标材料证据。",
+      "observe": "观察材料变化与克制正面如何对应。",
+      "limit": "研究物料来源，工艺由供应方核验。",
+      "tags": [
+        "touch",
+        "premium",
+        "print"
+      ],
+      "url": "https://www.sonda.hr/work/label-created-by-the-wine-itself/",
+      "preview": ""
+    },
+    {
+      "id": "A06",
+      "name": "San Francisco Symphony",
+      "level": "行业获奖",
+      "stages": [
+        "identity",
+        "hero",
+        "application"
+      ],
+      "what": "字形随声音变化，静态海报仍有统一识别。",
+      "observe": "看变化轴、基本字形和代表帧。",
+      "limit": "音频和动画关闭后仍需读得懂。",
+      "tags": [
+        "motion",
+        "launch",
+        "system"
+      ],
+      "url": "https://wearecollins.com/case-studies/san-francisco-symphony/",
+      "preview": "symphony"
+    },
+    {
+      "id": "A07",
+      "name": "Chien Chun Temple",
+      "level": "行业获奖",
+      "stages": [
+        "identity",
+        "handoff"
+      ],
+      "what": "让传统榫卯关系进入盒体结构。",
+      "observe": "先看开合，再查实际标签和纸样。",
+      "limit": "别用文化图案代替结构验证。",
+      "tags": [
+        "heritage",
+        "print",
+        "touch"
+      ],
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/chien-chun-temple",
+      "preview": ""
+    },
+    {
+      "id": "A08",
+      "name": "Robinhood",
+      "level": "行业获奖",
+      "stages": [
+        "strategy",
+        "hero",
+        "application"
+      ],
+      "what": "用图解和隐喻帮助理解抽象的金融产品。",
+      "observe": "对照插画如何和数字信息各有职责。",
+      "limit": "量化及利益声明需用真实资料。",
+      "tags": [
+        "tech",
+        "clarity",
+        "convert"
+      ],
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/robinhood-brand-identity",
+      "preview": ""
+    },
+    {
+      "id": "A09",
+      "name": "Omlet",
+      "level": "行业获奖",
+      "stages": [
+        "hero",
+        "application"
+      ],
+      "what": "产品动作、真实接触与商品应用各说明一件事。",
+      "observe": "观察动物脚与台阶接触以及光位。看商品页的实际顺序。",
+      "limit": "不同页面的购物要求须按本项目重做。",
+      "tags": [
+        "action",
+        "daily",
+        "mobile",
+        "convert"
+      ],
+      "url": "https://raggededge.com/partnerships/omlet",
+      "preview": "omlet"
+    },
+    {
+      "id": "A10",
+      "name": "回签 · 交接核对",
+      "level": "虚构练习",
+      "stages": [
+        "identity",
+        "hero",
+        "application",
+        "handoff"
+      ],
+      "what": "让场景影像与异常处理相互作证。",
+      "observe": "在手机宽度下比较实收、差异和签收状态。",
+      "limit": "此处演示体验，不代表真实仓库记录。",
+      "tags": [
+        "daily",
+        "action",
+        "mobile",
+        "convert",
+        "system"
+      ],
+      "url": "",
+      "preview": "huiqian"
+    },
+    {
+      "id": "A11",
+      "name": "折潮 · 快拆结构",
+      "level": "虚构练习",
+      "stages": [
+        "hero",
+        "application"
+      ],
+      "what": "用说明卡核查拆装顺序与方向。",
+      "observe": "在 85 × 54 mm 卡上对齐四个安装点。",
+      "limit": "演示样件，尺寸须经实物复核。",
+      "tags": [
+        "action",
+        "mobile",
+        "tech",
+        "system"
+      ],
+      "url": "",
+      "preview": "zhechao"
+    },
+    {
+      "id": "A12",
+      "name": "间刻 · 咖啡店延展",
+      "level": "虚构练习",
+      "stages": [
+        "strategy",
+        "identity",
+        "application"
+      ],
+      "what": "让既有标志延展到门店与菜单。",
+      "observe": "更换品名、规格、价格，重开文件并检查识别。",
+      "limit": "仅为交互原型，不代表开业或投产。",
+      "tags": [
+        "daily",
+        "play",
+        "space",
+        "clarity"
+      ],
+      "url": "",
+      "preview": "interval"
+    }
+  ]
+}

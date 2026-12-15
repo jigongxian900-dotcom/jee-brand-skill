@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>品牌延展台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171b31;background:#efebe1;font:15px/1.55 "Microsoft YaHei",Arial,sans-serif}
+main{max-width:1650px;margin:auto;padding:42px 4vw 48px}header p{margin:6px 0}header h1{margin:6px 0 8px;font-size:clamp(38px,5.5vw,76px);line-height:1.08;letter-spacing:-.075em}
+.eyebrow{font-weight:700;letter-spacing:.13em;color:#1d42ca}.layout{display:grid;grid-template-columns:275px minmax(0,1fr);gap:22px;margin-top:28px;border-top:1px solid #a8a193;padding-top:23px}
+.controls{padding-right:18px;border-right:1px solid #a8a193}.controls h2{font-size:18px;margin:0 0 12px}.controls h2:not(:first-child){margin-top:21px;padding-top:15px;border-top:1px solid #a8a193}
+.controls p{font-size:13px;margin:8px 0;color:#4c473e}.fields{display:grid;gap:10px}.fields label{font-size:13px;font-weight:700;display:grid;gap:4px}
+input{width:100%;min-height:35px;padding:5px 8px;background:#fffcf4;color:inherit;font:inherit;border:1px solid #969083}input[type=color]{height:35px;padding:3px;max-width:75px}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}button,.file-input{border:1px solid #8a8579;background:transparent;color:#171b31;font:inherit;padding:5px 9px;cursor:pointer;min-height:34px}
+button.primary{background:#213ed4;border-color:#213ed4;color:white;padding-inline:13px}button:focus-visible,input:focus-visible,.file-input:focus-within{outline:3px solid #a75038;outline-offset:2px}
+.file-input input{position:absolute;width:1px;height:1px;opacity:0;clip-path:inset(50%)}#status{color:#17338d;min-height:3em;overflow-wrap:anywhere}
+.previews{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:16px}.preview{background:#fffbf0;border:1px solid #a8a193;min-width:0}
+.preview:last-child{grid-column:1/-1;width:min(100%,740px)}.preview h2{font-size:17px;margin:0}.preview .bar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:9px 12px}.preview .bar button{font-size:12px}
+.pane svg{display:block;width:100%;height:auto}.foot{border-top:1px solid #a8a193;margin-top:22px;padding-top:12px;color:#4c473e;font-size:13px}
+@media(max-width:1000px){.layout{grid-template-columns:240px minmax(0,1fr)}}@media(max-width:760px){main{padding:22px 4vw}.layout{grid-template-columns:1fr}.controls{border-right:0;padding-right:0}.previews{gap:10px}.preview .bar{flex-wrap:wrap}}
+</style></head>
+<body><main>
+<header><p class="eyebrow" id="kit-label">INTERVAL COFFEE</p><h1>品牌延展台</h1><p>一套品牌资产，生成海报、菜单和商品图。共用资料一起改，海报标题可单独改。</p></header>
+<div class="layout">
+<aside class="controls" aria-label="品牌包和改稿">
+ <h2>共用资料</h2>
+ <div class="fields">
+ <label>主豆款价格（元）<input id="price" inputmode="decimal" maxlength="8"></label>
+ <label>识别色<input id="primary" type="color"></label>
+ </div>
+ <h2>海报局部改稿</h2>
+ <div class="fields"><label>海报标题<input id="poster-title" maxlength="16"></label></div>
+ <div class="actions"><button type="button" class="primary" id="apply">生成三件</button><button type="button" id="reset-title">恢复海报标题</button></div>
+ <h2>品牌包</h2>
+ <div class="actions">
+ <button id="save-kit" type="button">保存品牌包</button>
+ <label class="file-input">载入品牌包<input id="load-kit" type="file" accept=".json,application/json"></label>
+ </div>
+ <p id="status" role="status"></p>
+</aside>
+<section class="previews" aria-label="生成的物料">
+ <article class="preview"><div class="bar"><h2>开场海报</h2><div><button data-export="poster" data-kind="svg">SVG</button> <button data-export="poster" data-kind="png">PNG</button></div></div><div id="poster" class="pane"></div></article>
+ <article class="preview"><div class="bar"><h2>桌面菜单</h2><div><button data-export="menu" data-kind="svg">SVG</button> <button data-export="menu" data-kind="png">PNG</button></div></div><div id="menu" class="pane"></div></article>
+ <article class="preview"><div class="bar"><h2>商品主图</h2><div><button data-export="product" data-kind="svg">SVG</button> <button data-export="product" data-kind="png">PNG</button></div></div><div id="product" class="pane"></div></article>
+</section></div>
+<p class="foot">概念物料。SVG 保留文字和图形对象，照片为嵌入的位图。导出后按目标媒介和实际字体验稿。</p>
+</main>
+<script>
+const initial={
+  schema:1,name:"间刻咖啡",latin:"INTERVAL COFFEE",version:"1.0",
+  colors:{primary:"#213ed4",paper:"#f5eee0",ink:"#171b31",accent:"#af492d"},
+  fonts:{display:"Microsoft YaHei",body:"Microsoft YaHei"},
+  mark:"M0 6h55l-13 22H0zM91 6h53v22H78z",
+  markAccent:"M70 11h10l-7 12H63z",
+  message:"给下午，留一刻。",
+  items:[
+    {code:"01",name:"明亮",notes:"柑橘 · 白桃",origin:"哥伦比亚",weight:"200 g",price:89},
+    {code:"02",name:"醇厚",notes:"可可 · 榛果",origin:"巴西",weight:"200 g",price:79}
+  ],
+  photo:""
+};
+const byId=id=>document.getElementById(id);
+const status=message=>{byId("status").textContent=message};
+let kit=structuredClone(initial);
+const escapeXml=value=>String(value).replace(/[<>&"']/g,ch=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;","'":"&apos;"})[ch]);
+const reasonable=(value,max)=>typeof value==="string" && value.trim().length>0 && value.length<=max && !/[\r\n\u0000-\u001f]/.test(value);
+const validPrice=value=>typeof value==="number" && Number.isFinite(value) && value>=0 && value<=99999 && Math.round(value*100)/100===value;
+const validFont=value=>reasonable(value,45)&&/^[\p{L}\p{N} ._-]+$/u.test(value);
+const validPath=value=>typeof value==="string"&&/^[MLHVCSQTAZmlhvcsqtaz0-9.,+\-\s]{1,1400}$/.test(value);
+function textContrast(foreground,background){
+ const luminance=hex=>{
+  const channels=hex.slice(1).match(/../g).map(pair=>{
+   const value=parseInt(pair,16)/255;
+   return value<=0.04045?value/12.92:((value+0.055)/1.055)**2.4;
+  });
+  return 0.2126*channels[0]+0.7152*channels[1]+0.0722*channels[2];
+ };
+ const a=luminance(foreground), b=luminance(background);
+ return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05);
+}
+function validate(data){
+ if(!data||data.schema!==1||!reasonable(data.name,13)||!reasonable(data.latin,26)||!reasonable(data.version,25)||!reasonable(data.message,16)) throw new Error("请核对品牌名称、版本和标题。");
+ if(!data.colors||["primary","paper","ink","accent"].some(key=>!/^#[\da-f]{6}$/i.test(data.colors[key]))) throw new Error("请填写四个标准十六进制色值。");
+ if(["primary","ink"].some(role=>textContrast(data.colors[role],data.colors.paper)<4.5)) throw new Error("价格和正文与底色的对比度至少需要 4.5:1。");
+ if(!data.fonts||!validFont(data.fonts.display)||!validFont(data.fonts.body)||!validPath(data.mark)||(data.markAccent!==undefined&&!validPath(data.markAccent))) throw new Error("请核对字体和矢量标记。");
+ if(typeof data.photo!=="string"||data.photo.length>7500000||(data.photo&&!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+=*$/.test(data.photo))) throw new Error("品牌包中的图片应为 PNG、JPEG 或 WebP。");
+ if(!Array.isArray(data.items)||data.items.length!==2||data.items.some(item=>!item||!reasonable(item.code,4)||!reasonable(item.name,8)||!reasonable(item.notes,18)||!reasonable(item.origin,16)||!reasonable(item.weight,10)||!validPrice(item.price))) throw new Error("请填入两款完整商品资料。");
+ return data;
+}
+function packMarkup(type, title){
+ const {colors:c,fonts:f,items}=kit;
+ const item=items[1];
+ const price=item=>"¥"+item.price;
+ const text=(id,x,y,value,size,fill=c.ink,opt="")=>'<text data-field="'+id+'" x="'+x+'" y="'+y+'" fill="'+fill+'" font-size="'+size+'" '+opt+'>'+escapeXml(value)+'</text>';
+ const box=(x,y,w,h,fill)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>';
+ const mark=(x,y,fill)=>'<g data-field="brand-mark" transform="translate('+x+' '+y+') scale(.55)"><path fill="'+fill+'" d="'+kit.mark+'"/>'+(kit.markAccent?'<path fill="'+c.accent+'" d="'+kit.markAccent+'"/>':'')+'</g>';
+ const mast=(x,y,fill)=>mark(x,y-18,fill)+text("brand-name",x+94,y,kit.name,27,fill,'font-weight="700"')+text("brand-latin",x+96,y+20,kit.latin,12,fill,'font-weight="700" letter-spacing="1.1"');
+ const photo=(x,y,w,h,alignment="xMidYMid")=>kit.photo?'<image x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" href="'+kit.photo+'" preserveAspectRatio="'+alignment+' slice"/>':box(x,y,w,h,c.primary);
+ const svg=(w,h,body)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" role="img" aria-label="'+escapeXml(kit.name)+'" style="font-family:'+escapeXml(f.body)+',Arial,sans-serif">'+body+'</svg>';
+ const headline=(id,x,y,value,size,fill)=>text(id,x,y,value,size,fill,'font-family="'+escapeXml(f.display)+'" font-weight="700"');
+ if(type==="poster"){
+  const at=title.length>8?Math.ceil(title.length/2):title.length;
+  return svg(600,760,box(0,0,600,760,c.paper)+mast(37,53,c.ink)+photo(0,97,600,350)+box(0,449,600,311,c.paper)+
+   headline("poster-headline",35,521,title.slice(0,at),57,c.ink)+headline("poster-headline-line-two",37,587,title.slice(at),57,c.primary)+
+   mark(40,653,c.primary)+text("poster-product",140,672,item.code+"  "+item.name,24,c.ink)+text("price",562,672,price(item),26,c.primary,'font-weight="700" text-anchor="end"'));
+ }
+ if(type==="menu"){
+  const rows=items.map((row,i)=>{
+   const y=270+i*126;
+   return box(39,y-35,522,1,"#a6a096")+text("sku-"+i,41,y+19,row.code,19,c.primary)+headline("item-"+i,97,y+17,row.name,37,c.ink)+text("notes-"+i,99,y+48,row.notes+" / "+row.weight,17,c.ink)+text(i===1?"price":"price-other",557,y+15,price(row),31,c.primary,'font-weight="700" text-anchor="end"');
+  }).join("");
+  return svg(600,760,box(0,0,600,760,c.paper)+mast(37,53,c.ink)+headline("menu-title",37,166,"下午喝什么？",60,c.ink)+
+   text("menu-caption",41,203,"按想喝的风味选豆",21,c.ink)+rows+mark(39,525,c.primary)+photo(39,595,522,125));
+ }
+ return svg(900,540,box(0,0,900,540,c.paper)+photo(460,0,440,540,"xMaxYMid")+mast(36,58,c.ink)+mark(38,132,c.primary)+
+  headline("product-title",36,249,item.name,75,c.primary)+text("product-notes",41,301,item.notes,24,c.ink)+
+  text("product-origin",40,359,item.origin+" / "+item.weight,22,c.ink)+text("price",40,432,price(item),46,c.primary,'font-weight="700"'));
+}
+function render(){
+ byId("kit-label").textContent=kit.latin+" / "+kit.version;
+ for(const type of ["poster","menu","product"]){byId(type).innerHTML=packMarkup(type,byId("poster-title").value.trim())}
+}
+function restore(){
+ byId("price").value=kit.items[1].price;
+ byId("primary").value=kit.colors.primary;
+ byId("poster-title").value=kit.message;
+ render();
+}
+function useEdits(){
+ const title=byId("poster-title").value.trim();
+ const raw=byId("price").value.trim();
+ const price=Number(raw);
+ if(!reasonable(title,16)||!raw||!/^\d+(\.\d{1,2})?$/.test(raw)||!validPrice(price)){status("价格填非负金额，标题填 1–16 字。");return false}
+ const primary=byId("primary").value;
+ if(textContrast(primary,kit.colors.paper)<4.5){status("这个识别色用作价格时太浅。请选择与底色对比度至少为 4.5:1 的颜色。");return false}
+ kit.items[1].price=price;
+ kit.colors.primary=primary;
+ render();
+ return true;
+}
+function save(filename,blob){
+ const url=URL.createObjectURL(blob);
+ const anchor=document.createElement("a");anchor.href=url;anchor.download=filename;anchor.click();
+ setTimeout(()=>URL.revokeObjectURL(url),3000);
+}
+byId("apply").addEventListener("click",()=>{if(useEdits())status("三件已生成。当前编辑只保存在本页，可导出品牌包。")});
+byId("reset-title").addEventListener("click",()=>{byId("poster-title").value=kit.message;render();status("已恢复品牌包的海报标题。")});
+byId("save-kit").addEventListener("click",()=>{
+ if(!useEdits())return;
+ save("brand-kit.json",new Blob([JSON.stringify(kit,null,2)],{type:"application/json"}));
+ status("已导出品牌包。海报局部标题记录在本页。");
+});
+byId("load-kit").addEventListener("change",async event=>{
+ const file=event.target.files[0];
+ if(!file)return;
+ try{if(file.size>7600000) throw new Error("品牌包超出此工作台的图片大小范围。");
+  const next=validate(JSON.parse(await file.text()));
+  kit=next;restore();status("已载入 "+kit.name+" "+kit.version);
+ }catch(error){status("载入失败。"+error.message)}finally{event.target.value=""}
+});
+for(const button of document.querySelectorAll("[data-export]")){
+ button.addEventListener("click",async()=>{
+  const type=button.dataset.export;
+  const image=byId(type).querySelector("svg");
+  const content=new XMLSerializer().serializeToString(image);
+  const blob=new Blob([content],{type:"image/svg+xml;charset=utf-8"});
+  if(button.dataset.kind==="svg"){save(type+".svg",blob);status("已导出 SVG 源件。");return}
+  const url=URL.createObjectURL(blob);
+  try{
+   const picture=new Image();picture.src=url;await picture.decode();
+   const canvas=document.createElement("canvas");
+   canvas.width=Number(image.getAttribute("width"));canvas.height=Number(image.getAttribute("height"));
+   canvas.getContext("2d").drawImage(picture,0,0);
+   const png=await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));
+   if(!png)throw new Error("无法编码 PNG");
+   save(type+".png",png);status("已导出 PNG。");
+  }catch(error){status("PNG 导出失败。"+error.message)}finally{URL.revokeObjectURL(url)}
+ });
+}
+restore();
+</script></body></html>
