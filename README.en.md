@@ -4,11 +4,13 @@ Start with one telling product detail. Turn it into a key visual, an identity an
 
 **[Explore the gallery ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)** · [Try a route change](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Download the skill](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip) · [Install and verify](#install-and-verify) · [中文](README.md)
 
-[![A pleated lamp, two citrus cans and a festival sign with their companion artwork](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
+[![Five identity studies for a lamp, a drink, a tidal festival, a fragrance and a repair workshop](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html)
 
 [01 · PLIIO · Motion](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion)　　 [02 · ZUZU · A product family](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity)　　 [03 · EBB · Sign and stub](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab)
 
-Three fictional identities, three different tests. Each AI-generated concept visual is paired with original SVG artwork. Play the motion study, switch the ink or choose another destination, then download what you see.
+[04 · OVRA · Discovery sleeves](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#scent)　　 [05 · RIVT · Repair and pickup](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#repair)
+
+Five fictional identities, each with a different design problem. Original vector applications sit alongside AI-generated concept imagery. Pick a fragrance or change a repair number, then download the artwork for your selection.
 
 ## Start with a design task
 
@@ -18,9 +20,11 @@ Three fictional identities, three different tests. Each AI-generated concept vis
 | Give a static identity a motion rule | [Unfold the lamp](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#motion) | [Web motion source](docs/studies.js) and the selected pose as SVG, not a complete commercial |
 | Add a flavour to a range | [Original pair](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#zuzu) → [three in a single ink](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#identity) | Three editable coasters, outlined lettering and live flavour names |
 | Coordinate signs and event tickets | [EBB in context](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ebb) → [change the route](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) | Separate SVGs for the sign face, ticket, stub and wordmark |
+| Keep a sample recognisable away from the counter | [OVRA cap and carton](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ovra) → [slide out an insert](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#scent) | Three scents. Separate sleeve and insert SVGs with a transparent window in the sleeve |
+| Take a service from the workshop to the customer | [RIVT patch and repair record](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#rivt) → [change size and status](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#repair) | A workshop tag and a pickup view for the selected stage |
 | Hand work to another designer | [Recheck a stub](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#handoff) · [Physical case](assets/handoff/zhechao/README.md) · [Digital case](assets/handoff/huiqian/README.md) | Current assets, fixed details, editable fields and checks to repeat |
 
-Two other workflows in the skill cover [commerce imagery](references/commerce-gallery.md) and [checking existing brand assets](references/brand-fidelity.md). Those are guides, not claims about the three projects below.
+Two other workflows in the skill cover [commerce imagery](references/commerce-gallery.md) and [checking existing brand assets](references/brand-fidelity.md). Those are guides, not claims about the five projects below.
 
 ## 01　PLIIO · An unopened box
 
@@ -74,6 +78,37 @@ Point both arrows left, keep 0248, all four contours and the wordmark.
 Do not mirror the whole ticket. Export the ticket and stub separately.
 Reopen them and check the last letter, arrow and perforation for clearance.
 ```
+
+## 04　OVRA · A glimpse through the sleeve
+
+[![An oval silver cap paired with a carton cut to the same angle](docs/media/ovra.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#ovra)
+
+The opening in the cap becomes a window in the paper. The cut stays the same across all three scents. The insert supplies the colour. A name and number on both pieces make a mixed set easy to pair again.
+
+[Choose a scent and pull out the insert ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#scent) · [Three sleeves in SVG](docs/media/ovra.svg) · [Full concept image](docs/media/ovra.png)
+
+```text
+Use $jee-brand to rename OVRA 02 MOUSSE to 02 MOSS on the sleeve and insert.
+Leave the cutout unchanged. Place the sleeve on a dark surface to test transparency.
+```
+
+The silver cap, glass and carton materials are conceptual. The editable files are the sleeve and insert SVGs, not production dies or engineering drawings.
+
+## 05　RIVT · Two stitches and a jacket to collect
+
+[![A vivid orange patch and two bar tacks on dark denim under a presser foot](docs/media/rivt.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#rivt)
+
+The workshop needs to find a garment. The customer needs to know when to travel. A large job number ties the two together. The tag carries size, position and stitch type. The pickup view puts status and the next step first.
+
+[Change the sample number, size and stage ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#repair) · [Patch and repair record SVG](docs/media/rivt.svg) · [Full concept image](docs/media/rivt.png)
+
+```text
+Use $jee-brand for repair 0782, an XL jacket. Move it from MENDING to READY.
+Keep the leading zero, size and left elbow position. Can someone distinguish
+the two states without colour?
+```
+
+The demo runs locally. It does not look up jobs or send notifications. [View both studies’ source](docs/editions.js)
 
 ## How to review a handoff
 

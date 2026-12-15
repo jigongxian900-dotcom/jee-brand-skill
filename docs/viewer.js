@@ -14,7 +14,7 @@ function show(n) {
   art.src = link.href;
   art.alt = link.firstElementChild.alt;
   select('#caption').textContent = link.dataset.label;
-  select('#position').textContent = '0' + (current + 1) + ' / 0' + slides.length;
+  select('#position').textContent = String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
   if (!viewer.open) viewer.showModal();
 }
 if (typeof viewer.showModal === 'function') {

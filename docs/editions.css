@@ -1,0 +1,73 @@
+/* Volume 02: original sequence above, larger new pair beneath. */
+.mosaic{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:2fr 3fr;aspect-ratio:2.125}
+.mosaic a,.mosaic a:first-child{grid-column:span 2;grid-row:auto}
+.mosaic a:nth-child(n+4){grid-column:span 3}
+.mosaic img{object-fit:cover}
+.rail{gap:16px}
+.rail a{gap:9px}
+.rail b{font-size:18px}
+.rail .type{font-size:13px}
+#abilities{gap:0 clamp(15px,2.2vw,36px)}
+#ovra h2{letter-spacing:.04em;color:#223b43}
+#rivt h2{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-.06em}
+.ovra-stage{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(330px,1fr);align-items:center;background:#dce6e8;padding:0 4% 0 0}
+.scent-controls{padding:20px 0}
+.scent-controls .switches{margin:0 0 20px}
+.scent-controls .switches span{border:1px solid #92a9ac;border-radius:60px}
+.scent-controls .switches input:checked+span{color:#f7f7f3;background:#233d42;border-color:#233d42}
+#scent-caption{display:block;font:400 clamp(22px,2.6vw,48px)/1.2 Georgia,serif;letter-spacing:.035em;margin:28px 0;color:#223b43}
+.draw-key{display:flex;justify-content:space-between;font-size:14px}
+#withdraw{width:100%;min-height:44px;margin:0;accent-color:#233d42;cursor:ew-resize}
+.scent-controls p{font-size:15px;color:#334b50}
+.scent-controls .actions{margin:19px 0 0;padding-top:6px;border-top:1px solid #95aeb2}
+#scent .sub,#repair .sub{margin-top:12px}
+.repair-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+#tag-preview,#display-preview{background:#dadad0;padding:7.5% 10%}
+#display-preview{background:#c2cdcb}
+.work-controls{display:flex;gap:12px 28px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.job-field{display:flex;gap:14px;align-items:center;font-size:15px}
+#job-no{width:104px;border-radius:0;height:44px;text-align:center;font:700 19px/1 "Courier New",monospace;letter-spacing:2px;color:#151913;background:transparent;border:1px solid #898780}
+#job-no[aria-invalid=true]{border:2px solid #af3518}
+#job-error{color:#9f2b0e;margin-bottom:12px}
+.work-controls .switches{margin:0}
+.work-controls .switches input:checked+span{background:#ff6e1a;color:#121611;border-color:#161916}
+#job-caption{margin-left:auto;font:500 14px/1.4 "Courier New",monospace}
+.repair-pair .actions{margin:0;padding:6px 0 0;justify-content:space-between}
+.repair-pair button:disabled{opacity:.55;cursor:default}
+@media(min-width:731px) and (max-width:1170px){
+.rail{gap:13px}.rail a{grid-template-columns:auto 1fr auto;padding:10px 0;gap:2px 6px}
+.rail .type{grid-column:2}.rail i{grid-column:3;grid-row:1}
+}
+@media(min-width:731px) and (max-width:955px){
+.scent-controls .switches span{padding:0 12px;font-size:14px}
+.scent-controls p{font-size:14px}#scent-caption{margin:10px 0 18px}
+.ovra-stage{grid-template-columns:minmax(0,1fr) 300px}
+}
+@media(max-width:730px){
+.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr 1fr;aspect-ratio:.87}
+.mosaic a,.mosaic a:nth-child(n+4){grid-column:auto;grid-row:auto}
+.mosaic a:first-child{grid-column:span 2;grid-row:auto}
+.rail a{grid-template-columns:auto auto 1fr auto;gap:14px}
+#abilities{gap:0 14px}
+.ovra-stage,.repair-pair{display:block;padding:0}
+.scent-controls{padding:0 17px 12px}
+.scent-controls .switches{margin:0 0 18px}
+#scent-caption{font-size:25px;margin:0 0 20px}
+.scent-controls p{font-size:14px}
+.scent-controls .actions{justify-content:space-between;gap:10px}
+.work-controls{gap:10px 12px}
+.work-controls .switches{order:3;width:100%;gap:6px}
+.work-controls .switches span{padding:0 8px}
+#job-caption{font-size:13px}
+.job-field{gap:8px}
+#job-no{width:85px}
+.repair-pair .actions{padding:0 0 14px}
+}
+@media(max-width:380px){
+.rail a{gap:12px}
+.work-controls .switches span{padding:0 6px}
+#job-caption{font-size:11px}
+.job-field{font-size:14px}
+}
+#size{min-height:44px;font:600 16px Arial;background:transparent;border:1px solid #898780;padding:0 10px;color:#151913}#size:focus-visible{outline:3px solid #214eac;outline-offset:2px}
+@media(max-width:730px){#job-caption{order:4;margin-left:0;font-size:14px}}

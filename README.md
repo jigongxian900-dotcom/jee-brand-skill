@@ -4,11 +4,13 @@
 
 **[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)　 [下载技能](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/download/v4.39.0%2Bpublic.1/jee-brand-4.39.0%2Bpublic.1.zip)　 [安装与核验](#安装与核验)　 [English](README.en.md)
 
-[![一盏折纸灯、两罐汽水、一块潮滩路牌，以及相应的三份平面延展](docs/media/selected.png)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
+[![灯具、饮品、潮滩艺术节、香氛与衣物修补五组品牌概念](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/)
 
 [01　PLIIO · 纸灯动标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)　　 [02　ZUZU · 三款杯垫](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)　　 [03　EBB · 路牌与票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)
 
-三个虚构品牌，三个不同的难题。画面使用 AI 生成的概念影像，延展稿是独立绘制的 SVG。点击上面的作品名，可以播放、换款、改方向，再把屏幕上选中的版本带走。
+[04　OVRA · 试香纸套](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent)　　 [05　RIVT · 工坊挂签与取件页](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
+
+五个虚构品牌，五个不同的设计难题。主视觉是 AI 生成的概念影像，应用稿是独立绘制的矢量图。点进作品，试着换一款香、改一个工单号，再把选中的版本存成 SVG。
 
 ## 选一件要做的事
 
@@ -18,9 +20,11 @@
 | 把静态标识做成动态识别 | [拉动折纸灯的进度条](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion) | [网页动效源码](docs/studies.js)、所选帧的 SVG；不是整支广告片 |
 | 给已有产品加第三种口味 | [ZUZU 原来两款](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu) → [三款单色对照](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity) | 三款可编辑杯垫、保留的字标轮廓、口味名活字 |
 | 同一活动要有路牌和门票 | [EBB 现场构思](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb) → [换到西防波堤](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) | 路牌平面、整票、副券、字标，分别导出 SVG |
+| 让试香卡离开柜台后仍认得出 | [OVRA 瓶盖与盒窗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ovra) → [抽出香卡](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent) | 三款试香纸套，所选款的纸套与内卡分开导出，窗内透明 |
+| 协调线下工坊和顾客取件信息 | [RIVT 织唛与修补标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#rivt) → [修改尺码与进度](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair) | 从收件到交还的四种状态，分别下载工坊挂签和当前取件画面 |
 | 别人接手要能改文件 | [复查票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#handoff) · [折潮实物样包](assets/handoff/zhechao/README.md) · [回签数字样包](assets/handoff/huiqian/README.md) | 现行资产、改动范围、使用说明与复验方法 |
 
-还有两条常见路线：[商品主图与详情页如何安排信息](references/commerce-gallery.md)、[已有品牌怎样核对原件](references/brand-fidelity.md)。它们是制作方法，不列为上面三个案例已经验证的成果。
+还有两条常见路线：[商品主图与详情页如何安排信息](references/commerce-gallery.md)、[已有品牌怎样核对原件](references/brand-fidelity.md)。它们是制作方法，不列为上面五个案例已经验证的成果。
 
 ## 01　PLIIO｜还没拆盒，先看见灯的形状
 
@@ -71,6 +75,37 @@
 保留票号 0248、四条潮线和字标。主票、副券分别检查，不能整张镜像。
 交整票和独立副券 SVG，再打开导出稿检查地名末字、箭头、撕线间距。
 ```
+
+## 04　OVRA｜隔着纸套，先看见一小片香卡
+
+[![OVRA 的银色环形瓶盖和纸盒上的斜椭圆开窗](docs/media/ovra.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ovra)
+
+瓶盖的斜椭圆，到了纸盒上变成一个开口。三款香共用同一处开窗，颜色来自里面的卡。名字和编号在里外各印一次，抽出三张卡再打乱，仍然能配回原来的纸套。
+
+[换香型，抽出内卡 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent) · [看三款纸套 SVG](docs/media/ovra.svg) · [看主视觉原图](docs/media/ovra.png)
+
+```text
+用 $jee-brand 把 OVRA 的 02 MOUSSE 换成 02 MOSS。保留开窗路径，
+同步修改纸套和内卡上的名字，再把纸套放到深色底上检查透明区域。
+```
+
+瓶盖、玻璃和纸盒材质是概念设想。可编辑的是试香纸套和内卡 SVG，不含生产刀模或结构图。
+
+## 05　RIVT｜两道加固线，一件待取的夹克
+
+[![缝纫机压脚下的深蓝牛仔布、橙色织唛和两道加固线](docs/media/rivt.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#rivt)
+
+工坊要找对衣服，顾客想知道能不能来取。挂签放大工单号，标明尺码、修补位置和工艺；取件页沿用同一个号，把进度和下一步放在最醒目的位置。
+
+[改工单号与尺码，查看四个交接时刻 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair) · [看织唛与修补记录 SVG](docs/media/rivt.svg) · [看主视觉原图](docs/media/rivt.png)
+
+```text
+用 $jee-brand 为 0782 号 XL 夹克做一套修补标与取件页。
+从“修补中”换到“可取件”时，保留尺码、左肘位置和编号前面的 0。
+关掉颜色，检查顾客能不能分清这两个状态。
+```
+
+这是本地设计演示，不查真实工单，不发送通知。[查看两组互动稿源码](docs/editions.js)
 
 ## 从简报到交件
 
