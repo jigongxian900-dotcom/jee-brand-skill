@@ -1,38 +1,32 @@
+[![Jee Brand · 从牛仔服上的两道加固线到 0782 号工坊挂签。点击观看 RIVT 概念片](docs/media/brand-front.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)
+
 # Jee Brand
 
-从一件产品的独特细节出发，设计主视觉、品牌识别和换了场景仍然好用的物料。
+给支持 Agent Skills 的助手一份品牌简报，或一件有权使用的原作。用它定主视觉、做一套识别，再把会变的名字、口味、方向和编号留给接手人修改。
 
-**[打开品牌作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)**　 [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)　 [下载当前版](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip)　 [安装与核验](#安装与核验)　 [English](README.en.md)
+**[看 15 秒短片](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)** · **[试改工单](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)** · [五组互动作品](https://jigongxian900-dotcom.github.io/jee-brand-skill/) · [安装与核验](#安装与核验) · [English](README.en.md)
 
-自有 Skill：[PolyForm Noncommercial 1.0.0](LICENSE) · [商用授权与适用范围](COMMERCIAL.md) · 作品及第三方材料另计。
+[下载当前版](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip) · [Jee 主页](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/) · [Pro 与商用](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/pro.html) · [授权范围](COMMERCIAL.md)
 
-[![RIVT 织唛与两道修补线，点击看概念短片](docs/media/rivt-film.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)
+## 两道针脚，一个字标
 
-**[观看 15 秒概念短片 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/film.html)** · [看 5 秒节选](docs/media/rivt-film-preview.gif) · [亲手改工单](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
+牛仔夹克上的两道加固线，成了 RIVT 末尾的两道横杠。工坊先认挂签上的大号 **0782**。顾客更关心什么时候能取，屏幕就把位置留给了 **MENDING** 或 **READY**。
 
-RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页。开场是概念影像，工单画面用互动案例实际导出的 SVG。
+[![同一件 XL 夹克，工坊挂签、修补中与可取件。三张稿都保留编号 0782](docs/media/rivt-0782.svg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
 
-## 五组原创品牌概念
+[看短片封面](docs/media/rivt-film.jpg) · [5 秒节选](docs/media/rivt-film-preview.gif) · [下载原片 MP4](https://jigongxian900-dotcom.github.io/jee-brand-skill/media/rivt-film.mp4) · [查看成套源稿](docs/media/rivt.svg)
 
-[01　PLIIO · 纸灯动标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)　　 [02　ZUZU · 三款杯垫](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)　　 [03　EBB · 路牌与票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)
+## 五个品牌，五次换场景
 
-[04　OVRA · 试香纸套](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent)　　 [05　RIVT · 工坊挂签与取件页](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)
+以下均为虚构项目，不是客户案例。概念影像由 AI 生成，物料另画为矢量稿。**点作品，在网页里改一次，再下载你选的版本。** [看五案全景](docs/media/series-two.jpg)
 
-五个虚构品牌，五个不同的设计难题。[查看五案总览图](docs/media/series-two.jpg)。主视觉是 AI 生成的概念影像，应用稿是独立绘制的矢量图。点进作品，试着换一款香、改一个工单号，再把选中的版本存成 SVG。
-
-## 选一件要做的事
-
-| 你的任务 | 先看什么 | 可以交接什么 |
+| 作品与风格 | 换个条件再看 | 能拿到的文件 |
 | --- | --- | --- |
-| 新品还没有视觉方向 | [PLIIO 把灯罩的折痕移到外盒](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio) | 目标人群、使用场景、主张与视觉草样。案例展示选定方向，不冒充市场调查 |
-| 把静态标识做成动态识别 | [拉动折纸灯的进度条](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion) | [网页动效源码](docs/studies.js)、所选帧的 SVG；不是整支广告片 |
-| 给已有产品加第三种口味 | [ZUZU 原来两款](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu) → [三款单色对照](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity) | 三款可编辑杯垫、保留的字标轮廓、口味名活字 |
-| 同一活动要有路牌和门票 | [EBB 现场构思](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb) → [换到西防波堤](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) | 路牌平面、整票、副券、字标，分别导出 SVG |
-| 让试香卡离开柜台后仍认得出 | [OVRA 瓶盖与盒窗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ovra) → [抽出香卡](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent) | 三款试香纸套，所选款的纸套与内卡分开导出，窗内透明 |
-| 协调线下工坊和顾客取件信息 | [RIVT 织唛与修补标](https://jigongxian900-dotcom.github.io/jee-brand-skill/#rivt) → [修改尺码与进度](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair) | 从收件到交还的四种状态，分别下载工坊挂签和当前取件画面 |
-| 别人接手要能改文件 | [复查票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#handoff) · [折潮实物样包](assets/handoff/zhechao/README.md) · [回签数字样包](assets/handoff/huiqian/README.md) | 现行资产、改动范围、使用说明与复验方法 |
-
-还有两条常见路线：[商品主图与详情页如何安排信息](references/commerce-gallery.md)、[已有品牌怎样核对原件](references/brand-fidelity.md)。它们是制作方法，不列为上面五个案例已经验证的成果。
+| [PLIIO · 纸灯](https://jigongxian900-dotcom.github.io/jee-brand-skill/#pliio)　暖光与折纸 | [从清晨拖到黄昏](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion)，支点动了吗？ | 三折页、所选静帧 SVG、[动效代码](docs/studies.js) |
+| [ZUZU · 汽水](https://jigongxian900-dotcom.github.io/jee-brand-skill/#zuzu)　果色与粗字 | [关掉颜色](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity)，三种口味靠什么分？ | 三款杯垫，彩色或单色 SVG |
+| [EBB · 艺术节](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ebb)　钴蓝导视 | [换条路线](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab)，撕下副券还能认路吗？ | 路牌、整票、副券、字标四份 SVG |
+| [OVRA · 香氛](https://jigongxian900-dotcom.github.io/jee-brand-skill/#ovra)　银色与留白 | [抽出香卡](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent)，色块留在哪里？ | 三款可选，纸套与内卡各一份 SVG |
+| [RIVT · 修补工坊](https://jigongxian900-dotcom.github.io/jee-brand-skill/#rivt)　丹宁与工装字 | [换尺码、改进度](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair)，里外能对上号吗？ | 工坊挂签与顾客取件画面，分别导出 SVG |
 
 ## 01　PLIIO｜还没拆盒，先看见灯的形状
 
@@ -44,13 +38,16 @@ RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页�
 
 [播放 4.2 秒动标 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#motion) · [看主视觉原图](docs/media/pliio.png) · [下载三折页 SVG](docs/media/pliio.svg)
 
-**复制给支持 Agent Skills 的助手**，附上链接中的折页文件：
+<details>
+<summary>复制提示词 · 给折页加一折</summary>
 
 ```text
 用 $jee-brand 为 PLIIO 折页加一页 Night。保留原来的三折和字标，
 第四折让线束重新合起来。请交摊开的完整 SVG 和只看末折的预览。
 不要把旧画面压窄；检查每一条折线与字的间距。
 ```
+
+</details>
 
 ## 02　ZUZU｜只用一种油墨，三种口味还有区别吗？
 
@@ -62,11 +59,16 @@ RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页�
 
 [切换单色并下载 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#identity) · [看主视觉原图](docs/media/zuzu.png) · [原始双款杯垫 SVG](docs/media/zuzu.svg)
 
+<details>
+<summary>复制提示词 · 给杯垫加一种口味</summary>
+
 ```text
 用 $jee-brand 从我附上的两款 ZUZU 杯垫延展青柠味，画成十瓣。
 保持双行字标、圆心和果皮宽度。交三款并列的彩色和单色 SVG，
 保留口味名为活字，另给缩小预览，找出最难读的一处。
 ```
+
+</details>
 
 ## 03　EBB｜撕过的门票，依然能指路
 
@@ -78,11 +80,16 @@ RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页�
 
 [试三条路线，分别下载四个文件 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) · [看主视觉原图](docs/media/ebb.png) · [原始东码头门票 SVG](docs/media/ebb.svg)
 
+<details>
+<summary>复制提示词 · 改一张门票的方向</summary>
+
 ```text
 用 $jee-brand 把所附 EBB 门票改成 WEST BREAKWATER，箭头向左。
 保留票号 0248、四条潮线和字标。主票、副券分别检查，不能整张镜像。
 交整票和独立副券 SVG，再打开导出稿检查地名末字、箭头、撕线间距。
 ```
+
+</details>
 
 ## 04　OVRA｜隔着纸套，先看见一小片香卡
 
@@ -90,22 +97,32 @@ RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页�
 
 瓶盖的斜椭圆，到了纸盒上变成一个开口。三款香共用同一处开窗，颜色来自里面的卡。名字和编号在里外各印一次，抽出三张卡再打乱，仍然能配回原来的纸套。
 
+[![02 MOUSSE，内卡从纸套中抽出，椭圆窗露出底色](docs/media/ovra-mousse.svg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent)
+
 [换香型，抽出内卡 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#scent) · [看三款纸套 SVG](docs/media/ovra.svg) · [看主视觉原图](docs/media/ovra.png)
+
+<details>
+<summary>复制提示词 · 给试香卡改名</summary>
 
 ```text
 用 $jee-brand 把 OVRA 的 02 MOUSSE 换成 02 MOSS。保留开窗路径，
 同步修改纸套和内卡上的名字，再把纸套放到深色底上检查透明区域。
 ```
 
+</details>
+
 瓶盖、玻璃和纸盒材质是概念设想。可编辑的是试香纸套和内卡 SVG，不含生产刀模或结构图。
 
-## 05　RIVT｜两道加固线，一件待取的夹克
+## 05　RIVT｜两道线标出左肘
 
 [![缝纫机压脚下的深蓝牛仔布、橙色织唛和两道加固线](docs/media/rivt.jpg)](https://jigongxian900-dotcom.github.io/jee-brand-skill/#rivt)
 
-工坊要找对衣服，顾客想知道能不能来取。挂签放大工单号，标明尺码、修补位置和工艺；取件页沿用同一个号，把进度和下一步放在最醒目的位置。
+把夹克平摊开，修补位置落在穿着者的左肘。织唛上的两道线到了记录标上，正好落在袖子上。
 
 [改工单号与尺码，查看四个交接时刻 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/#repair) · [看织唛与修补记录 SVG](docs/media/rivt.svg) · [看主视觉原图](docs/media/rivt.png)
+
+<details>
+<summary>复制提示词 · 把工单改成可取件</summary>
 
 ```text
 用 $jee-brand 为 0782 号 XL 夹克做一套修补标与取件页。
@@ -113,7 +130,20 @@ RIVT：从牛仔布的两道加固线，走到织唛、修补记录和取件页�
 关掉颜色，检查顾客能不能分清这两个状态。
 ```
 
+</details>
+
 这是本地设计演示，不查真实工单，不发送通知。[查看两组互动稿源码](docs/editions.js)
+
+## 还有哪些委托适合 Jee Brand？
+
+上面五案展示的是具体成稿。以下是做其他任务时可直接取用的工作方法和交接样包。
+
+| 手头的任务 | 先准备什么 | 打开方法或样包 |
+| --- | --- | --- |
+| 新品牌、品牌重塑、整套 VI | 目标顾客、使用情境和最难处理的一件物料 | [品牌策略](references/brand-strategy.md) · [命名与措辞](references/verbal-identity.md) · [视觉识别](references/visual-identity.md) |
+| 新品发布、海报、电商详情 | 商品原图、已确认卖点和展示尺寸 | [海报](references/poster-production.md) · [商品图与详情页](references/commerce-gallery.md) |
+| 已有品牌延展、门店或联名 | 市场、可用原件、双方标志和禁止改动项 | [原件核对](references/brand-fidelity.md) · [构图与署名](references/layout-and-image.md) |
+| 给团队交接或审稿 | 当前源件、变更说明和可编辑字段 | [复查票根](https://jigongxian900-dotcom.github.io/jee-brand-skill/#handoff) · [折潮实物样包](assets/handoff/zhechao/README.md) · [回签数字样包](assets/handoff/huiqian/README.md) |
 
 ## 从简报到交件
 
@@ -181,6 +211,8 @@ shasum -a 256 -c SHA256SUMS.txt
 自有 Skill 部分按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。许可范围外的商业使用，请先取得[单独书面授权](COMMERCIAL.md)。作品、媒体、样包及第三方内容不随之改授，Claude Artisan 索引仍遵循[上游 MIT](references/artisan-source/LICENSE.txt)。旧版本沿用原条款。[发行范围](PUBLIC-RELEASE.md)
 
 ## Jee 系列
+
+[Jee 主页](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/) · [Pro 与商用](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/pro.html) · [申请商用授权](COMMERCIAL.md)
 
 **Jee Brand**　[看品牌作品](https://jigongxian900-dotcom.github.io/jee-brand-skill/) · [设计练习](CASEBOOK.md)
 
