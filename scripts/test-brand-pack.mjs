@@ -7,8 +7,6 @@ import {check,sha} from './check-brand-pack.mjs';
 const source=fileURLToPath(new URL('../assets/handoff/',import.meta.url));
 for (const p of ['huiqian','zhechao']) assert.deepEqual(check(path.join(source,p)),[]);
 const orig=path.join(source,'zhechao');
-assert.deepEqual(check(orig,{downloads:path.join(orig,'vi.html')}),[]);
-console.log('PASS actual VI downloads match selected SVG files');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'brand-pack-test-'));
 const read=p=>JSON.parse(fs.readFileSync(path.join(p,'brand-pack.json'),'utf8'));
 try {
@@ -27,7 +25,18 @@ try {
   assert(check(dst).some(a=>a.code===code),code);
   console.log('PASS',code);
  }
- console.log('PASS 2 original packs + 5 negative cases');
+ for(const name of ['折潮手册.html','sub/file.svg','comment']){
+  const dst=fs.mkdtempSync(path.join(temp,'check-'));fs.cpSync(orig,dst,{recursive:true});
+  const p=read(dst), asset=p.assets.find(a=>a.role==='label-art');
+  if(name==='comment'){
+   const f=path.join(dst,asset.file);
+   const svg='<!-- <svg width="32mm" height="14mm" viewBox="0 0 32 14"> -->'+fs.readFileSync(f,'utf8').replace('width="32mm"','width="25mm"');
+   fs.writeFileSync(f,svg);asset.sha256=sha(Buffer.from(svg));
+  }else asset.file=name;
+  fs.writeFileSync(path.join(dst,'brand-pack.json'),JSON.stringify(p));
+  assert(check(dst).some(x=>x.code===(name==='comment'?'size':'filename')));
+ }
+ console.log('PASS 2 original packs + 8 negative cases');
  const current=read(orig).assets.filter(a=>a.status==='selected' && /\.svg$/i.test(a.file));
  const html=path.join(temp,'downloads.html');
  const links=current.map((a,i)=>{

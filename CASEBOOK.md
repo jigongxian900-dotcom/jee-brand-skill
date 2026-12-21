@@ -1,5 +1,7 @@
 # Jee Brand　看完作品，改一件试试
 
+**4.43.0：** [十组品牌原稿](docs/edition-4-43/index.html) · [按作品核对原稿](docs/edition-4-43/works.json)。既有案例保留如下。
+
 [回作品集 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/)　 [安装](README.md#安装)　 [English](README.en.md)
 
 五道题都从延展稿开始。使用安装目录里的原件，另存改稿，不要覆盖源文件。主视觉是 PNG；延展稿是含有路径和文字的 SVG。字标由路径构成，图中文字使用系统字体，换机器后请复查字宽。

@@ -2,6 +2,9 @@
 
 **A brand design skill for making an identity that holds across applications.** Start from a brief for a new brand or carry an existing identity into new materials.
 
+**Public edition 4.43.0.** Open the original HTML for ten fictional identities, from a recycled-glass lamp to a community umbrella mascot. Each study shows the design at more than one touchpoint. **[View ten current-version studies ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/en.html)** · [Release notes](RELEASE.md) · [Download this release](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.43.0%2Bpublic.1)
+
+
 **[Explore the brand gallery](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)** · [Redirect a ticket](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Install Jee Brand](#install-and-verify) · [中文](README.md)
 
 [![Five Jee Brand concept studies: paper lighting, citrus soda, tidal wayfinding, fine fragrance and garment repair](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)
@@ -188,11 +191,11 @@ The demo runs locally. It does not look up jobs or send notifications. [View bot
 | [references](references/brand-knowledge.md) · [evals](evals/README.md) | Scope, design methods and evaluation |
 | [scripts](scripts/) | Asset, change and print-area checks. They do not grade taste |
 | [docs](docs/) · [CASEBOOK.md](CASEBOOK.md) | Standalone gallery, interactive study source and exercises |
-| [Release](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.39.0%2Bpublic.1) | Fixed version and checksums. Earlier previews are historical |
+| [Release](RELEASE.md) | Current changes and the historical release |
 
 ## Scope and rights
 
-This public edition is based on the general 4.39.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification.
+This public edition is based on the general 4.43.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification.
 
 The project-owned Skill is offered under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use outside its grant requires [separate written permission](COMMERCIAL.md#english). Work, media, sample assets and third-party content are not relicensed. The Claude Artisan index keeps its [upstream MIT licence](references/artisan-source/LICENSE.txt). Earlier copies retain their terms. See the [release scope](PUBLIC-RELEASE.md).
 

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><title>边上</title><style>*{margin:0}body{overflow:hidden;background:#ddd}svg{width:100vw;height:100vh;display:block}text{white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="边上"></svg>
+<script>
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const g=(attr,art)=>'<g '+attr+'>'+art+'</g>', at=(x,y,art,scale=1,a=0)=>g('transform="translate('+x+' '+y+') rotate('+a+') scale('+scale+')"',art);
+const rec=(x,y,w,h,c,r=0,a='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'" '+a+'/>',circ=(x,y,r,c,a='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+a+'/>',p=(d,c='none',s='none',w=1,a='')=>'<path d="'+d+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'" '+a+'/>',line=(d,c,w=1,a='')=>p(d,'none',c,w,a);
+const sans='Noto Sans SC,Microsoft YaHei,sans-serif',serif='Noto Serif SC,STZhongsong,SimSun,serif', latin='Arial,sans-serif',mono='Consolas,monospace';
+const t=(x,y,txt,size,c,weight=500,anchor='start',font=sans,gap=0,more='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+anchor+'" font-family="'+font+'" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+gap+'" '+more+'>'+txt+'</text>';
+const soft=(name,x,y,r,c,opacity)=>'<filter id="'+name+'" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="'+x+'" dy="'+y+'" stdDeviation="'+r+'" flood-color="'+c+'" flood-opacity="'+opacity+'"/></filter>';
+const shadow=(name,a)=>g('filter="url(#'+name+')"',a);
+const grad=(id,colors,a='x2="100%" y2="90%"')=>'<linearGradient id="'+id+'" '+a+'>'+colors.map((c,i)=>'<stop offset="'+i/(colors.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+const clip=(id,shape,art)=>'<clipPath id="'+id+'">'+shape+'</clipPath>'+g('clip-path="url(#'+id+')"',art);
+const end='stroke-linecap="round" stroke-linejoin="round"';
+let seed=26339;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rng=(a,b)=>a+rand()*(b-a);
+const paper=(v=.13)=>'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'+rec(0,0,1600,1000,'#fff',0,'filter="url(#grain)" style="mix-blend-mode:multiply" opacity="'+v+'"');
+const draw=(d)=>document.querySelector('svg').innerHTML=d;
+const ink='#2e231e',red='#fd5227',ecru='#fff4d9',r='url(#thread)';
+const name='边上',trade='图书装订店';
+// 单线字标。走之末笔牵到「上」的底横，穿过竖针
+const mark=(c,d)=>line('M13 12L29 27 M5 53H24V95L5 110 M43 31H111L108 77Q107 89 96 89H85 M72 5Q73 65 46 91 M178 7V108M178 44H226',c,12,'stroke-linejoin="round"')+line('M23 94C46 94 39 114 77 114H212C253 114 236 73 216 75C195 77 203 107 205 130',d,11,end);
+const small=(c,d)=>line('M4 20H40 M4 33H40',c,9)+line('M8 47H56C86 47 81 9 62 9C46 9 48 25 48 39V70',d,9,end);
+const wall=grad('oak',['#43322a','#6d4830','#956346','#68482f','#331e17'],'x2="100%" y2="0"')+grad('curtain',['#e9d9b6','#fff4d5','#ebddc0','#f5eaca','#ceb893','#fff0cc','#cdb891'],'x2="100%" y2="5%"')+grad('sheet',['#e9d5b5','#fff1cf','#ecd9b1','#f5e8c8'])+grad('desk',['#bd7850','#d69a6f','#a45330'])+grad('thread',['#c7360a','#ff7f34','#e5370f'],'x2="100%" y2="0"')+soft('cast',15,22,20,'#38130a',.41)+soft('rim',3,5,3,'#281208',.42)+soft('tiny',1,3,1.5,'#491b12',.6);
+const logo=rec(0,0,714,432,ink)+at(111,66,mark(ecru,red),2.04)+t(356,385,trade,26,ecru,500,'middle',serif,14);
+const slats=seq(18,i=>rec(43*i,0,43,604,'url(#oak)')+rec(43*i+40,0,4,604,'#230f0a'))+p('M0 0H714L0 403Z','#1d100b66');
+const sign=rec(0,0,716,568,'#211710')+g('opacity=".84"',slats)+rec(44,0,640,568,'#160c06a1')+rec(62,0,586,568,'#3a201499')+rec(50,55,615,16,ink,7)+circ(50,63,14,'#382921')+circ(665,63,14,'#382921')+shadow('cast',seq(5,i=>rec(113+103*i,50,76,43,'url(#curtain)',6))+p('M94 88Q349 80 620 87L624 464Q468 456 403 465L379 458L371 430L365 459Q178 467 88 457Z','url(#curtain)')+line('M94 101H620M91 446Q211 455 355 448M387 446H621','#796952',1,'stroke-dasharray="4 4"')+at(179,139,mark(ink,'#cc421c'),1.49)+t(357,407,trade,27,ink,650,'middle',serif,10));
+const thread=(x,y,h)=>at(x,y,shadow('tiny',circ(0,0,9,ink)+circ(0,h,9,ink)+line('M0 0Q-4 '+h/2+' 0 '+h,r,12,end)+line('M-1 0Q-5 '+h/2+' -1 '+h,'#ffad6f',2,'stroke-dasharray="2 4"')));
+const sleeve=rec(12,-19,504,94,'#46362c',1)+rec(14,-11,499,93,'#cbb18b')+seq(9,i=>line('M16 '+(i*2-10)+'H513','#f0dfbb',1))+p('M0 0H197C204 72 314 72 323 0H530V749H0Z','url(#sheet)')+line('M72 0V749','#d0ae7e',2)+line('M75 0V749','#fff5e3',2)+seq(3,i=>thread(36,54+i*237,158))+at(116,103,mark(ink,'#e84311'),1.52)+t(125,369,trade,25,ink,650,'start',serif,10)+t(124,475,'常翻的那页，缝一段线。',24,ink,500,'start',serif,3)+seq(2,i=>t(124,588+80*i,['取件人','日　期'][i],23,ink,500)+line('M218 '+(598+80*i)+'H479',ink,1.7))+line('M0 736H530','#caad7a',1,'stroke-dasharray="3 4"');
+const label=rec(0,0,112,685,ink)+at(18,31,small(ecru,red),1)+seq(2,i=>t(56,212+77*i,name[i],63,ecru,800,'middle',serif))+thread(56,361,199)+seq(3,i=>line('M26 '+(613+i*11)+'H86',ecru,4));
+draw(wall+rec(0,0,1600,1000,'url(#desk)')+clip('window',rec(0,432,714,568,ink),at(0,432,sign))+logo+at(795,158,shadow('cast',shadow('rim',sleeve)),1,-5)+at(1426,144,shadow('cast',shadow('rim',label)),1,3)+paper(.29));
+</script></html>

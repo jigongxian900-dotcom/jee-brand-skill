@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><title>折白</title><style>*{margin:0}body{overflow:hidden;background:#ddd}svg{width:100vw;height:100vh;display:block}text{white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="折白"></svg>
+<script>
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const g=(attr,art)=>'<g '+attr+'>'+art+'</g>', at=(x,y,art,scale=1,a=0)=>g('transform="translate('+x+' '+y+') rotate('+a+') scale('+scale+')"',art);
+const rec=(x,y,w,h,c,r=0,a='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'" '+a+'/>',circ=(x,y,r,c,a='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+a+'/>',p=(d,c='none',s='none',w=1,a='')=>'<path d="'+d+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'" '+a+'/>',line=(d,c,w=1,a='')=>p(d,'none',c,w,a);
+const sans='Noto Sans SC,Microsoft YaHei,sans-serif',serif='Noto Serif SC,STZhongsong,SimSun,serif', latin='Arial,sans-serif',mono='Consolas,monospace';
+const t=(x,y,txt,size,c,weight=500,anchor='start',font=sans,gap=0,more='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+anchor+'" font-family="'+font+'" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+gap+'" '+more+'>'+txt+'</text>';
+const soft=(name,x,y,r,c,opacity)=>'<filter id="'+name+'" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="'+x+'" dy="'+y+'" stdDeviation="'+r+'" flood-color="'+c+'" flood-opacity="'+opacity+'"/></filter>';
+const shadow=(name,a)=>g('filter="url(#'+name+')"',a);
+const grad=(id,colors,a='x2="100%" y2="90%"')=>'<linearGradient id="'+id+'" '+a+'>'+colors.map((c,i)=>'<stop offset="'+i/(colors.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+const clip=(id,shape,art)=>'<clipPath id="'+id+'">'+shape+'</clipPath>'+g('clip-path="url(#'+id+')"',art);
+const end='stroke-linecap="round" stroke-linejoin="round"';
+let seed=26339;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rng=(a,b)=>a+rand()*(b-a);
+const paper=(v=.13)=>'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'+rec(0,0,1600,1000,'#fff',0,'filter="url(#grain)" style="mix-blend-mode:multiply" opacity="'+v+'"');
+const draw=(d)=>document.querySelector('svg').innerHTML=d;
+const name="折白",sku=[["01","粗粒","#bc421d","#ee5f2a","#882a18"],["02","细粒","#173dba","#3557dc","#122d80"]],kind="陶土粉彩",weight="60 g",ink="#151514",milk="#fffcf1";
+const base=grad("bg",["#c5c1b6","#a9aaa2","#9f9e94"])+grad("ivory",["#fffef9","#faf8ef","#f2f0e6"])+grad("rail",["#edede8","#a8a79f","#d8d8cf"],'x2="0" y2="100%"')+soft("lift",12,17,13,"#212522",.31)+soft("tight",2,3,1.8,"#201e19",.3);
+const fold=(c,size=1)=>at(0,0,p("M0 10L31 0V44L0 54Z M34 5L64 18V62L34 49Z",c),size);
+// 两面沿一条错位的折缝改向。间距与边缘毛糙度随型号变化。
+function dust(i){
+const [id,word,deep,bright,shade]=sku[i],step=i?6.55:30,unit=i?2.8:14,dis=i?.5:2.6;
+let art='';
+for(let k=0;k<2;k++){
+for(let col=0;col*step<290;col++){
+for(let row=0;row*step<330;row++){
+let u=col*step, v=row*step, t=u/290;
+let x=253+(k?1:-1)*(u+step*.55)+rng(-dis,dis),y=235+t*(k?151:117)+v+(k?34:0)-Math.pow(t,1.6)*96;
+let f=.88+.19*Math.sin(v/40+t*5)+.15*Math.cos(t*11-v/60);
+let radius=unit*rng(.86,1.1)*f*(1-v/510)*(k?.93:1.12);
+let color=rand()<.21?(k?deep:bright):(k?shade:bright);
+if(!i){let points=seq(9,n=>{let a=n*Math.PI*2/9+.16*rand(),b=radius*rng(.82,1.22);return(n?'L':'M')+(x+Math.cos(a)*b).toFixed(2)+' '+(y+Math.sin(a)*b).toFixed(2)});art+=p(points+"Z",color)}
+else art+=circ(x.toFixed(2),y.toFixed(2),radius.toFixed(2),color);
+}}}
+return art;}
+function front(i){
+const [id,texture,c,light,dark]=sku[i];return shadow("lift",shadow("tight",rec(0,0,504,756,'url(#ivory)')))+clip('print'+i,rec(0,0,504,756,ink),dust(i))+at(33,36,fold(ink,.79))+t(96,79,name,51,ink,900,'start',sans,-3)+t(471,74,kind,25,ink,550,"end",sans,2)+line("M34 107H470",ink,2)+t(30,204,id,112,c,800,'start',latin,-7)+t(463,198,texture,74,ink,750,'end',sans,-2)+line('M34 676H470',ink,1.6)+t(35,724,"净含量",23,ink,550)+t(470,727,weight,42,ink,700,'end',latin,-1);}
+const key=(i)=>{const [id,texture,c,bright]=sku[i];return at(i*568,0,seq(i?10:4,x=>seq(i?7:3,y=>circ(59+x*(i?9:23),30+y*(i?8.5:24),i?3.1:10,c)))+t(186,80,id,72,c,800,'start',latin,-4)+t(294,76,texture,50,ink,750)+line('M484 75V33M462 54L484 32L506 54',ink,5))};
+const rail=shadow('lift',rec(-19,-7,1174,123,"url(#rail)",4)+rec(0,0,1136,110,milk)+line("M568 15V95",ink,2)+key(0)+key(1));
+draw(base+rec(0,0,1600,1000,"url(#bg)")+at(264,43,front(0))+at(832,43,front(1))+at(232,847,rail)+paper(.22));
+</script></html>

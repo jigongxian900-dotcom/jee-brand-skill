@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><title>回信处</title><style>*{margin:0}body{overflow:hidden;background:#ddd}svg{width:100vw;height:100vh;display:block}text{white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="回信处"></svg>
+<script>
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const g=(attr,art)=>'<g '+attr+'>'+art+'</g>', at=(x,y,art,scale=1,a=0)=>g('transform="translate('+x+' '+y+') rotate('+a+') scale('+scale+')"',art);
+const rec=(x,y,w,h,c,r=0,a='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'" '+a+'/>',circ=(x,y,r,c,a='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+a+'/>',p=(d,c='none',s='none',w=1,a='')=>'<path d="'+d+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'" '+a+'/>',line=(d,c,w=1,a='')=>p(d,'none',c,w,a);
+const sans='Noto Sans SC,Microsoft YaHei,sans-serif',serif='Noto Serif SC,STZhongsong,SimSun,serif', latin='Arial,sans-serif',mono='Consolas,monospace';
+const t=(x,y,txt,size,c,weight=500,anchor='start',font=sans,gap=0,more='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+anchor+'" font-family="'+font+'" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+gap+'" '+more+'>'+txt+'</text>';
+const soft=(name,x,y,r,c,opacity)=>'<filter id="'+name+'" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="'+x+'" dy="'+y+'" stdDeviation="'+r+'" flood-color="'+c+'" flood-opacity="'+opacity+'"/></filter>';
+const shadow=(name,a)=>g('filter="url(#'+name+')"',a);
+const grad=(id,colors,a='x2="100%" y2="90%"')=>'<linearGradient id="'+id+'" '+a+'>'+colors.map((c,i)=>'<stop offset="'+i/(colors.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+const clip=(id,shape,art)=>'<clipPath id="'+id+'">'+shape+'</clipPath>'+g('clip-path="url(#'+id+')"',art);
+const end='stroke-linecap="round" stroke-linejoin="round"';
+let seed=26339;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rng=(a,b)=>a+rand()*(b-a);
+const paper=(v=.13)=>'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'+rec(0,0,1600,1000,'#fff',0,'filter="url(#grain)" style="mix-blend-mode:multiply" opacity="'+v+'"');
+const draw=(d)=>document.querySelector('svg').innerHTML=d;
+const name='回信处',code='K-071',invitation='写一封信，给三年后的自己。',line1='那天的你，还记得今天吗？';
+const ink='#4b1731',pink='#f5a98f',paperWhite='#fff1d7',coral='#ec6048',berry='#a43243',plum='#672139',night='#36172d';
+const defs=grad('desk',['#c2b4a8','#d1c9bc','#baab9e'])+grad('face',['#fff6df','#ffefd3','#f9e6c8'])+grad('dusk',['#ea634e','#f59a78','#ffc491'],'x2="0" y2="100%"')+soft('cast',10,19,19,'#3e201b',.36)+soft('edge',1.5,4,2,'#38151a',.32)+soft('hollow',6,8,6,'#3b1228',.29)+soft('wing',2,7,4,'#431625',.39);
+const spark=(x,y,s=1,c=paperWhite)=>at(x,y,p("M0 -24Q2 -3 15 0Q2 2 0 24Q-3 2 -15 0Q-3 -3 0 -24",c),s);
+// 纸鸟的身子是一封合起的信，双翼只保留折面的三个明度
+const bird=(x,y,scale,a=0)=>at(x,y,shadow("wing",p("M-43 -5L-151 -166L-54 -125L14 -45L55 -174L118 -206L106 -70L44 13Z","#e69c78")+p("M-37 -3L-211 -113L-94 -103L9 -34Z",paperWhite)+p("M-37 -3L-155 -69L-119 -18L-57 25Z","#f5c79e")+p("M23 -23L118 -206L128 -86L68 7Z",paperWhite)+p("M19 -19L117 -204L67 -164Z","#f7be96")+p("M-101 -36H104V91H-101Z","#efb391")+p("M-101 91L-2 2L104 91Z",paperWhite)+p("M-101 -36L-1 57L104 -36Z","#d18b77")+p("M-101 -36L-1 44L104 -36Z","#fffae9")+circ(0,38,10,coral)),scale,a);
+const arch=(x,y,r,b,c)=>p("M"+(x-r)+" "+b+"V"+y+"a"+r+" "+r+" 0 0 1 "+(2*r)+" 0V"+b+"Z",c);
+function door(){
+const base=rec(0,0,718,911,"url(#face)");
+const inner=seq(3,i=>shadow("hollow",arch(359,467+i*11,302-61*i,811-44*i,[coral,berry,night][i])))+circ(383,487,118,"url(#dusk)")+seq(53,i=>{let x=rng(206,509),y=rng(341,705);return Math.hypot(x-359,y-479)<152?circ(x,y,rng(.5,1.7),paperWhite):''})+spark(295,380,.58)+spark(228,498,.67)+spark(462,435,.7)+spark(330,640,.45)+spark(477,612,.31)+p("M179 722H539L661 811H57Z",plum)+p("M322 722H422L527 811H203Z",pink)+seq(2,i=>rec(118+i*61,768-44*i,482-122*i,6,night))+bird(371,562,.95,-13);
+return base+t(359,134,name,121,ink,900,'middle',serif,10)+inner+t(359,874,invitation,31,ink,650,'middle',serif,3);}
+const mark=(x,y,s)=>at(x,y,arch(0,0,64,70,coral)+arch(0,0,51,57,berry)+arch(0,0,38,44,night)+circ(3,2,24,pink)+bird(3,19,.189,-13),s);
+const stamp=rec(0,0,133,152,'#f8c5a6')+seq(10,i=>circ(6+i*13.4,0,4,paperWhite)+circ(6+i*13.4,152,4,paperWhite))+seq(11,i=>circ(0,8+13.4*i,4,paperWhite)+circ(133,8+13.4*i,4,paperWhite))+mark(66,70,.79);
+const envelope=rec(0,0,691,436,'url(#face)')+line('M8 431H681M6 7H684','#d9bf9c',1)+t(42,83,name,44,ink,870,'start',serif,5)+t(43,142,code,31,ink,650,'start',mono,3)+at(516,32,stamp)+at(488,143,seq(4,i=>line('M-51 '+(i*8)+'c25 -16 57 17 93 0s36 -7 49 -5',berry,1.6)),1,-14)+t(44,253,'姓名',29,ink,650,'start',serif,5)+line("M147 262H642",ink,1.6)+t(45,373,line1,29,berry,550,'start',serif,3)+p("M690 372L626 436H691Z",'#baa994')+shadow("edge",p("M690 372L626 436L631 381Z",'#edd5b5'));
+const stub=p("M0 0H425A13 13 0 0 0 451 0H646V255H451A13 13 0 0 0 425 255H0Z",ink)+line("M438 18V238",pink,1.7,'stroke-dasharray="4 7"')+t(33,53,name+"　取信凭据",25,paperWhite,650,'start',serif,3)+t(27,154,code,96,pink,700,'start',mono,3)+t(34,218,"三年后凭号领取",29,paperWhite,650,'start',serif,4)+mark(540,125,1.24);
+const printed=art=>shadow('cast',shadow("edge",art));
+draw(defs+rec(0,0,1600,1000,"url(#desk)")+at(42,42,printed(door()))+at(809,141,printed(envelope),1,-4)+at(867,609,printed(stub),1,4)+paper(.24));
+</script></html>

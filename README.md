@@ -2,6 +2,9 @@
 
 **品牌视觉设计 Skill：从主视觉做到一套能延展、能修改的品牌识别。** 可从新品牌简报起稿，也可沿用已有标志与物料。
 
+**4.43.0 公开版。** 从「余光」的瓶底吊灯，到「躲雨兽」的借还伞贴，每件都能打开原始画面，再看品牌怎样应用到第二个触点。 **[查看本版十组原稿 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/)** · [版本变化](RELEASE.md) · [下载本版](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.43.0%2Bpublic.1)
+
+
 **[看品牌作品集](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)** · [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) · [安装 Jee Brand](#安装与核验) · [English](README.en.md)
 
 [![Jee Brand 五组原创品牌概念：纸灯、果味汽水、海滩艺术节导视、香氛与衣物修补](docs/media/series-two.jpg)](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)
@@ -187,11 +190,11 @@ shasum -a 256 -c SHA256SUMS.txt
 | [references](references/brand-knowledge.md) · [evals](evals/README.md) | 工作范围、设计依据、选样和评测 |
 | [scripts](scripts/) | 品牌包、改动和印面检查。程序不对审美下结论 |
 | [docs](docs/) · [CASEBOOK.md](CASEBOOK.md) | 独立作品站、生成互动稿的源码与练习 |
-| [发布记录](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.39.0%2Bpublic.1) | 固定版本和校验文件。旧预览只作历史记录 |
+| [发布记录](RELEASE.md) | 本版差异和历史固定版本。 |
 
 ## 使用边界
 
-此公开版基于 4.39.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。
+此公开版基于 4.43.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。
 
 自有 Skill 部分按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。许可范围外的商业使用，请先取得[单独书面授权](COMMERCIAL.md)。作品、媒体、样包及第三方内容不随之改授，Claude Artisan 索引仍遵循[上游 MIT](references/artisan-source/LICENSE.txt)。旧版本沿用原条款。[发行范围](PUBLIC-RELEASE.md)
 

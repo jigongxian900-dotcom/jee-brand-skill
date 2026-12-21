@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><title>躲雨兽</title><style>*{margin:0}body{overflow:hidden;background:#ddd}svg{width:100vw;height:100vh;display:block}text{white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="躲雨兽"></svg>
+<script>
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const g=(attr,art)=>'<g '+attr+'>'+art+'</g>', at=(x,y,art,scale=1,a=0)=>g('transform="translate('+x+' '+y+') rotate('+a+') scale('+scale+')"',art);
+const rec=(x,y,w,h,c,r=0,a='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'" '+a+'/>',circ=(x,y,r,c,a='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+a+'/>',p=(d,c='none',s='none',w=1,a='')=>'<path d="'+d+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'" '+a+'/>',line=(d,c,w=1,a='')=>p(d,'none',c,w,a);
+const sans='Noto Sans SC,Microsoft YaHei,sans-serif',serif='Noto Serif SC,STZhongsong,SimSun,serif', latin='Arial,sans-serif',mono='Consolas,monospace';
+const t=(x,y,txt,size,c,weight=500,anchor='start',font=sans,gap=0,more='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+anchor+'" font-family="'+font+'" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+gap+'" '+more+'>'+txt+'</text>';
+const soft=(name,x,y,r,c,opacity)=>'<filter id="'+name+'" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="'+x+'" dy="'+y+'" stdDeviation="'+r+'" flood-color="'+c+'" flood-opacity="'+opacity+'"/></filter>';
+const shadow=(name,a)=>g('filter="url(#'+name+')"',a);
+const grad=(id,colors,a='x2="100%" y2="90%"')=>'<linearGradient id="'+id+'" '+a+'>'+colors.map((c,i)=>'<stop offset="'+i/(colors.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+const clip=(id,shape,art)=>'<clipPath id="'+id+'">'+shape+'</clipPath>'+g('clip-path="url(#'+id+')"',art);
+const end='stroke-linecap="round" stroke-linejoin="round"';
+let seed=26339;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rng=(a,b)=>a+rand()*(b-a);
+const paper=(v=.13)=>'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'+rec(0,0,1600,1000,'#fff',0,'filter="url(#grain)" style="mix-blend-mode:multiply" opacity="'+v+'"');
+const draw=(d)=>document.querySelector('svg').innerHTML=d;
+const dark='#142748',mint='#90e5d5',cream='#fff9df',lemon='#ffdc42',blue='#274dd3',red='#ff663e',peach='#ff9875',name="躲雨兽",actions=['借伞','还伞'];
+const defs=soft('lift',5,10,7,'#00143b',.25)+soft('edge',1,3,1,'#042141',.36);
+const drop=(x,y,s,c,a=0)=>at(x,y,p('M0 -27C-7 -12 -18 -2 -18 10A18 18 0 1 0 18 10C18 -2 8 -12 0 -27Z',c),s,a);
+const shine=(x,y,s,c)=>at(x,y,p('M0 -30Q4 -3 23 0Q2 5 0 30Q-4 3 -23 0Q-3 -4 0 -30',c),s);
+const tail='M301 413C436 510 497 387 488 320L473 188C465 104 572 110 566 179';
+const rope=(d,w,c)=>line(d,dark,w+16,end)+line(d,c,w,end);
+const stem=rope(tail,39,lemon)+line(tail,red,39,'stroke-dasharray="20 30" stroke-dashoffset="10"')+circ(564,172,20,lemon);
+const earHole='M318 52C311 70 290 91 290 108A28 28 0 1 0 346 108C346 88 326 70 318 52Z';
+const body=p('M77 210C21 78 36 50 148 132Q202 111 249 122C304 -37 378 -32 374 167Q425 210 411 306C419 400 367 471 233 471C103 471 30 411 45 305Q34 249 77 210Z'+earHole,dark,'none',1,'fill-rule="evenodd"')+p('M81 130Q60 93 120 139L94 164Z',mint)+p('M123 356Q175 296 263 322C318 333 355 391 327 424C287 464 159 450 124 426Q97 405 123 356Z',mint)+seq(3,i=>drop(198+i*34,399-13*(i%2),.52,dark,7));
+const eye=(x,y,o)=>at(x,y,'<ellipse cx="0" cy="0" rx="43" ry="53" fill="'+cream+'"/>'+at(o,1,'<ellipse cx="0" cy="0" rx="18" ry="28" fill="'+dark+'"/>'+circ(6,-11,6,'#fff')));
+function face(v){
+const dx=v?20:0;return at(dx,v===2?9:0,eye(161,224,v?14:7)+eye(270,218,v?9:-6)+p('M170 277Q216 296 263 270Q250 325 207 310Q186 308 170 277',red)+p('M186 281L198 297L207 283M230 282L242 295L247 275',cream)+p('M195 257Q189 250 218 250Q245 250 237 258L220 274Q215 277 210 272Z',lemon)+line('M101 274L95 286 M119 275L113 287 M316 264L310 276 M333 264L327 276',peach,8,end))}
+const boot=p('M3 1H88L90 79H-32Q-54 35 3 35Z',lemon,dark,10,end)+line("M-31 61H80",dark,6)+rec(-6,-4,103,22,red,5,'stroke="'+dark+'" stroke-width="7"');
+const paws=at(67,364,p('M0 -46C-71 -58 -86 83 -9 58Q23 45 0 -46',dark)+line('M-43 24L-44 37 M-28 27L-28 41',mint,6,end));
+const umbrella=(v)=>v===1?line('M482 10V340Q483 385 448 370Q436 366 436 355',dark,14,end)+p('M344 162Q366 41 482 26Q619 44 637 162Q596 122 542 162Q482 122 421 162Q385 125 344 162Z',red,dark,10,end)+p('M418 154Q439 45 482 32Q527 67 543 154Q476 116 418 154Z',lemon)+line('M482 235V287',dark,14,end):line('M469 468V184Q462 130 421 150Q402 160 408 184',dark,15,end)+p('M427 244Q454 221 514 239L474 468Z',lemon,dark,10,end)+p('M427 244L481 233L471 445Z',red)+rec(433,293,74,22,dark,5)+p("M378 435H559L548 531H395Z",dark)+rec(368,415,200,37,mint,8,'stroke="'+dark+'" stroke-width="8"')+line("M415 477H521",mint,10,end);
+function beast(v){
+const foot1=at(101,446,boot,1,v===1?13:0),foot2=at(346,446,g('transform="scale(-1 1)"',boot),1,v===2?-8:0);
+return (v?line('M336 390Q411 432 459 452',dark,52,end)+line('M336 390Q411 432 459 452',lemon,35,end)+at(178,80,stem,.9)+line('M429 438L452 451',lemon,34,end):stem)+foot1+foot2+body+face(v)+paws+(v?umbrella(v)+line(v===1?'M368 366Q445 331 472 305':'M362 339Q403 384 466 356',dark,66,end)+line(v===1?'M463 300L475 310 M453 314L465 324':'M451 341L448 360M468 341L465 360',mint,7,end):at(452,0,g('transform="scale(-1 1)"',paws)))}
+const hero=rec(0,0,1600,1000,mint)+seq(9,i=>seq(8,j=>drop(23+92*i+33*(j%2),30+130*j,.54,'#72d7c7',24)))+'<ellipse cx="353" cy="704" rx="279" ry="31" fill="#4fc3b1"/>'+at(74,90,beast(0),1.13)+shine(105,282,.9,cream)+shine(670,554,.8,cream)+shine(635,135,1,cream)+seq(3,i=>at(250+150*i,883,t(0,0,name[i],146,dark,1000,'middle',sans,0,'stroke="'+cream+'" stroke-width="17" paint-order="stroke" stroke-linejoin="round"'),1,[-8,4,-7][i]))+t(397,957,"社区雨具借还站",27,dark,800,'middle',sans,7);
+function sticker(i){
+const c=i?lemon:blue,f=i?dark:cream;
+const d=i?'M80 0H655Q700 0 700 45V323Q700 373 651 373H588L542 415L498 373H70Q0 373 0 295V86Q0 0 80 0Z':'M66 41H490L542 1L599 41H646Q700 41 700 90V335Q700 415 630 415H78Q0 415 0 331V121Q0 41 66 41Z';
+return shadow('lift',shadow('edge',p(d,c,cream,19,end)))+at(18,i?25:70,beast(i+1),.575)+t(545,i?182:305,actions[i],105,f,1000,'middle',sans,-4)+at(544,i?278:123,line("M0 51V-47M-48 0L0 -47L48 0",f,24,end),1,i?180:0)+shine(192,i?43:88,.41,f);}
+draw(defs+hero+rec(795,0,805,1000,'#dfede8')+at(829,57,sticker(0),1,-1.5)+at(838,516,sticker(1),1,1.5)+paper(.095));
+</script></html>

@@ -14,3 +14,5 @@ references/*.json text eol=lf
 references/*.md text eol=lf
 LICENSE -text
 COMMERCIAL.md text eol=lf
+# Preserve original artwork bytes in the current gallery.
+docs/edition-4-43/*/index.html -text

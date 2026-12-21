@@ -8,7 +8,7 @@ function checkBytes(a,bytes,issues) {
   if (sha(bytes)!==a.sha256.toLowerCase()) issues.push(issue('hash',a.file));
   if (a.widthMm!==undefined || a.heightMm!==undefined) {
    if (!Number.isFinite(a.widthMm) || !Number.isFinite(a.heightMm) || a.widthMm<=0 || a.heightMm<=0) {issues.push(issue('size-spec',a.file));return;}
-   const tag=bytes.toString('utf8').match(/<svg\b[^>]*>/i)?.[0]??'';
+   const tag=bytes.toString('utf8').replace(/<!--[\s\S]*?-->|<\?[\s\S]*?\?>/g,'').match(/^\s*<svg\b[^>]*>/i)?.[0]??'';
    const get=k=>tag.match(new RegExp('\\s'+k+'=["\']([^"\']+)["\']','i'))?.[1];
    const mm=k=>{const v=get(k);return /^(?:\d+(?:\.\d+)?|\.\d+)mm$/i.test(v??'')?Number(v.slice(0,-2)):NaN;};
    if (mm('width')!==a.widthMm || mm('height')!==a.heightMm) issues.push(issue('size',a.file));
@@ -57,7 +57,8 @@ export function check(dir,{downloads}={}) {
  }
  const ids=new Set(), files=new Set(), current=new Set(p.currentRoles);
  for (const a of p.assets) {
-  if (!a || typeof a.file!=='string' || !/^[a-z0-9][a-z0-9_.-]*$/i.test(a.file) || !a.role || !a.origin || !a.use || !a.purpose || !/^[\da-f]{64}$/i.test(a.sha256)) {issues.push(issue('entry',a?.file)); continue;}
+  if (typeof a?.file==='string' && !/^[a-z0-9][a-z0-9_.-]*$/i.test(a.file)) {issues.push(issue('filename',a.file)); continue;}
+  if (!a || typeof a.file!=='string' || !a.role || !a.origin || !a.use || !a.purpose || !/^[\da-f]{64}$/i.test(a.sha256)) {issues.push(issue('entry',a?.file)); continue;}
   if (ids.has(a.role) || files.has(a.file.toLowerCase())) issues.push(issue('duplicate',a.file));
   ids.add(a.role); files.add(a.file.toLowerCase());
   if ((a.status==='selected')!==current.has(a.role) || !['selected','reference','rejected','superseded'].includes(a.status)) issues.push(issue('selection',a.file));

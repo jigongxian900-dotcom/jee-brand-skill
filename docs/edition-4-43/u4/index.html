@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><title>听石</title><style>*{margin:0}body{overflow:hidden;background:#ddd}svg{width:100vw;height:100vh;display:block}text{white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="听石"></svg>
+<script>
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const g=(attr,art)=>'<g '+attr+'>'+art+'</g>', at=(x,y,art,scale=1,a=0)=>g('transform="translate('+x+' '+y+') rotate('+a+') scale('+scale+')"',art);
+const rec=(x,y,w,h,c,r=0,a='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'" '+a+'/>',circ=(x,y,r,c,a='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" '+a+'/>',p=(d,c='none',s='none',w=1,a='')=>'<path d="'+d+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'" '+a+'/>',line=(d,c,w=1,a='')=>p(d,'none',c,w,a);
+const sans='Noto Sans SC,Microsoft YaHei,sans-serif',serif='Noto Serif SC,STZhongsong,SimSun,serif', latin='Arial,sans-serif',mono='Consolas,monospace';
+const t=(x,y,txt,size,c,weight=500,anchor='start',font=sans,gap=0,more='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+anchor+'" font-family="'+font+'" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+gap+'" '+more+'>'+txt+'</text>';
+const soft=(name,x,y,r,c,opacity)=>'<filter id="'+name+'" x="-100%" y="-100%" width="300%" height="300%"><feDropShadow dx="'+x+'" dy="'+y+'" stdDeviation="'+r+'" flood-color="'+c+'" flood-opacity="'+opacity+'"/></filter>';
+const shadow=(name,a)=>g('filter="url(#'+name+')"',a);
+const grad=(id,colors,a='x2="100%" y2="90%"')=>'<linearGradient id="'+id+'" '+a+'>'+colors.map((c,i)=>'<stop offset="'+i/(colors.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+const clip=(id,shape,art)=>'<clipPath id="'+id+'">'+shape+'</clipPath>'+g('clip-path="url(#'+id+')"',art);
+const end='stroke-linecap="round" stroke-linejoin="round"';
+let seed=26339;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),rng=(a,b)=>a+rand()*(b-a);
+const paper=(v=.13)=>'<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'+rec(0,0,1600,1000,'#fff',0,'filter="url(#grain)" style="mix-blend-mode:multiply" opacity="'+v+'"');
+const draw=(d)=>document.querySelector('svg').innerHTML=d;
+const eventName="听石",festival="声音节",locationName="北岸仓",time="19:00",sessions=[["5月3日","石与水","#4fedee"],["5月4日","石与风","#ecf849"]],ink="#161618",light="#fffdf1";
+const defs=soft("lift",5,10,7,"#141211",.36)+soft("rim",1,2,1,"#171513",.56)+grad('wall',['#bbbcb6','#a6a7a2','#898b85']);
+// 固定噪声表。石体亮度使用多频纹理的局部斜率，重开保持一致
+function stone(){
+let n=740,c=document.createElement("canvas");c.width=c.height=n;let ctx=c.getContext("2d"),im=ctx.createImageData(n,n),data=im.data;
+const grid=Array.from({length:65536},()=>rand()*2-1),sample=(x,y)=>grid[(x&255)+(y&255)*256];
+function noise(x,y){let i=Math.floor(x),j=Math.floor(y),u=x-i,v=y-j;u*=u*(3-2*u);v*=v*(3-2*v);return(1-v)*((1-u)*sample(i,j)+u*sample(i+1,j))+v*((1-u)*sample(i,j+1)+u*sample(i+1,j+1))}
+for(let k=0;k<n*n;k++){let x=(k%n-n/2)/(n*.454),y=(Math.floor(k/n)-n/2)/(n*.413),a=Math.atan2(y,x),u=x+y*.19,v=y-x*.14;
+let r=Math.pow(Math.abs(u),2.62)+Math.pow(Math.abs(v),2.62)+.12*Math.cos(a*3+1)+.10*Math.sin(a*4)-.058*Math.sin(6*a)+.044*noise(x*14,y*12)+.016*noise(y*44,x*47);
+if(r>1)continue;
+let b=noise(2.66*x+12,3.18*y+7),h=noise(9*x+34,13*y+78),d=noise(x*27+y*6,y*31),grain=noise(112*x,96*y),f=noise(48*u,47*v),q=noise(21*x+12*y+2*h,32*y+b);
+let h1=.47-.24*x-.35*y+.13*b+.12*h+.12*d+.06*f+.09*q-.41*Math.max(0,v+.16*b+.11*h+.27*u+.03*d)+.15*grain+.29*(rand()-.5)-r*r*.15;
+if(Math.abs(.36*x+y+.28+.09*b+.032*h+.01*f)<.014)h1+=.29;
+let col=Math.pow(Math.max(0,Math.min(1,h1)),1.52)*231+12;data[4*k]=col;data[4*k+1]=col;data[4*k+2]=col;data[4*k+3]=255}
+ctx.putImageData(im,0,0);return '<image id="basalt" width="740" height="740" href="'+c.toDataURL()+'"/>'}
+const rock=stone();
+const rings=(front,c)=>seq(23,i=>{let x=41+15*i,y=13+5.6*i;return line('M'+(262-x)+' 512a'+x+' '+y+' 0 0 '+(front?0:1)+' '+(2*x)+' 0',c,i%5===0?4.6:2.1)});
+const wind=(front,c)=>seq(35,i=>{let a=255+i*9.7,v=.15*i;return line("M-23 "+(a+124)+" C178 "+(a+157-v*13)+" 146 "+(a-188+v*4)+" 306 "+(a-65)+" S462 "+(a-54)+" 576 "+(a-136),c,front?2.7:2.3)});
+function scene(i,suffix=''){
+let color=sessions[i][2],out=at(264,i?398:372,at(-209,-209,'<use href="#basalt"/>',418/740),1,i?34:-13);
+return clip("zone"+i+suffix,rec(0,0,528,883,ink),rec(0,0,528,883,color)+(i?clip('gust',rec(0,165,528,512,ink),wind(false,ink)):rings(false,ink))+out+(i?'':rings(true,ink))+'<mask id="peak'+i+'" style="mask-type:alpha">'+out+'</mask>'+g('mask="url(#peak'+i+')"',i?wind(true,color):rings(true,color)))}
+const ruled=(x,y,w)=>line('M'+x+' '+y+'h'+w,ink,2);
+function poster(i){
+let [date,title,c]=sessions[i];return shadow("rim",rec(0,0,528,883,c))+scene(i)+t(21,132,eventName,142,ink,1000,'start',sans,-10)+t(500,62,festival,39,ink,900,'end',sans,2)+t(501,122,title,52,ink,800,'end',serif,-1)+ruled(27,158,474)+ruled(27,688,474)+t(23,779,date,86,ink,950,'start',sans,-4)+t(502,778,time,60,ink,700,"end",latin,-3)+t(26,852,locationName,46,ink,850)+seq(18,j=>rec(276+j*12.45,813+Math.cos(j*.7)*11,5,32-22*Math.cos(j*.7),ink))}
+function listing(i){
+let [date,title,c]=sessions[i];return rec(0,0,307,221,c,2)+t(17,50,title,38,ink,900)+t(19,96,date,26,ink,850)+t(104,96,time,24,ink,800,'start',latin)+t(19,138,locationName,21,ink,650)+at(249,82,at(-47,-47,'<use href="#basalt"/>',94/740),1,i?34:-13)+(i?at(189,43,clip('badge',rec(0,0,109,83,ink),at(0,-38,wind(true,c),.2))):at(209,18,rings(true,ink),.15))+rec(12,160,283,48,ink)+t(31,193,'购票',23,light,750)+line("M234 184H269L256 172M269 184L256 196",light,3)}
+const phone=shadow("lift",shadow('rim',rec(0,0,363,768,'#070809',52,'stroke="#626361" stroke-width="4"')))+rec(9,9,345,750,ink,43)+rec(125,19,112,29,'black',20)+circ(221,34,6,'#151c25')+t(26,127,eventName,69,light,1000,'start',sans,-3)+t(329,122,festival,26,light,750,'end',sans,2)+t(29,186,'选择场次',24,light,650)+at(28,211,listing(0))+at(28,450,listing(1))+rec(119,728,125,5,light,3);
+draw('<defs>'+rock+'</defs>'+defs+rec(0,0,1600,1000,'url(#wall)')+at(41,58,poster(0))+at(590,58,poster(1))+at(1180,116,phone)+paper(.19));
+</script></html>
