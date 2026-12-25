@@ -2,7 +2,11 @@
 
 **A brand design skill for making an identity that holds across applications.** Start from a brief for a new brand or carry an existing identity into new materials.
 
-**Public edition 4.43.0.** Open the original HTML for ten fictional identities, from a recycled-glass lamp to a community umbrella mascot. Each study shows the design at more than one touchpoint. **[View ten current-version studies ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/en.html)** · [Release notes](RELEASE.md) · [Download this release](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.43.0%2Bpublic.1)
+**Jee Brand 4.44.0** — Reinterpret an existing brand using approved originals. Separate protected assets from the new creative work and specify any requested changes to the mark. The brief selector now recognizes reinterpretation requests.
+
+[Working with existing brands](references/brand-reinterpretation.md)
+
+**Work from 4.43.0.** Open the original HTML for ten fictional identities, from a recycled-glass lamp to a community umbrella mascot. Each study shows the design at more than one touchpoint. **[View ten archived studies ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/en.html)** · [Release notes](RELEASE.md) · [Download this release](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.44.0)
 
 
 **[Explore the brand gallery](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)** · [Redirect a ticket](https://jigongxian900-dotcom.github.io/jee-brand-skill/en.html#lab) · [Install Jee Brand](#install-and-verify) · [中文](README.md)
@@ -52,6 +56,14 @@ The workshop looks for **0782** to locate a jacket. Its owner wants to see **MEN
 **What you get:** the public studies supply concept images in PNG, SVGs with paths and some live text, and interactive proofs. Production artwork still needs real specifications; the sleeve is not a dieline and the pickup demo is not a live work-order service.
 
 ## Install and verify
+
+No initial setup or API key is required for the local brief. Use Node.js for the optional checks. Image tools depend on the host.
+
+Ask your agent to install jee-brand from https://github.com/jigongxian900-dotcom/jee-brand-skill or use the optional Node.js command below.
+
+```sh
+npx skills add jigongxian900-dotcom/jee-brand-skill --skill jee-brand
+```
 
 **Current version:** [Download the main source archive](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip). Rename the folder containing `SKILL.md` to `jee-brand`, place it under `.agents/skills/` and reload. Or clone it with Git. Back up any prior installation first and keep [LICENSE](LICENSE), [COMMERCIAL.md](COMMERCIAL.md#english) and upstream notices.
 
@@ -195,7 +207,7 @@ The demo runs locally. It does not look up jobs or send notifications. [View bot
 
 ## Scope and rights
 
-This public edition is based on the general 4.43.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification.
+This public edition is based on the general 4.44.0 workflow. It excludes internal brand rules, private repository history and client originals. Supply authorised assets for existing brands. Generation and export depend on the host. These studies do not establish production readiness, trademark clearance, client outcomes or certification.
 
 The project-owned Skill is offered under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use outside its grant requires [separate written permission](COMMERCIAL.md#english). Work, media, sample assets and third-party content are not relicensed. The Claude Artisan index keeps its [upstream MIT licence](references/artisan-source/LICENSE.txt). Earlier copies retain their terms. See the [release scope](PUBLIC-RELEASE.md).
 

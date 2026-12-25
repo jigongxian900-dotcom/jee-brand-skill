@@ -2,7 +2,11 @@
 
 **品牌视觉设计 Skill：从主视觉做到一套能延展、能修改的品牌识别。** 可从新品牌简报起稿，也可沿用已有标志与物料。
 
-**4.43.0 公开版。** 从「余光」的瓶底吊灯，到「躲雨兽」的借还伞贴，每件都能打开原始画面，再看品牌怎样应用到第二个触点。 **[查看本版十组原稿 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/)** · [版本变化](RELEASE.md) · [下载本版](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.43.0%2Bpublic.1)
+**Jee Brand 4.44.0**　为已有品牌做二次创作时，先查原作，确认哪些资产必须保留、哪些细节可以改动，再把创意放进实际使用场景。选型工具可以识别二创意图，并单独处理重画标志的明确要求。
+
+已有品牌可以直接要求[二次创作](references/brand-reinterpretation.md)。例如“延续我们的品牌识别，为雨天取货设计一件顾客愿意带走的东西”。说明现有原件和允许改动的部分，有素材时一并提供。
+
+**4.43.0 作品回顾。** 从「余光」的瓶底吊灯，到「躲雨兽」的借还伞贴，每件都能打开原始画面，再看品牌怎样应用到第二个触点。 **[查看十组原稿 ↗](https://jigongxian900-dotcom.github.io/jee-brand-skill/edition-4-43/)** · [版本变化](RELEASE.md) · [下载最新正式版](https://github.com/jigongxian900-dotcom/jee-brand-skill/releases/tag/v4.44.0)
 
 
 **[看品牌作品集](https://jigongxian900-dotcom.github.io/jee-charts-skill/jee/#brand)** · [试改一张票](https://jigongxian900-dotcom.github.io/jee-brand-skill/#lab) · [安装 Jee Brand](#安装与核验) · [English](README.en.md)
@@ -54,6 +58,14 @@
 <a name="安装"></a>
 
 ## 安装与核验
+
+本地填写简报无需额外配置或密钥。可选校验使用 Node.js，生图能力取决于宿主。
+
+可直接对助手说「请从 https://github.com/jigongxian900-dotcom/jee-brand-skill 安装 jee-brand」。已安装 Node.js 时也可选用以下命令。
+
+```sh
+npx skills add jigongxian900-dotcom/jee-brand-skill --skill jee-brand
+```
 
 **当前版**：下载 [main 源码包](https://github.com/jigongxian900-dotcom/jee-brand-skill/archive/refs/heads/main.zip)，解压后将含 `SKILL.md` 的目录改名为 `jee-brand`，放到项目的 `.agents/skills/` 下并重新加载。也可以用 Git 克隆。请先备份同名目录，并保留 [LICENSE](LICENSE)、[COMMERCIAL.md](COMMERCIAL.md) 与上游声明。
 
@@ -194,7 +206,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## 使用边界
 
-此公开版基于 4.43.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。
+此公开版基于 4.44.0 通用流程，**不包含内部品牌规范、客户原件或私有仓库历史**。已有品牌请自行提供经授权的原件。图像生成、文件导出取决于宿主；此页不证明量产、商标可注册、客户业绩或行业认证。
 
 自有 Skill 部分按 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。许可范围外的商业使用，请先取得[单独书面授权](COMMERCIAL.md)。作品、媒体、样包及第三方内容不随之改授，Claude Artisan 索引仍遵循[上游 MIT](references/artisan-source/LICENSE.txt)。旧版本沿用原条款。[发行范围](PUBLIC-RELEASE.md)
 

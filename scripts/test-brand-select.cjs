@@ -24,3 +24,35 @@ for (const [preserve, cases] of [[true,locked],[false,open]]) {
   }
 }
 console.log("PASS",locked.length+open.length,"briefs and",4*(locked.length+open.length),"selection packets");
+const checks = [
+  [{goal:"给现有咖啡品牌做二创"},true,true],
+  [{goal:"在不改变产品的前提下，做二次创作"},true,true],
+  [{goal:"给宜家重新诠释搬家季",touch:"平面海报"},true,true],
+  [{touch:"联名二创杯套",limits:"不得改动原商标"},true,true],
+  [{goal:"二创活动，Logo 重新设计"},true,false],
+  [{goal:"二次创作，重画品牌字标"},true,false],
+  [{goal:"二创，重新设计海报，Logo 不动"},true,true],
+  [{goal:"二创，重做包装上的说明文案"},true,true],
+  [{goal:"二创，更换海报背景，标志不变"},true,true],
+  [{goal:"二创，重做包装和Logo旁的图案"},true,true],
+  [{goal:"请不要做二创，只改日期"},false,false],
+  [{goal:"二次创作待确认"},false,false],
+  [{goal:"只做复刻",limits:"不允许任何二次创作"},false,false],
+  [{evidence:"去年二创海报",assets:"二创图"},false,false],
+  [{goal:"在不改标志的前提下做二创"},true,true],
+  [{goal:"二创",assets:"去年重做Logo的样稿"},true,true],
+  [{goal:"不需要对品牌做二创"},false,false],
+  [{goal:"新建品牌"},false,false],
+  [{goal:"重做 Logo"},false,false],
+  [{goal:"保留标志，别二创"},false,true]
+];
+for(const [change,wants,lock] of checks) {
+  const brief={...base,...change};
+  const result=recommend(catalog,brief);
+  assert.equal(result.reinterpretation,wants,JSON.stringify(change));
+  assert.equal(result.preserveIdentity,lock,JSON.stringify(change));
+  if(lock) assert.equal(result.methods[0].id,"I04");
+  const packet={schema:"commercial-brand-brief/1",brief,selected:{styles:[],methods:["I01"],motions:[],cases:[]}};
+  assert.equal(validatePacket(catalog,styles,packet).conflicts.length,Number(lock));
+}
+console.log("PASS",checks.length,"reinterpretation briefs and packets");

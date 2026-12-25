@@ -2,7 +2,15 @@
 
 当前 main 包含[自有 Skill 的非商业许可](LICENSE)和[商用授权说明](COMMERCIAL.md)。旧标签和发行 ZIP 仍沿用其原说明。
 
-**4.43.0+public.1** 是基于 4.43.0 的通用发行版。[打开本版十组原稿](docs/edition-4-43/index.html)，或查看[本版差异与历史发布](RELEASE.md)。适合做新品牌、更新旧识别、制作包装与传播物料，或把现有资产交给下一位设计师。无需专用品牌素材库；要复刻现有商品、角色或字标，请使用已获准的原件。
+**4.44.0** 延续通用发行范围。
+
+为已有品牌做二次创作时，先查原作，确认哪些资产必须保留、哪些细节可以改动，再把创意放进实际使用场景。选型工具可以识别二创意图，并单独处理重画标志的明确要求。
+
+外部搜图和生图取决于宿主能力及已有授权。仅向外部工具提供获准发送的描述或素材。敏感数据、真实数字和受限原件可留在本地完成合成。
+
+Reinterpret an existing brand using approved originals. Separate protected assets from the new creative work and specify any requested changes to the mark. The brief selector now recognizes reinterpretation requests. Image search and generation are optional and depend on the host and permissions. Share only approved material with external services. Keep private data and restricted originals local.
+
+[打开 4.43 的十组原稿](docs/edition-4-43/index.html)，或查看[版本变化与历史发布](RELEASE.md)。适合做新品牌、更新旧识别、制作包装与传播物料，或把现有资产交给下一位设计师。无需专用品牌素材库；要复刻现有商品、角色或字标，请使用已获准的原件。
 
 ## 安装
 

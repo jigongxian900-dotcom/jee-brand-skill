@@ -42,10 +42,23 @@ function recommend(catalog, brief) {
   const hasMotionTouch = chunks.touch.some(text => /手机|视频|动态|动效|互动|数字|网页|屏幕|H5|网站/i.test(text));
   const staticOnly = explicitlyStatic || (staticTouch && !hasMotionTouch);
   const fixedFields = briefFields.filter(key => chunks[key].some(locksIdentity));
-  const preserveIdentity = fixedFields.length > 0;
-  const allowIdentityChange = !preserveIdentity && briefFields.some(key => chunks[key].some(text =>
+  // A concept can transform the campaign while leaving the identity intact.
+  // Keep quotes and previous projects in evidence/assets out of intent matching.
+  const creativeFields = ["business","goal","touch","taste","limits"].filter(key => chunks[key].some(text => {
+    const clause = text.replace(/\s+/g, "");
+    const hit = /二次创作|二创|再诠释|重新诠释|创意再演绎|品牌再创作|品牌新演绎|品牌再演绎/.exec(clause);
+    return hit && !/(?:不必|无需|不要|不做|禁止|不想|避免|不允许|拒绝|不用|不需要|非|别|不)(?:任何|进行|做|再做|对|这个|品牌|新的|再|现有|的|商品|原图|素材|图片|标志|logo|创意|官方|基于原作|再次|相关|形式|要求|本次|本案)*$/.test(clause.slice(0,hit.index))
+      && !/^(?:取消|禁止|不用|不做|不需要|待定|待确认)/.test(clause.slice(hit.index+hit[0].length));
+  }));
+  const reinterpretation = creativeFields.length > 0;
+  const explicitlyLocked = fixedFields.length > 0;
+  const requestsRedesign = !explicitlyLocked && ["business","goal","touch","limits"].some(key => chunks[key].some(text =>
+    /(?:重做|重绘|改版|重新设计|更换|不保留|不沿用|重画|改造)(?:原有|现有|品牌|原|旧|主|的|这个|全套|官方|旧版|原版|视觉|公司|\s)*(?:logo|标志|标识|字标|识别|旧标)|(?:logo|标志|标识|字标|识别|旧标)\s*(?:重新设计|重做|重绘|更换|重画|改造)|设计新标/i.test(text)
+  ));
+  const allowIdentityChange = !explicitlyLocked && briefFields.some(key => chunks[key].some(text =>
     /(?:重做|重绘|改版|重新设计|更换|不保留|不沿用).{0,10}(?:logo|标志|标识|字标|识别|旧标)|设计新标|新建品牌/i.test(text)
   ));
+  const preserveIdentity = explicitlyLocked || (reinterpretation && !requestsRedesign);
   const veto = /^(?:请\s*)?(?:避免|不要|不希望|禁止|排除|不用|不做|忌|反感|不想|不走)/;
   const pastOrUnknown = /待确认|待核|未知|未定|待补|不清楚/;
   const topics = catalog.topics.map(topic => {
@@ -93,13 +106,13 @@ function recommend(catalog, brief) {
   }).slice(0,3);
   const methodLookup = new Map(catalog.methods.map(item => [item.id,item]));
   const rankedMethods = usable ? rank(catalog.methods, item =>
-    (item.id === "I04" && !preserveIdentity && (allowIdentityChange || !active.some(t => t.id === "fixed" && t.weight))) ||
+    (item.id === "I04" && !preserveIdentity && ((reinterpretation ? requestsRedesign : allowIdentityChange) || !active.some(t => t.id === "fixed" && t.weight))) ||
     (item.id === "H03" && !chunks.touch.concat(chunks.limits).some(text => !veto.test(text) && /供应商|施工|打样|印前|投产|生产文件|送印/.test(text)))
   ) : [];
   if (preserveIdentity && usable) {
     const existing = rankedMethods.findIndex(item => item.id === "I04");
     if (existing >= 0) rankedMethods.splice(existing,1);
-    rankedMethods.unshift({id:"I04",score:1,why:[{id:"fixed",name:"保留已确认的识别资产",fields:fixedFields}]});
+    rankedMethods.unshift({id:"I04",score:1,why:[{id:"fixed",name:"保留已确认的识别资产",fields:explicitlyLocked ? fixedFields : creativeFields}]});
   }
   const slots = new Set();
   const methods = rankedMethods.filter(item => {
@@ -112,7 +125,7 @@ function recommend(catalog, brief) {
   const motions = usable && motionRequested && !staticOnly ? rank(catalog.motions).slice(0,2) : [];
   const cases = usable ? rank(catalog.cases).slice(0,3) : [];
   return {
-    missing, unverified, usable, staticOnly, staticTouch, preserveIdentity, motionRequested,
+    missing, unverified, usable, staticOnly, staticTouch, preserveIdentity, reinterpretation, motionRequested,
     directionReady: usable && !missing.some(item => item.priority),
     styles, methods, motions, cases
   };
@@ -123,7 +136,7 @@ function selectionConflicts(recommendation, selected) {
   if (recommendation.staticOnly && selected.motions.length) issues.push("本案交付为静态，已选动效需取消或重新确认。");
   if (recommendation.staticTouch && !recommendation.staticOnly && selected.motions.length) issues.push("简报含静态触点，先明确哪些其他触点使用选定动效。");
   if (recommendation.preserveIdentity && selected.methods.some(id => ["I01","I02","I03"].includes(id))) {
-    issues.push("简报要求沿用现有识别。创意用于辅助资产前，先确认可改范围。");
+    issues.push("本案保留现有识别。请核对所选方法是否涉及更改标志或字标，创作层可独立推进。");
   }
   return issues;
 }
